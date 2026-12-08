@@ -627,7 +627,7 @@ msgstr "ID del video"
 
 #: cms/djangoapps/contentstore/video_storage_handlers.py:519
 msgid "Status"
-msgstr "Status"
+msgstr "Estado"
 
 #. Translators: This is the suggested filename when downloading the URL
 #. listing for videos uploaded through Studio
