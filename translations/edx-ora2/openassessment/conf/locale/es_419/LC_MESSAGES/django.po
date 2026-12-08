@@ -3085,3 +3085,94 @@ msgstr ""
 #: xblock/utils/validation.py:392
 msgid "The submission format is invalid."
 msgstr "El formato del envío es inválido"
+
+
+msgid "Your team assessment could not be submitted."
+msgstr "No se pudo enviar la evaluación de su equipo."
+
+msgid "Response exceeds maximum allowed size."
+msgstr "La respuesta supera el tamaño máximo permitido."
+
+msgid "Note: if you have a spellcheck or grammar check browser extension, try disabling, reloading, and reentering your response before submitting."
+msgstr "Nota: si usa una extensión del navegador para revisar la ortografía o la gramática, intente desactivarla, recargar la página y volver a escribir su respuesta antes de enviarla."
+
+msgid "\"submission\" required to submit answer."
+msgstr "Se requiere el campo «submission» para enviar la respuesta."
+
+msgid "To submit a response, view this component in Preview or Live mode."
+msgstr "Para enviar una respuesta, abra este componente en la vista previa o en el curso publicado."
+
+msgid "Multiple submissions are not allowed."
+msgstr "No se permiten varios envíos."
+
+msgid "The submissions API reported an invalid request error when submitting a response"
+msgstr "La API de envíos indicó que la solicitud para enviar la respuesta no era válida."
+
+msgid "Submission cannot be empty. Please refresh the page and try again."
+msgstr "La respuesta no puede estar vacía. Actualice la página y vuelva a intentarlo."
+
+msgid "API returned unclassified exception."
+msgstr "La API devolvió un error sin clasificar."
+
+msgid "Submission data missing. Please contact support staff."
+msgstr "Faltan datos del envío. Comuníquese con el equipo de soporte."
+
+msgid "Please contact support staff."
+msgstr "Comuníquese con el equipo de soporte."
+
+msgid "File descriptions were not submitted."
+msgstr "No se enviaron las descripciones de los archivos."
+
+msgid "Files metadata could not be saved."
+msgstr "No se pudieron guardar los metadatos de los archivos."
+
+msgid "There was an error uploading your file."
+msgstr "Se produjo un error al subir el archivo."
+
+msgid "Only a single file upload is allowed for this assessment."
+msgstr "Solo se permite subir un archivo para esta evaluación."
+
+msgid "File upload failed: unsupported file type.Only the supported file types can be uploaded.If you have questions, please reach out to the course team."
+msgstr "No se pudo subir el archivo porque su formato no es compatible. Solo se pueden subir archivos de los tipos admitidos. Si tiene dudas, comuníquese con el equipo del curso."
+
+msgid "Error retrieving upload URL."
+msgstr "Se produjo un error al obtener la URL de carga."
+
+msgid "You must submit a response before you can perform a peer assessment."
+msgstr "Debe enviar una respuesta antes de realizar una evaluación por pares."
+
+msgid "This feedback has already been submitted or the submission has been cancelled."
+msgstr "Estos comentarios ya se enviaron o el envío se canceló."
+
+msgid "Your peer assessment could not be submitted."
+msgstr "No se pudo enviar su evaluación por pares."
+
+msgid "Could not update workflow status."
+msgstr "No se pudo actualizar el estado del proceso de evaluación."
+
+msgid "Submit your assessment and review another response"
+msgstr "Enviar la evaluación y revisar otra respuesta"
+
+msgid "Submit your assessment and move to next step"
+msgstr "Enviar la evaluación y pasar al siguiente paso"
+
+msgid "Submit your assessment and move to response #{response_number}"
+msgstr "Enviar la evaluación y pasar a la respuesta n.º {response_number}"
+
+msgid "Waiting for a Staff Grade"
+msgstr "A la espera de la calificación del equipo del curso"
+
+msgid "Check back later to see if a course staff member has assessed your response. You will receive your grade after the assessment is complete."
+msgstr "Vuelva más tarde para ver si el equipo del curso evaluó su respuesta. Recibirá la calificación cuando termine la evaluación."
+
+msgid "You Must Complete the Steps Above to View Your Grade"
+msgstr "Complete los pasos anteriores para ver su calificación"
+
+msgid "Although a course staff member has assessed your response, you will receive your grade only after you have completed all the required steps of this problem."
+msgstr "El equipo del curso ya evaluó su respuesta. Recibirá la calificación cuando complete todos los pasos obligatorios de este problema."
+
+msgid "Draft saved!"
+msgstr "¡Borrador guardado!"
+
+msgid "Response not started."
+msgstr "Aún no ha comenzado su respuesta."
