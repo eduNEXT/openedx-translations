@@ -32,5 +32,15 @@
   "header.menu.aria-label": "Opciones de usuario",
   "header.user.menu.studio": "Inicio Studio",
   "header.label.courseOutline": "Volver al esquema del curso en Studio",
-  "header.label.search.nav": "Buscar contenido"
+  "header.label.search.nav": "Buscar contenido",
+  "cobalt.header.skipNav": "Ir al contenido principal",
+  "cobalt.header.mainMenu": "Menú principal",
+  "cobalt.header.userMenu.dashboard": "Mis cursos",
+  "cobalt.header.userMenu.profile": "Perfil",
+  "cobalt.header.userMenu.account": "Cuenta",
+  "cobalt.header.userMenu.orderHistory": "Historial de órdenes",
+  "cobalt.header.help": "Ayuda",
+  "cobalt.header.userMenu.signOut": "Cerrar sesión",
+  "cobalt.header.signIn": "Iniciar sesión",
+  "cobalt.header.register": "Registrarse"
 }
