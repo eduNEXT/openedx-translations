@@ -2917,5 +2917,12 @@
   "course-authoring.pages-resources.app-settings-modal.reset-all-units": "Сброс всех разделов",
   "course-authoring.pages-resources.app-settings-modal.reset-all-units-tooltip.checked": "Сбросить все изменения на уровне разделов и отметить флажок \"Включить краткие сведения\" для всех разделов.",
   "course-authoring.pages-resources.app-settings-modal.reset-all-units-tooltip.unchecked": "Сбросить все изменения на уровне разделов и снять флажок \"Включить краткие сведения\" для всех разделов.",
-  "course-authoring.pages-resources.app-settings-modal.reset": "Сброс"
+  "course-authoring.pages-resources.app-settings-modal.reset": "Сброс",
+  "soa_footer_main.accessibility": "Доступность",
+  "soa_footer_main.allRightReserved": "Все права защищены",
+  "soa_footer_main.cookies": "Куки",
+  "soa_footer_main.generalConditions": "Общие условия",
+  "soa_footer_main.legalNotice": "Юридическое уведомление",
+  "soa_footer_main.privacy": "Конфиденциальность",
+  "soa_footer_main.support": "Поддержка и Помощь"
 }

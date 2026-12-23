@@ -233,5 +233,12 @@
   "discussions.posts.sort.lastActivity": "Недавняя активность",
   "discussions.posts.sort.commentCount": "Большая активность",
   "discussions.posts.sort.voteCount": "Больше всего лайков",
-  "discussions.posts.sort-filter.sortFilterStatus": "{own, select, false {Все} true {Собственные} other {{own}} } {status, select, statusAll {} statusUnread {непрочитанные} statusFollowing {отслеживаемые} statusReported {пожалованные} statusUnanswered {без ответа} statusUnresponded {без ответа} other {{status}} } {type, select, discussion {обсуждения} question {вопросы} all {сообщения} other {{type}} } {cohortType, select, all {} group {в {cohort}} other {{cohortType}} } отсортировано по {sort, select, lastActivityAt {недавняя активность} commentCount {наибольшая активность} voteCount {наибольшее количество лайков} other {{sort}} }"
+  "discussions.posts.sort-filter.sortFilterStatus": "{own, select, false {Все} true {Собственные} other {{own}} } {status, select, statusAll {} statusUnread {непрочитанные} statusFollowing {отслеживаемые} statusReported {пожалованные} statusUnanswered {без ответа} statusUnresponded {без ответа} other {{status}} } {type, select, discussion {обсуждения} question {вопросы} all {сообщения} other {{type}} } {cohortType, select, all {} group {в {cohort}} other {{cohortType}} } отсортировано по {sort, select, lastActivityAt {недавняя активность} commentCount {наибольшая активность} voteCount {наибольшее количество лайков} other {{sort}} }",
+  "soa_footer_main.accessibility": "Доступность",
+  "soa_footer_main.allRightReserved": "Все права защищены",
+  "soa_footer_main.cookies": "Куки",
+  "soa_footer_main.generalConditions": "Общие условия",
+  "soa_footer_main.legalNotice": "Юридическое уведомление",
+  "soa_footer_main.privacy": "Конфиденциальность",
+  "soa_footer_main.support": "Поддержка и Помощь"
 }

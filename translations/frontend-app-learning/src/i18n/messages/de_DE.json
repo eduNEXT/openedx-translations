@@ -473,5 +473,12 @@
   "courseOutline.toggle.button": "Kursübersichtsleiste umschalten",
   "courseOutline.tray.title": "Kursübersicht",
   "courseOutline.completedUnit": "abgeschlossen Einheit",
-  "courseOutline.incompleteUnit": "Unvollständige Einheit"
+  "courseOutline.incompleteUnit": "Unvollständige Einheit",
+  "soa_footer_main.accessibility": "Barrierefreiheit",
+  "soa_footer_main.allRightReserved": "Alle Rechte vorbehalten",
+  "soa_footer_main.cookies": "Cookies",
+  "soa_footer_main.generalConditions": "Allgemeine Bedingungen",
+  "soa_footer_main.legalNotice": "Rechtlicher Hinweis",
+  "soa_footer_main.privacy": "Datenschutz",
+  "soa_footer_main.support": "Support und Hilfe"
 }

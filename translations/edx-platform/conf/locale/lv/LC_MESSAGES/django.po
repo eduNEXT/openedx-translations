@@ -14702,3 +14702,23 @@ msgid ""
 msgstr ""
 "{display_name} ir pieejama tikai reģistrētiem kursa dalībniekiem. Lai to "
 "apskatītu, pierakstieties vai reģistrējieties un reģistrējieties šajā kursā."
+
+#: lms/templates/footer.html:220
+msgid "General Conditions"
+msgstr "Vispārīgie noteikumi"
+
+#: lms/templates/footer.html:221
+msgid "Legal Notice"
+msgstr "Juridisks paziņojums"
+
+#: lms/templates/footer.html:223
+msgid "Cookies"
+msgstr "Sīkdatnes"
+
+#: lms/templates/footer.html:224
+msgid "Accessibility"
+msgstr "Pieejamība"
+
+#: lms/templates/footer.html:225
+msgid "Support and Help"
+msgstr "Atbalsts un Palīdzība"

@@ -473,5 +473,12 @@
   "courseOutline.toggle.button": "Attiva/disattiva la barra dei contenuti Corso",
   "courseOutline.tray.title": "Struttura del Corso",
   "courseOutline.completedUnit": "unità completata",
-  "courseOutline.incompleteUnit": "Unità incompleta"
+  "courseOutline.incompleteUnit": "Unità incompleta",
+  "soa_footer_main.accessibility": "Accessibilità",
+  "soa_footer_main.allRightReserved": "Tutti i diritti riservati",
+  "soa_footer_main.cookies": "Cookie",
+  "soa_footer_main.generalConditions": "Condizioni Generali",
+  "soa_footer_main.legalNotice": "Avviso Legale",
+  "soa_footer_main.privacy": "Privacy",
+  "soa_footer_main.support": "Supporto e Aiuto"
 }

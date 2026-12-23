@@ -2917,5 +2917,12 @@
   "course-authoring.pages-resources.app-settings-modal.reset-all-units": "Redefinir todas as unidades",
   "course-authoring.pages-resources.app-settings-modal.reset-all-units-tooltip.checked": "Redefina imediatamente quaisquer alterações no nível da postagem e marque &quot;Habilitar resumos&quot; em todas as postagens.",
   "course-authoring.pages-resources.app-settings-modal.reset-all-units-tooltip.unchecked": "Redefina imediatamente quaisquer alterações no nível da unidade e desmarque \"Habilitar resumos\" em todas as unidades.",
-  "course-authoring.pages-resources.app-settings-modal.reset": "Redefinir"
+  "course-authoring.pages-resources.app-settings-modal.reset": "Redefinir",
+  "soa_footer_main.accessibility": "Acessibilidade",
+  "soa_footer_main.allRightReserved": "Todos os direitos reservados",
+  "soa_footer_main.cookies": "Cookies",
+  "soa_footer_main.generalConditions": "Condições Gerais",
+  "soa_footer_main.legalNotice": "Aviso Legal",
+  "soa_footer_main.privacy": "Privacidade",
+  "soa_footer_main.support": "Suporte e Ajuda"
 }

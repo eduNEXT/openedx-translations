@@ -473,5 +473,12 @@
   "courseOutline.toggle.button": "Alihkan baki garis besar kursus",
   "courseOutline.tray.title": "Garis besar kursus",
   "courseOutline.completedUnit": "Unit yang sudah selesai",
-  "courseOutline.incompleteUnit": "Unit tidak lengkap"
+  "courseOutline.incompleteUnit": "Unit tidak lengkap",
+  "soa_footer_main.accessibility": "Aksesibilitas",
+  "soa_footer_main.allRightReserved": "Seluruh hak cipta",
+  "soa_footer_main.cookies": "Cookies",
+  "soa_footer_main.generalConditions": "Syarat Umum",
+  "soa_footer_main.legalNotice": "Pemberitahuan Hukum",
+  "soa_footer_main.privacy": "Privasi",
+  "soa_footer_main.support": "Dukungan dan Bantuan"
 }

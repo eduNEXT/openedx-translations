@@ -473,5 +473,12 @@
   "courseOutline.toggle.button": "Перемикання зміст курсу лотка",
   "courseOutline.tray.title": "структура курсу",
   "courseOutline.completedUnit": "Завершений блок",
-  "courseOutline.incompleteUnit": "Неповний блок"
+  "courseOutline.incompleteUnit": "Неповний блок",
+  "soa_footer_main.accessibility": "Доступність",
+  "soa_footer_main.allRightReserved": "Всі права захищено",
+  "soa_footer_main.cookies": "Файли cookie",
+  "soa_footer_main.generalConditions": "Загальні умови",
+  "soa_footer_main.legalNotice": "Юридичне повідомлення",
+  "soa_footer_main.privacy": "Конфіденційність",
+  "soa_footer_main.support": "Підтримка та Допомога"
 }

@@ -144,5 +144,12 @@
   "learner-dash.courseCard.banners.credit.requestCredit": "Meminta kredit",
   "learner-dash.courseCard.banners.credit.viewCredit": "Lihat kredit",
   "learner-dash.courseCard.banners.credit.viewDetails": "Lihat detail",
-  "learner-dash.page.title": "Beranda Peserta Didik | {siteName}"
+  "learner-dash.page.title": "Beranda Peserta Didik | {siteName}",
+  "soa_footer_main.accessibility": "Aksesibilitas",
+  "soa_footer_main.allRightReserved": "Seluruh hak cipta",
+  "soa_footer_main.cookies": "Cookies",
+  "soa_footer_main.generalConditions": "Syarat Umum",
+  "soa_footer_main.legalNotice": "Pemberitahuan Hukum",
+  "soa_footer_main.privacy": "Privasi",
+  "soa_footer_main.support": "Dukungan dan Bantuan"
 }

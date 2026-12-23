@@ -2917,5 +2917,12 @@
   "course-authoring.pages-resources.app-settings-modal.reset-all-units": "Перезавантажити всі модулі",
   "course-authoring.pages-resources.app-settings-modal.reset-all-units-tooltip.checked": "Негайно скиньте всі зміни на рівні модулів і встановіть прапорець «Увімкнути підсумки» для всіх модулів.",
   "course-authoring.pages-resources.app-settings-modal.reset-all-units-tooltip.unchecked": "Негайно скиньте всі зміни на рівні модулів і зніміть прапорець «Увімкнути підсумки» для всіх модулів.",
-  "course-authoring.pages-resources.app-settings-modal.reset": "Скинути"
+  "course-authoring.pages-resources.app-settings-modal.reset": "Скинути",
+  "soa_footer_main.accessibility": "Доступність",
+  "soa_footer_main.allRightReserved": "Всі права захищено",
+  "soa_footer_main.cookies": "Файли cookie",
+  "soa_footer_main.generalConditions": "Загальні умови",
+  "soa_footer_main.legalNotice": "Юридичне повідомлення",
+  "soa_footer_main.privacy": "Конфіденційність",
+  "soa_footer_main.support": "Підтримка та Допомога"
 }

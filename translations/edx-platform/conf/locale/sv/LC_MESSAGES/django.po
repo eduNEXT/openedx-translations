@@ -14544,3 +14544,23 @@ msgstr "Ange om utskrifterna visas som standard med videon."
 #: xmodule/video_block/video_xfields.py:123
 msgid "Show Transcript"
 msgstr "Visa transkript"
+
+#: lms/templates/footer.html:220
+msgid "General Conditions"
+msgstr "Allmänna villkor"
+
+#: lms/templates/footer.html:221
+msgid "Legal Notice"
+msgstr "Juridiskt meddelande"
+
+#: lms/templates/footer.html:223
+msgid "Cookies"
+msgstr "Cookies"
+
+#: lms/templates/footer.html:224
+msgid "Accessibility"
+msgstr "Tillgänglighet"
+
+#: lms/templates/footer.html:225
+msgid "Support and Help"
+msgstr "Support och Hjälp"

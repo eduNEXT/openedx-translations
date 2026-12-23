@@ -144,5 +144,12 @@
   "learner-dash.courseCard.banners.credit.requestCredit": "בקש נקודות זכות",
   "learner-dash.courseCard.banners.credit.viewCredit": "צפה בנקודות זכות",
   "learner-dash.courseCard.banners.credit.viewDetails": "צפה בפרטים",
-  "learner-dash.page.title": "בית הלומד | {siteName}"
+  "learner-dash.page.title": "בית הלומד | {siteName}",
+  "soa_footer_main.accessibility": "נגישות",
+  "soa_footer_main.allRightReserved": "כל הזכויות שמורות",
+  "soa_footer_main.cookies": "עוגיות",
+  "soa_footer_main.generalConditions": "תנאים כלליים",
+  "soa_footer_main.legalNotice": "הודעה משפטית",
+  "soa_footer_main.privacy": "פרטיות",
+  "soa_footer_main.support": "תמיכה ועזרה"
 }

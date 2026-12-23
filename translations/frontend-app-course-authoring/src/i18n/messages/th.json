@@ -2917,5 +2917,12 @@
   "course-authoring.pages-resources.app-settings-modal.reset-all-units": "รีเซ็ตหน่วยทั้งหมด",
   "course-authoring.pages-resources.app-settings-modal.reset-all-units-tooltip.checked": "รีเซ็ตการเปลี่ยนแปลงในระดับหน่วยทันทีและเลือก &quot;เปิดใช้งานการสรุป&quot; ในทุกหน่วย",
   "course-authoring.pages-resources.app-settings-modal.reset-all-units-tooltip.unchecked": "รีเซ็ตการเปลี่ยนแปลงระดับหน่วยทันที และยกเลิกการเลือก &quot;เปิดใช้งานการสรุป&quot; ในทุกหน่วย",
-  "course-authoring.pages-resources.app-settings-modal.reset": "รีเซ็ต"
+  "course-authoring.pages-resources.app-settings-modal.reset": "รีเซ็ต",
+  "soa_footer_main.accessibility": "การเข้าถึง",
+  "soa_footer_main.allRightReserved": "",
+  "soa_footer_main.cookies": "คุกกี้",
+  "soa_footer_main.generalConditions": "เงื่อนไขทั่วไป",
+  "soa_footer_main.legalNotice": "ประกาศทางกฎหมาย",
+  "soa_footer_main.privacy": "ความเป็นส่วนตัว",
+  "soa_footer_main.support": "การสนับสนุนและความช่วยเหลือ"
 }

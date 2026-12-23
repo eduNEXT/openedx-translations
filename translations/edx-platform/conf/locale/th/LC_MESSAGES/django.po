@@ -3394,7 +3394,7 @@ msgstr ""
 #: openedx/core/djangoapps/schedules/templates/schedules/edx_ace/courseupdate/email/footer.html:176
 #: themes/red-theme/lms/templates/ace_common/edx_ace/common/base_body.html:174
 msgid "All rights reserved"
-msgstr "สงวนลิขสิทธิ์"
+msgstr ""
 
 #. Translators:  This text is bound to the HTML 'title' element of the page
 #. and appears
@@ -13906,3 +13906,27 @@ msgid ""
 msgstr ""
 "{display_name} สามารถเข้าใช้ได้เฉพาะผู้เรียนที่ลงทะเบียนแล้วเท่านั้น "
 "ลงชื่อเข้าใช้หรือลงทะเบียน และลงทะเบียนในหลักสูตรนี้เพื่อดู"
+
+#: lms/templates/footer.html:220
+msgid "General Conditions"
+msgstr "เงื่อนไขทั่วไป"
+
+#: lms/templates/footer.html:221
+msgid "Legal Notice"
+msgstr "ประกาศทางกฎหมาย"
+
+#: lms/templates/footer.html:222
+msgid "Privacy"
+msgstr "ความเป็นส่วนตัว"
+
+#: lms/templates/footer.html:223
+msgid "Cookies"
+msgstr "คุกกี้"
+
+#: lms/templates/footer.html:224
+msgid "Accessibility"
+msgstr "การเข้าถึง"
+
+#: lms/templates/footer.html:225
+msgid "Support and Help"
+msgstr "การสนับสนุนและความช่วยเหลือ"

@@ -473,5 +473,12 @@
   "courseOutline.toggle.button": "Εναλλαγή δίσκου περιγράμματος μαθήματος",
   "courseOutline.tray.title": "Περίγραμμα μαθήματος",
   "courseOutline.completedUnit": "Ολοκληρωμένη μονάδα",
-  "courseOutline.incompleteUnit": "Ατελής μονάδα"
+  "courseOutline.incompleteUnit": "Ατελής μονάδα",
+  "soa_footer_main.accessibility": "Προσβασιμότητα",
+  "soa_footer_main.allRightReserved": "",
+  "soa_footer_main.cookies": "Cookies",
+  "soa_footer_main.generalConditions": "Γενικοί Όροι",
+  "soa_footer_main.legalNotice": "Νομική Ειδοποίηση",
+  "soa_footer_main.privacy": "Απόρρητο",
+  "soa_footer_main.support": "Υποστήριξη και Βοήθεια"
 }

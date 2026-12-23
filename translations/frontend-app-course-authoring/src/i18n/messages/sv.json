@@ -2917,5 +2917,12 @@
   "course-authoring.pages-resources.app-settings-modal.reset-all-units": "Återställ alla enheter",
   "course-authoring.pages-resources.app-settings-modal.reset-all-units-tooltip.checked": "Återställ omedelbart alla ändringar på enhetsnivå och markera \"Aktivera sammanfattningar\" på alla enheter.",
   "course-authoring.pages-resources.app-settings-modal.reset-all-units-tooltip.unchecked": "Återställ omedelbart alla ändringar på enhetsnivå och avmarkera \"Aktivera sammanfattningar\" på alla enheter.",
-  "course-authoring.pages-resources.app-settings-modal.reset": "Återställa"
+  "course-authoring.pages-resources.app-settings-modal.reset": "Återställa",
+  "soa_footer_main.accessibility": "Tillgänglighet",
+  "soa_footer_main.allRightReserved": "Alla rättigheter förbehållna",
+  "soa_footer_main.cookies": "Cookies",
+  "soa_footer_main.generalConditions": "Allmänna villkor",
+  "soa_footer_main.legalNotice": "Juridiskt meddelande",
+  "soa_footer_main.privacy": "Integritet",
+  "soa_footer_main.support": "Support och Hjälp"
 }

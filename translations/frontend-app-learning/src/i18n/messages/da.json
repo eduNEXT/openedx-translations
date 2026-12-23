@@ -473,5 +473,12 @@
   "courseOutline.toggle.button": "Skift til kursusoversigtsbakke",
   "courseOutline.tray.title": "Kursusoversigt",
   "courseOutline.completedUnit": "Færdiggjort enhed",
-  "courseOutline.incompleteUnit": "Ufuldstændig enhed"
+  "courseOutline.incompleteUnit": "Ufuldstændig enhed",
+  "soa_footer_main.accessibility": "Tilgængelighed",
+  "soa_footer_main.allRightReserved": "Eftertryk forbudt",
+  "soa_footer_main.cookies": "Cookies",
+  "soa_footer_main.generalConditions": "Generelle betingelser",
+  "soa_footer_main.legalNotice": "Juridisk meddelelse",
+  "soa_footer_main.privacy": "Privatliv",
+  "soa_footer_main.support": "Support og Hjælp"
 }

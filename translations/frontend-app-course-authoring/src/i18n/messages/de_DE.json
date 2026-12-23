@@ -2917,5 +2917,12 @@
   "course-authoring.pages-resources.app-settings-modal.reset-all-units": "Alle Einheiten zurücksetzen",
   "course-authoring.pages-resources.app-settings-modal.reset-all-units-tooltip.checked": "Setzen Sie alle Änderungen auf Einheitenebene sofort zurück und aktivieren Sie die Option „Zusammenfassungen zulassen “ auf allen Einheiten.",
   "course-authoring.pages-resources.app-settings-modal.reset-all-units-tooltip.unchecked": "Setzen Sie alle Änderungen auf Einheitenebene sofort zurück und deaktivieren Sie „Zusammenfassungen zulassen “ auf allen Einheiten.",
-  "course-authoring.pages-resources.app-settings-modal.reset": "Zurücksetzen"
+  "course-authoring.pages-resources.app-settings-modal.reset": "Zurücksetzen",
+  "soa_footer_main.accessibility": "Barrierefreiheit",
+  "soa_footer_main.allRightReserved": "Alle Rechte vorbehalten",
+  "soa_footer_main.cookies": "Cookies",
+  "soa_footer_main.generalConditions": "Allgemeine Bedingungen",
+  "soa_footer_main.legalNotice": "Rechtlicher Hinweis",
+  "soa_footer_main.privacy": "Datenschutz",
+  "soa_footer_main.support": "Support und Hilfe"
 }

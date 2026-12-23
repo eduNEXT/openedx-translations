@@ -14785,3 +14785,27 @@ msgid ""
 msgstr ""
 "{display_name} केवल नामांकित शिक्षार्थियों के लिए सुलभ है। इसे देखने के लिए "
 "साइन इन या रजिस्टर करें, और इस कोर्स में दाखिला लें।"
+
+#: lms/templates/footer.html:220
+msgid "General Conditions"
+msgstr "सामान्य शर्तें"
+
+#: lms/templates/footer.html:221
+msgid "Legal Notice"
+msgstr "कानूनी नोटिस"
+
+#: lms/templates/footer.html:222
+msgid "Privacy"
+msgstr "गोपनीयता"
+
+#: lms/templates/footer.html:223
+msgid "Cookies"
+msgstr "कुकीज़"
+
+#: lms/templates/footer.html:224
+msgid "Accessibility"
+msgstr "अभिगम्यता"
+
+#: lms/templates/footer.html:225
+msgid "Support and Help"
+msgstr "सहायता और मदद"

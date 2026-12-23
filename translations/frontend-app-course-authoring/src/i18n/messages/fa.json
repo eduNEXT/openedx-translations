@@ -2917,5 +2917,12 @@
   "course-authoring.pages-resources.app-settings-modal.reset-all-units": "تنظیم مجدد همه واحدها",
   "course-authoring.pages-resources.app-settings-modal.reset-all-units-tooltip.checked": "فوراً هرگونه تغییر در سطح واحد را بازنشانی کنید و گزینه «فعال کردن خلاصه‌ها» را در همه واحدها تیک بزنید.",
   "course-authoring.pages-resources.app-settings-modal.reset-all-units-tooltip.unchecked": "فوراً هرگونه تغییر در سطح واحد را بازنشانی کنید و تیک گزینه «فعال کردن خلاصه‌ها» را در همه واحدها بردارید.",
-  "course-authoring.pages-resources.app-settings-modal.reset": "بازنشانی"
+  "course-authoring.pages-resources.app-settings-modal.reset": "بازنشانی",
+  "soa_footer_main.accessibility": "دسترس‌پذیری",
+  "soa_footer_main.allRightReserved": "تمامی حقوق محفوظ است",
+  "soa_footer_main.cookies": "کوکی‌ها",
+  "soa_footer_main.generalConditions": "شرایط عمومی",
+  "soa_footer_main.legalNotice": "اطلاعیه قانونی",
+  "soa_footer_main.privacy": "حریم خصوصی",
+  "soa_footer_main.support": "پشتیبانی و کمک"
 }

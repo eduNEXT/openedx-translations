@@ -473,5 +473,12 @@
   "courseOutline.toggle.button": "Alternar bandeja de esboço do curso",
   "courseOutline.tray.title": "Esboço do curso",
   "courseOutline.completedUnit": "Postagem Concluída",
-  "courseOutline.incompleteUnit": "postagem incompleta"
+  "courseOutline.incompleteUnit": "postagem incompleta",
+  "soa_footer_main.accessibility": "Acessibilidade",
+  "soa_footer_main.allRightReserved": "Todos os direitos reservados",
+  "soa_footer_main.cookies": "Cookies",
+  "soa_footer_main.generalConditions": "Condições Gerais",
+  "soa_footer_main.legalNotice": "Aviso Legal",
+  "soa_footer_main.privacy": "Privacidade",
+  "soa_footer_main.support": "Suporte e Ajuda"
 }

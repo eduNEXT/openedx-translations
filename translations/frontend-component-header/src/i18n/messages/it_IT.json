@@ -34,5 +34,6 @@
   "header.label.courseOutline": "Torna alla struttura del corso in Studio",
   "header.label.search.nav": "Cerca il contenuto",
   "header.menu.soa.blog.label": "Blog",
-  "header.menu.soa.whoWeAre.label": "Chi siamo"
+  "header.menu.soa.whoWeAre.label": "Chi siamo",
+  "header.menu.soa.search.label": "Cerca"
 }

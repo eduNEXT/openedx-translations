@@ -473,5 +473,12 @@
   "courseOutline.toggle.button": "కోర్స్ అవుట్‌లైన్ ట్రేను టోగుల్ చేయండి",
   "courseOutline.tray.title": "కోర్సు రూపురేఖలు",
   "courseOutline.completedUnit": "పూర్తయిన యూనిట్",
-  "courseOutline.incompleteUnit": "అసంపూర్ణ యూనిట్"
+  "courseOutline.incompleteUnit": "అసంపూర్ణ యూనిట్",
+  "soa_footer_main.accessibility": "అందుబాటు",
+  "soa_footer_main.allRightReserved": "",
+  "soa_footer_main.cookies": "కుకీలు",
+  "soa_footer_main.generalConditions": "సాధారణ నిబంధనలు",
+  "soa_footer_main.legalNotice": "చట్టపరమైన నోటీసు",
+  "soa_footer_main.privacy": "గోప్యత",
+  "soa_footer_main.support": "మద్దతు మరియు సహాయం"
 }

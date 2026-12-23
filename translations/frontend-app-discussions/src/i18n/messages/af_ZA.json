@@ -233,5 +233,12 @@
   "discussions.posts.sort.lastActivity": "",
   "discussions.posts.sort.commentCount": "",
   "discussions.posts.sort.voteCount": "",
-  "discussions.posts.sort-filter.sortFilterStatus": ""
+  "discussions.posts.sort-filter.sortFilterStatus": "",
+  "soa_footer_main.accessibility": "Toeganklikheid",
+  "soa_footer_main.allRightReserved": "Alle regte voorbehou",
+  "soa_footer_main.cookies": "Koekies",
+  "soa_footer_main.generalConditions": "Algemene Voorwaardes",
+  "soa_footer_main.legalNotice": "Regskennis",
+  "soa_footer_main.privacy": "Privaatheid",
+  "soa_footer_main.support": "Ondersteuning en Hulp"
 }

@@ -14883,3 +14883,23 @@ msgid ""
 msgstr ""
 "{display_name} faqat ro'yxatdan o'tgan talabalar uchun ochiq. Tizimga kiring"
 " yoki roʻyxatdan oʻting va uni koʻrish uchun ushbu kursga yoziling."
+
+#: lms/templates/footer.html:220
+msgid "General Conditions"
+msgstr "Umumiy shartlar"
+
+#: lms/templates/footer.html:221
+msgid "Legal Notice"
+msgstr "Yuridik bildirishnoma"
+
+#: lms/templates/footer.html:223
+msgid "Cookies"
+msgstr "Kukilar"
+
+#: lms/templates/footer.html:224
+msgid "Accessibility"
+msgstr "Imkoniyat"
+
+#: lms/templates/footer.html:225
+msgid "Support and Help"
+msgstr "Qo'llab-quvvatlash va Yordam"

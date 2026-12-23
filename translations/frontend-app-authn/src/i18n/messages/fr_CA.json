@@ -180,5 +180,12 @@
   "register.page.terms.of.service.and.honor.code": "En créant un compte, vous acceptez le {tosAndHonorCode} et vous reconnaissez que {platformName} et chaque membre traitent vos données personnelles conformément au {privacyPolicy}.",
   "register.page.honor.code": "J'accepte le {tosAndHonorCode}de la plateforme {platformName}",
   "register.page.terms.of.service": "J'accepte les {termsOfService} de la plateforme {platformName}",
-  "error.notfound.page.title": "Page introuvable | {siteName}"
+  "error.notfound.page.title": "Page introuvable | {siteName}",
+  "soa_footer_main.accessibility": "Accessibilité",
+  "soa_footer_main.allRightReserved": "Tous droits réservés",
+  "soa_footer_main.cookies": "Cookies",
+  "soa_footer_main.generalConditions": "Conditions générales",
+  "soa_footer_main.legalNotice": "Avis juridique",
+  "soa_footer_main.privacy": "Vie privée",
+  "soa_footer_main.support": "Soutien et Aide"
 }

@@ -473,5 +473,12 @@
   "courseOutline.toggle.button": "החלף את תפריט תוכן הקורס",
   "courseOutline.tray.title": "תוכנית הקורס",
   "courseOutline.completedUnit": "הושלמה יחידה",
-  "courseOutline.incompleteUnit": "יחידה לא שלמה"
+  "courseOutline.incompleteUnit": "יחידה לא שלמה",
+  "soa_footer_main.accessibility": "נגישות",
+  "soa_footer_main.allRightReserved": "כל הזכויות שמורות",
+  "soa_footer_main.cookies": "עוגיות",
+  "soa_footer_main.generalConditions": "תנאים כלליים",
+  "soa_footer_main.legalNotice": "הודעה משפטית",
+  "soa_footer_main.privacy": "פרטיות",
+  "soa_footer_main.support": "תמיכה ועזרה"
 }

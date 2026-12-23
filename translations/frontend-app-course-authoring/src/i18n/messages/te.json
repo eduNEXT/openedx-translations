@@ -2917,5 +2917,12 @@
   "course-authoring.pages-resources.app-settings-modal.reset-all-units": "అన్ని యూనిట్లను రీసెట్ చేయండి",
   "course-authoring.pages-resources.app-settings-modal.reset-all-units-tooltip.checked": "ఏవైనా యూనిట్-స్థాయి మార్పులను వెంటనే రీసెట్ చేయండి మరియు అన్ని యూనిట్లలో \"సారాంశాలను ప్రారంభించు\"ని తనిఖీ చేయండి.",
   "course-authoring.pages-resources.app-settings-modal.reset-all-units-tooltip.unchecked": "ఏవైనా యూనిట్-స్థాయి మార్పులను వెంటనే రీసెట్ చేయండి మరియు అన్ని యూనిట్లలో \"సారాంశాలను ప్రారంభించు\" ఎంపికను తీసివేయండి.",
-  "course-authoring.pages-resources.app-settings-modal.reset": "రీసెట్"
+  "course-authoring.pages-resources.app-settings-modal.reset": "రీసెట్",
+  "soa_footer_main.accessibility": "అందుబాటు",
+  "soa_footer_main.allRightReserved": "",
+  "soa_footer_main.cookies": "కుకీలు",
+  "soa_footer_main.generalConditions": "సాధారణ నిబంధనలు",
+  "soa_footer_main.legalNotice": "చట్టపరమైన నోటీసు",
+  "soa_footer_main.privacy": "గోప్యత",
+  "soa_footer_main.support": "మద్దతు మరియు సహాయం"
 }

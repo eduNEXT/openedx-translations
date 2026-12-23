@@ -34,5 +34,6 @@
   "header.label.courseOutline": "Επιστροφή στο σχεδιάγραμμα του μαθήματος στο Studio",
   "header.label.search.nav": "Αναζήτηση περιεχομένου",
   "header.menu.soa.blog.label": "Ιστολόγιο",
-  "header.menu.soa.whoWeAre.label": "Ποιοι είμαστε"
+  "header.menu.soa.whoWeAre.label": "Ποιοι είμαστε",
+  "header.menu.soa.search.label": "Αναζήτηση"
 }

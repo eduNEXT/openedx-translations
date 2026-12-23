@@ -473,5 +473,12 @@
   "courseOutline.toggle.button": "",
   "courseOutline.tray.title": "طرح کلی دوره",
   "courseOutline.completedUnit": "واحد تکمیل شده",
-  "courseOutline.incompleteUnit": "واحد ناقص"
+  "courseOutline.incompleteUnit": "واحد ناقص",
+  "soa_footer_main.accessibility": "دسترس‌پذیری",
+  "soa_footer_main.allRightReserved": "تمامی حقوق محفوظ است",
+  "soa_footer_main.cookies": "کوکی‌ها",
+  "soa_footer_main.generalConditions": "شرایط عمومی",
+  "soa_footer_main.legalNotice": "اطلاعیه قانونی",
+  "soa_footer_main.privacy": "حریم خصوصی",
+  "soa_footer_main.support": "پشتیبانی و کمک"
 }

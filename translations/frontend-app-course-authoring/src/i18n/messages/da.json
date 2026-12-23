@@ -2917,5 +2917,12 @@
   "course-authoring.pages-resources.app-settings-modal.reset-all-units": "Nulstil alle enheder",
   "course-authoring.pages-resources.app-settings-modal.reset-all-units-tooltip.checked": "Nulstil straks alle ændringer på enhedsniveau og marker \"Aktiver oversigter\" på alle enheder.",
   "course-authoring.pages-resources.app-settings-modal.reset-all-units-tooltip.unchecked": "Nulstil straks eventuelle ændringer på enhedsniveau og fjern markeringen af \"Aktivér oversigter\" på alle enheder.",
-  "course-authoring.pages-resources.app-settings-modal.reset": "Nulstil"
+  "course-authoring.pages-resources.app-settings-modal.reset": "Nulstil",
+  "soa_footer_main.accessibility": "Tilgængelighed",
+  "soa_footer_main.allRightReserved": "Eftertryk forbudt",
+  "soa_footer_main.cookies": "Cookies",
+  "soa_footer_main.generalConditions": "Generelle betingelser",
+  "soa_footer_main.legalNotice": "Juridisk meddelelse",
+  "soa_footer_main.privacy": "Privatliv",
+  "soa_footer_main.support": "Support og Hjælp"
 }

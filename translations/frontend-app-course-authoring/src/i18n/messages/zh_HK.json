@@ -2917,5 +2917,12 @@
   "course-authoring.pages-resources.app-settings-modal.reset-all-units": "重設所有單位",
   "course-authoring.pages-resources.app-settings-modal.reset-all-units-tooltip.checked": "立即重設任何單位層級的變更並檢查所有單位的「啟用摘要」。",
   "course-authoring.pages-resources.app-settings-modal.reset-all-units-tooltip.unchecked": "立即重置任何單位層級的更改，並取消選取所有單位的「啟用摘要」。",
-  "course-authoring.pages-resources.app-settings-modal.reset": "重置"
+  "course-authoring.pages-resources.app-settings-modal.reset": "重置",
+  "soa_footer_main.accessibility": "無障礙",
+  "soa_footer_main.allRightReserved": "版權所有",
+  "soa_footer_main.cookies": "Cookie",
+  "soa_footer_main.generalConditions": "一般条款",
+  "soa_footer_main.legalNotice": "法律声明",
+  "soa_footer_main.privacy": "私隱",
+  "soa_footer_main.support": "支援與幫助"
 }

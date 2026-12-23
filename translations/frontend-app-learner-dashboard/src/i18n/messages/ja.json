@@ -144,5 +144,12 @@
   "learner-dash.courseCard.banners.credit.requestCredit": "クレジットを申請",
   "learner-dash.courseCard.banners.credit.viewCredit": "クレジットを表示",
   "learner-dash.courseCard.banners.credit.viewDetails": "詳細を見る",
-  "learner-dash.page.title": "学習者ホーム | {siteName}"
+  "learner-dash.page.title": "学習者ホーム | {siteName}",
+  "soa_footer_main.accessibility": "アクセシビリティ",
+  "soa_footer_main.allRightReserved": "すべての権利を保有",
+  "soa_footer_main.cookies": "Cookie",
+  "soa_footer_main.generalConditions": "一般条件",
+  "soa_footer_main.legalNotice": "法的通知",
+  "soa_footer_main.privacy": "プライバシー",
+  "soa_footer_main.support": "サポートとヘルプ"
 }

@@ -14604,3 +14604,23 @@ msgid ""
 msgstr ""
 "{display_name} فقط برای زبان آموزان ثبت نام شده قابل دسترسی است. وارد شوید "
 "یا ثبت نام کنید و برای مشاهده در این دوره ثبت نام کنید."
+
+#: lms/templates/footer.html:220
+msgid "General Conditions"
+msgstr "شرایط عمومی"
+
+#: lms/templates/footer.html:221
+msgid "Legal Notice"
+msgstr "اطلاعیه قانونی"
+
+#: lms/templates/footer.html:223
+msgid "Cookies"
+msgstr "کوکی‌ها"
+
+#: lms/templates/footer.html:224
+msgid "Accessibility"
+msgstr "دسترس‌پذیری"
+
+#: lms/templates/footer.html:225
+msgid "Support and Help"
+msgstr "پشتیبانی و کمک"

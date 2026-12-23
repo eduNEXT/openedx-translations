@@ -34,5 +34,6 @@
   "header.label.courseOutline": "Вернуться к структуре курса в Студии",
   "header.label.search.nav": "Поиск контента",
   "header.menu.soa.blog.label": "Блог",
-  "header.menu.soa.whoWeAre.label": "Кто мы"
+  "header.menu.soa.whoWeAre.label": "Кто мы",
+  "header.menu.soa.search.label": "Поиск"
 }

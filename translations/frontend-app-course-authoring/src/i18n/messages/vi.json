@@ -2917,5 +2917,12 @@
   "course-authoring.pages-resources.app-settings-modal.reset-all-units": "Đặt lại tất cả các bài học",
   "course-authoring.pages-resources.app-settings-modal.reset-all-units-tooltip.checked": "Ngay lập tức thiết lập lại mọi thay đổi ở cấp độ đơn vị và chọn \"Bật tóm tắt\" trên tất cả các bài học.",
   "course-authoring.pages-resources.app-settings-modal.reset-all-units-tooltip.unchecked": "Ngay lập tức thiết lập lại mọi thay đổi ở cấp độ bài học và bỏ chọn \"Bật tóm tắt\" trên tất cả các bài học.",
-  "course-authoring.pages-resources.app-settings-modal.reset": "Cài lại"
+  "course-authoring.pages-resources.app-settings-modal.reset": "Cài lại",
+  "soa_footer_main.accessibility": "Khả năng tiếp cận",
+  "soa_footer_main.allRightReserved": "Đã đăng ký Bản quyền",
+  "soa_footer_main.cookies": "Cookie",
+  "soa_footer_main.generalConditions": "Điều kiện chung",
+  "soa_footer_main.legalNotice": "Thông báo pháp lý",
+  "soa_footer_main.privacy": "Quyền riêng tư",
+  "soa_footer_main.support": "Hỗ trợ và Trợ giúp"
 }

@@ -144,5 +144,12 @@
   "learner-dash.courseCard.banners.credit.requestCredit": "Anmod om kredit",
   "learner-dash.courseCard.banners.credit.viewCredit": "Vis Kredit",
   "learner-dash.courseCard.banners.credit.viewDetails": "Se Detaljer",
-  "learner-dash.page.title": "Kursistforside | {siteName}"
+  "learner-dash.page.title": "Kursistforside | {siteName}",
+  "soa_footer_main.accessibility": "Tilgængelighed",
+  "soa_footer_main.allRightReserved": "Eftertryk forbudt",
+  "soa_footer_main.cookies": "Cookies",
+  "soa_footer_main.generalConditions": "Generelle betingelser",
+  "soa_footer_main.legalNotice": "Juridisk meddelelse",
+  "soa_footer_main.privacy": "Privatliv",
+  "soa_footer_main.support": "Support og Hjælp"
 }

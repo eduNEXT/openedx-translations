@@ -233,5 +233,12 @@
   "discussions.posts.sort.lastActivity": "",
   "discussions.posts.sort.commentCount": "",
   "discussions.posts.sort.voteCount": "",
-  "discussions.posts.sort-filter.sortFilterStatus": ""
+  "discussions.posts.sort-filter.sortFilterStatus": "",
+  "soa_footer_main.accessibility": "అందుబాటు",
+  "soa_footer_main.allRightReserved": "",
+  "soa_footer_main.cookies": "కుకీలు",
+  "soa_footer_main.generalConditions": "సాధారణ నిబంధనలు",
+  "soa_footer_main.legalNotice": "చట్టపరమైన నోటీసు",
+  "soa_footer_main.privacy": "గోప్యత",
+  "soa_footer_main.support": "మద్దతు మరియు సహాయం"
 }

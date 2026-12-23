@@ -330,5 +330,12 @@
   "id.verification.requirements.card.device.text": "",
   "id.verification.account.name.summary.alert": "",
   "idv.submission.alert.error": "لقد واجهنا خللاً فنياً خلال محاولتنا تقديم إثباتٍ للهوية. قد تكون هذه مشكلة مؤقتة، لذلك حاول مجدداً في بِضع دقائق. وإن بقيت المشكلة، فمن فضلك تفضل بزيارة {support_link} للمساعدة.",
-  "id.verification.account.name.edit": ""
+  "id.verification.account.name.edit": "",
+  "soa_footer_main.accessibility": "إمكانية الوصول",
+  "soa_footer_main.allRightReserved": "جميع الحقوق محفوظة",
+  "soa_footer_main.cookies": "ملفات تعريف الارتباط",
+  "soa_footer_main.generalConditions": "الشروط العامة",
+  "soa_footer_main.legalNotice": "إشعار قانوني",
+  "soa_footer_main.privacy": "الخصوصية",
+  "soa_footer_main.support": "الدعم والمساعدة"
 }

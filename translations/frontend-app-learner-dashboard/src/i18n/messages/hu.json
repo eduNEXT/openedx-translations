@@ -144,5 +144,12 @@
   "learner-dash.courseCard.banners.credit.requestCredit": "Kredit kérelme",
   "learner-dash.courseCard.banners.credit.viewCredit": "Kredit megtekintése",
   "learner-dash.courseCard.banners.credit.viewDetails": "Részletek megtekintése",
-  "learner-dash.page.title": "Tanulói kezdőlap | {siteName}"
+  "learner-dash.page.title": "Tanulói kezdőlap | {siteName}",
+  "soa_footer_main.accessibility": "Akadálymentesség",
+  "soa_footer_main.allRightReserved": "Minden jog fenntartva",
+  "soa_footer_main.cookies": "Sütik",
+  "soa_footer_main.generalConditions": "Általános feltételek",
+  "soa_footer_main.legalNotice": "Jogi nyilatkozat",
+  "soa_footer_main.privacy": "Adatvédelem",
+  "soa_footer_main.support": "Támogatás és Segítség"
 }

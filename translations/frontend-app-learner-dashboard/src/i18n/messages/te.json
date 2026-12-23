@@ -144,5 +144,12 @@
   "learner-dash.courseCard.banners.credit.requestCredit": "క్రెడిట్ అభ్యర్థించండి",
   "learner-dash.courseCard.banners.credit.viewCredit": "క్రెడిట్‌ని వీక్షించండి",
   "learner-dash.courseCard.banners.credit.viewDetails": "వివరాలను వీక్షించండి",
-  "learner-dash.page.title": ""
+  "learner-dash.page.title": "",
+  "soa_footer_main.accessibility": "అందుబాటు",
+  "soa_footer_main.allRightReserved": "",
+  "soa_footer_main.cookies": "కుకీలు",
+  "soa_footer_main.generalConditions": "సాధారణ నిబంధనలు",
+  "soa_footer_main.legalNotice": "చట్టపరమైన నోటీసు",
+  "soa_footer_main.privacy": "గోప్యత",
+  "soa_footer_main.support": "మద్దతు మరియు సహాయం"
 }

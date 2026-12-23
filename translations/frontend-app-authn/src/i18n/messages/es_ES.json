@@ -180,5 +180,12 @@
   "register.page.terms.of.service.and.honor.code": "Al crear una cuenta, acepta {tosAndHonorCode} y reconoce que {platformName} y cada Miembro procesan sus datos personales de acuerdo con {privacyPolicy} .",
   "register.page.honor.code": "Acepto las {platformName} {tosAndHonorCode}",
   "register.page.terms.of.service": "Acepto las {platformName} {termsOfService}",
-  "error.notfound.page.title": "Página no encontrada | {siteName}"
+  "error.notfound.page.title": "Página no encontrada | {siteName}",
+  "soa_footer_main.accessibility": "Accesibilidad",
+  "soa_footer_main.allRightReserved": "Todos los derechos están reservados",
+  "soa_footer_main.cookies": "Cookies",
+  "soa_footer_main.generalConditions": "Condiciones Generales",
+  "soa_footer_main.legalNotice": "Aviso Legal",
+  "soa_footer_main.privacy": "Privacidad",
+  "soa_footer_main.support": "Soporte y Ayuda"
 }

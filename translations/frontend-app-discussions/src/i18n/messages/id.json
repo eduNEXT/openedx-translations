@@ -233,5 +233,12 @@
   "discussions.posts.sort.lastActivity": "Aktivitas Terbaru",
   "discussions.posts.sort.commentCount": "Aktivitas Terbanyak",
   "discussions.posts.sort.voteCount": "Most likes",
-  "discussions.posts.sort-filter.sortFilterStatus": "{own, select, false {Semua} true {Milik Sendiri} other {{own}} } {status, select, statusAll {} statusUnread {belum dibaca} statusFollowing {diikuti} statusReported {dilaporkan} statusUnanswered {belum terjawab} statusUnresponded {belum ditanggapi} other {{status}} } {type, select, discussion {diskusi} question {pertanyaan} all {postingan} other {{type}} } {cohortType, select, all {} group {dalam {cohort}} other {{cohortType}} } diurutkan berdasarkan {sort, select, lastActivityAt {aktivitas terbaru} commentCount {aktivitas terbanyak} voteCount {suka terbanyak} other {{sort}} }"
+  "discussions.posts.sort-filter.sortFilterStatus": "{own, select, false {Semua} true {Milik Sendiri} other {{own}} } {status, select, statusAll {} statusUnread {belum dibaca} statusFollowing {diikuti} statusReported {dilaporkan} statusUnanswered {belum terjawab} statusUnresponded {belum ditanggapi} other {{status}} } {type, select, discussion {diskusi} question {pertanyaan} all {postingan} other {{type}} } {cohortType, select, all {} group {dalam {cohort}} other {{cohortType}} } diurutkan berdasarkan {sort, select, lastActivityAt {aktivitas terbaru} commentCount {aktivitas terbanyak} voteCount {suka terbanyak} other {{sort}} }",
+  "soa_footer_main.accessibility": "Aksesibilitas",
+  "soa_footer_main.allRightReserved": "Seluruh hak cipta",
+  "soa_footer_main.cookies": "Cookies",
+  "soa_footer_main.generalConditions": "Syarat Umum",
+  "soa_footer_main.legalNotice": "Pemberitahuan Hukum",
+  "soa_footer_main.privacy": "Privasi",
+  "soa_footer_main.support": "Dukungan dan Bantuan"
 }

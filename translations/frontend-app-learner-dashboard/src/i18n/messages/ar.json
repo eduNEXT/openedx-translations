@@ -144,5 +144,12 @@
   "learner-dash.courseCard.banners.credit.requestCredit": "اطلب ساعات معتمدة",
   "learner-dash.courseCard.banners.credit.viewCredit": "اعرض الساعات الدراسية المعتمدة",
   "learner-dash.courseCard.banners.credit.viewDetails": "اعرض التفاصيل",
-  "learner-dash.page.title": "الصفحة الرئيسية للمتعلم | {siteName}"
+  "learner-dash.page.title": "الصفحة الرئيسية للمتعلم | {siteName}",
+  "soa_footer_main.accessibility": "إمكانية الوصول",
+  "soa_footer_main.allRightReserved": "جميع الحقوق محفوظة",
+  "soa_footer_main.cookies": "ملفات تعريف الارتباط",
+  "soa_footer_main.generalConditions": "الشروط العامة",
+  "soa_footer_main.legalNotice": "إشعار قانوني",
+  "soa_footer_main.privacy": "الخصوصية",
+  "soa_footer_main.support": "الدعم والمساعدة"
 }

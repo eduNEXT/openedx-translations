@@ -180,5 +180,12 @@
   "register.page.terms.of.service.and.honor.code": "Создавая учётную запись, вы соглашаетесь с {tosAndHonorCode} и подтверждаете, что {platformName} и каждый Участник обрабатывают ваши персональные данные в соответствии с {privacyPolicy}.",
   "register.page.honor.code": "Я согласен с {platformName} {tosAndHonorCode}",
   "register.page.terms.of.service": "Я согласен с {platformName}&nbsp;{termsOfService}",
-  "error.notfound.page.title": "Страница не найдена | {siteName}"
+  "error.notfound.page.title": "Страница не найдена | {siteName}",
+  "soa_footer_main.accessibility": "Доступность",
+  "soa_footer_main.allRightReserved": "Все права защищены",
+  "soa_footer_main.cookies": "Куки",
+  "soa_footer_main.generalConditions": "Общие условия",
+  "soa_footer_main.legalNotice": "Юридическое уведомление",
+  "soa_footer_main.privacy": "Конфиденциальность",
+  "soa_footer_main.support": "Поддержка и Помощь"
 }

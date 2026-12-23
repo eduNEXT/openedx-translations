@@ -473,5 +473,12 @@
   "courseOutline.toggle.button": "切换课程概述托盘",
   "courseOutline.tray.title": "课程概述",
   "courseOutline.completedUnit": "完成单元",
-  "courseOutline.incompleteUnit": "不完整单元"
+  "courseOutline.incompleteUnit": "不完整单元",
+  "soa_footer_main.accessibility": "无障碍",
+  "soa_footer_main.allRightReserved": "保留所有权利",
+  "soa_footer_main.cookies": "Cookie",
+  "soa_footer_main.generalConditions": "一般条款",
+  "soa_footer_main.legalNotice": "法律声明",
+  "soa_footer_main.privacy": "隐私",
+  "soa_footer_main.support": "支持与帮助"
 }

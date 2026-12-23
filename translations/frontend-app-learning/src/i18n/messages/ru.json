@@ -473,5 +473,12 @@
   "courseOutline.toggle.button": "Переключить лоток с планом курса",
   "courseOutline.tray.title": "План курса",
   "courseOutline.completedUnit": "Завершенный раздел",
-  "courseOutline.incompleteUnit": "Неполный блок"
+  "courseOutline.incompleteUnit": "Неполный блок",
+  "soa_footer_main.accessibility": "Доступность",
+  "soa_footer_main.allRightReserved": "Все права защищены",
+  "soa_footer_main.cookies": "Куки",
+  "soa_footer_main.generalConditions": "Общие условия",
+  "soa_footer_main.legalNotice": "Юридическое уведомление",
+  "soa_footer_main.privacy": "Конфиденциальность",
+  "soa_footer_main.support": "Поддержка и Помощь"
 }

@@ -144,5 +144,6 @@
   "learner-dash.courseCard.banners.credit.requestCredit": "Demander un crédit",
   "learner-dash.courseCard.banners.credit.viewCredit": "Voir le crédit",
   "learner-dash.courseCard.banners.credit.viewDetails": "Voir les détails",
-  "learner-dash.page.title": "Accueil de l'apprenant | {siteName}"
+  "learner-dash.page.title": "Accueil de l'apprenant | {siteName}",
+  "soa_footer_main.allRightReserved": ""
 }

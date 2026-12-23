@@ -473,5 +473,12 @@
   "courseOutline.toggle.button": "Alternar bandeja de esquema del curso",
   "courseOutline.tray.title": "Esquema del curso",
   "courseOutline.completedUnit": "Unidad completada",
-  "courseOutline.incompleteUnit": "Unidad incompleta"
+  "courseOutline.incompleteUnit": "Unidad incompleta",
+  "soa_footer_main.accessibility": "Accesibilidad",
+  "soa_footer_main.allRightReserved": "Todos los derechos reservados.",
+  "soa_footer_main.cookies": "Cookies",
+  "soa_footer_main.generalConditions": "Condiciones Generales",
+  "soa_footer_main.legalNotice": "Aviso Legal",
+  "soa_footer_main.privacy": "Privacidad",
+  "soa_footer_main.support": "Soporte y Ayuda"
 }
