@@ -4694,7 +4694,7 @@ msgstr "Para ver el contenido del curso, {sign_in_link} o {register_link}."
 #: lms/djangoapps/courseware/views/views.py:579
 #: xmodule/discussion_block.py:188
 msgid "sign in"
-msgstr "iniciar sesión"
+msgstr "Acceso"
 
 #: lms/djangoapps/courseware/views/views.py:583
 #: lms/djangoapps/courseware/views/views.py:598
@@ -4710,7 +4710,7 @@ msgstr "{sign_in_link} o {register_link}."
 #: lms/djangoapps/courseware/views/views.py:594
 #: openedx/core/djangoapps/user_authn/templates/user_authn/edx_ace/passwordresetsuccess/email/body.html:25
 msgid "Sign in"
-msgstr "Iniciar sesión"
+msgstr "Acceso"
 
 #: lms/djangoapps/courseware/views/views.py:608
 #, python-brace-format
@@ -11447,7 +11447,7 @@ msgstr "Has usado {attempts} de intentos ilimitados para este problema."
 
 #: themes/red-theme/lms/templates/ace_common/edx_ace/common/base_body.html:70
 msgid "Sign In"
-msgstr "Iniciar sesión"
+msgstr "Acceso"
 
 #: themes/red-theme/lms/templates/ace_common/edx_ace/common/base_body.html:176
 msgid "Our mailing address is"
@@ -15118,3 +15118,14 @@ msgid ""
 msgstr ""
 "{display_name} sólo es accesible para los estudiantes inscritos. Inicie "
 "sesión o regístrese, e inscríbase en el curso para verlo."
+
+#: cms/templates/widgets/header.html:357 cms/templates/widgets/header.html:372
+#: lms/templates/header/user_dropdown.html:48
+#: lms/templates/user_dropdown.html:31 lms/templates/user_dropdown.html:39
+msgid "Account"
+msgstr "Mi cuenta"
+
+#: lms/templates/header/header.html:74
+#: lms/templates/header/header-mobile.html:L96
+msgid "Who we are"
+msgstr "Quiénes somos"

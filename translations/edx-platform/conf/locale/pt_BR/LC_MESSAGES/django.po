@@ -14810,3 +14810,14 @@ msgid ""
 msgstr ""
 "{display_name} só é acessível a estudantes matriculados. Entre ou registre-"
 "se e matricule-se neste curso para visualizá-lo."
+
+#: cms/templates/widgets/header.html:357 cms/templates/widgets/header.html:372
+#: lms/templates/header/user_dropdown.html:48
+#: lms/templates/user_dropdown.html:31 lms/templates/user_dropdown.html:39
+msgid "Account"
+msgstr "Minha conta"
+
+#: lms/templates/header/header.html:74
+#: lms/templates/header/header-mobile.html:L96
+msgid "Who we are"
+msgstr "Quem somos"

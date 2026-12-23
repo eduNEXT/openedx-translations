@@ -8752,7 +8752,7 @@ msgstr ""
 
 #: cms/templates/js/transcript-organization-credentials.underscore:3
 msgid "Account"
-msgstr "Cuenta"
+msgstr "Mi cuenta"
 
 #: cms/templates/js/transcript-organization-credentials.underscore:5
 #, python-brace-format
@@ -10276,3 +10276,17 @@ msgstr "¿Qué significa esto?"
 #: lms/templates/instructor/instructor_dashboard_2/cohort-group-header.underscore:17
 msgid "Learners are added to this cohort automatically."
 msgstr "Los estudiantes se añaden a esta cohorte automáticamente."
+
+#: lms/templates/student_account/hinted_login.underscore:4
+#: lms/templates/student_account/login.underscore:56
+msgid "Sign in"
+msgstr "Acceso"
+
+#: lms/templates/student_account/login.underscore:27
+msgid "Sign In"
+msgstr "Acceso"
+
+#: lms/templates/header/header.html:74
+#: lms/templates/header/header-mobile.html:L96
+msgid "Who we are"
+msgstr "Quiénes somos"

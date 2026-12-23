@@ -10623,7 +10623,7 @@ msgstr "Criar uma Conta"
 #: lms/templates/student_account/hinted_login.underscore:4
 #: lms/templates/student_account/login.underscore:56
 msgid "Sign in"
-msgstr "Entrar"
+msgstr "Acesso"
 
 #: lms/templates/student_account/hinted_login.underscore:8
 #, python-format
@@ -10981,3 +10981,8 @@ msgid ""
 msgstr ""
 "E se tiver dificuldade em manter a minha cabeça em posição em relação à "
 "câmera?"
+
+#: lms/templates/header/header.html:74
+#: lms/templates/header/header-mobile.html:L96
+msgid "Who we are"
+msgstr "Quem somos"

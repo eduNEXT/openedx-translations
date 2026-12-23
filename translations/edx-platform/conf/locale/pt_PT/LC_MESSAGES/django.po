@@ -4669,7 +4669,7 @@ msgstr "Para ver o conteúdo do curso, {sign_in_link} ou {register_link}."
 #: lms/djangoapps/courseware/views/views.py:579
 #: xmodule/discussion_block.py:188
 msgid "sign in"
-msgstr "iniciar sessão"
+msgstr "acesso"
 
 #: lms/djangoapps/courseware/views/views.py:583
 #: lms/djangoapps/courseware/views/views.py:598
@@ -11333,7 +11333,7 @@ msgstr "Usou {attempts} tentativas de um número ilimitado para este problema."
 
 #: themes/red-theme/lms/templates/ace_common/edx_ace/common/base_body.html:70
 msgid "Sign In"
-msgstr "Iniciar Sessão"
+msgstr "Acesso"
 
 #: themes/red-theme/lms/templates/ace_common/edx_ace/common/base_body.html:176
 msgid "Our mailing address is"
@@ -14960,3 +14960,23 @@ msgstr ""
 "{display_name} apenas está acessível a estudantes matriculados. Inicie "
 "sessão ou registe-se na plataforma, e inscreva-se neste curso para o "
 "conseguir ver."
+
+#: lms/djangoapps/courseware/views/views.py:576
+#: openedx/core/djangoapps/user_authn/templates/user_authn/edx_ace/passwordresetsuccess/email/body.html:25
+#: lms/templates/header/navbar-not-authenticated.html:63
+#: lms/templates/header/navbar-not-authenticated.html:67
+#: lms/templates/lti_provider/user-auth-error.html:30
+#: lms/templates/navigation/navbar-not-authenticated.html:49
+msgid "Sign in"
+msgstr "Acesso"
+
+#: cms/templates/widgets/header.html:357 cms/templates/widgets/header.html:372
+#: lms/templates/header/user_dropdown.html:48
+#: lms/templates/user_dropdown.html:31 lms/templates/user_dropdown.html:39
+msgid "Account"
+msgstr "A minha conta"
+
+#: lms/templates/header/header.html:74
+#: lms/templates/header/header-mobile.html:L96
+msgid "Who we are"
+msgstr "Quem somos nós"

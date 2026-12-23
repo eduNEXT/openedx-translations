@@ -4697,7 +4697,7 @@ msgstr ""
 #: lms/djangoapps/courseware/views/views.py:579
 #: xmodule/discussion_block.py:188
 msgid "sign in"
-msgstr "Anmelden"
+msgstr "zugang"
 
 #: lms/djangoapps/courseware/views/views.py:583
 #: lms/djangoapps/courseware/views/views.py:598
@@ -4713,7 +4713,7 @@ msgstr "{sign_in_link} oder {register_link}."
 #: lms/djangoapps/courseware/views/views.py:594
 #: openedx/core/djangoapps/user_authn/templates/user_authn/edx_ace/passwordresetsuccess/email/body.html:25
 msgid "Sign in"
-msgstr "Anmelden"
+msgstr "Zugang"
 
 #: lms/djangoapps/courseware/views/views.py:608
 #, python-brace-format
@@ -11484,7 +11484,7 @@ msgstr "Sie haben {attempts}  für dieses Problem benötigt. "
 
 #: themes/red-theme/lms/templates/ace_common/edx_ace/common/base_body.html:70
 msgid "Sign In"
-msgstr "Anmelden"
+msgstr "Zugang"
 
 #: themes/red-theme/lms/templates/ace_common/edx_ace/common/base_body.html:176
 msgid "Our mailing address is"
@@ -15187,3 +15187,14 @@ msgstr ""
 "{display_name} ist nur für eingeschriebene Lernende zugänglich. Melden Sie "
 "sich an oder registrieren Sie sich, und schreiben Sie sich für diesen Kurs "
 "ein, um ihn anzuschauen."
+
+#: cms/templates/widgets/header.html:357 cms/templates/widgets/header.html:372
+#: lms/templates/header/user_dropdown.html:48
+#: lms/templates/user_dropdown.html:31 lms/templates/user_dropdown.html:39
+msgid "Account"
+msgstr "Mein Konto"
+
+#: lms/templates/header/header.html:74
+#: lms/templates/header/header-mobile.html:L96
+msgid "Who we are"
+msgstr "Wer wir sinds"
