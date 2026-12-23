@@ -221,7 +221,7 @@
   "discussions.sidebar.title": "Discussione",
   "discussions.sidebar.open.button": "Barra delle discussioni",
   "progress.certificateStatus.unverifiedBody": "Per generare un certificato, è necessario completare la verifica dell'identità.",
-  "progress.certificateStatus.downloadableBody": "Mostra oggi stesso i tuoi risultati su LinkedIn o il tuo curriculum. Puoi scaricare subito il tuo certificato e accedervi in qualsiasi momento dal tuo {dashboardLink} e {profileLink}.",
+  "progress.certificateStatus.downloadableBody": "Mostra oggi stesso i tuoi risultati su LinkedIn o il tuo curriculum. Puoi scaricare subito il tuo certificato e accedervi in qualsiasi momento.",
   "progress.certificateStatus.notAvailable.endDate": "Questo corso termina il {endDate}. I voti finali e gli eventuali certificati ottenuti saranno disponibili dopo il {certAvailabilityDate}.",
   "progress.certificateStatus.notPassingHeader": "Stato Certificato",
   "progress.certificateStatus.notPassingBody": "Per qualificare per un certificato, devi avere una valutazione sufficiente.",

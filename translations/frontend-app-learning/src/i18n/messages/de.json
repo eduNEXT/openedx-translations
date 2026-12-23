@@ -461,5 +461,5 @@
   "soa.certificate.dni.error": "Bei der Validierung der DNI ist ein Fehler aufgetreten.",
   "soa.certificate.dni.error.retry": "Erneut versuchen",
   "soa.certificate.dni.loading": "DNI wird validiert",
-  "progress.weightedGradeSummaryTooltip": "Your current weighted grade summary"
+  "progress.weightedGradeSummaryTooltip": "Ihre ungerundete gewichtete Note beträgt {rawGrade} und wird auf {roundedGrade} gerundet."
 }
