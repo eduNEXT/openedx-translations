@@ -32,5 +32,7 @@
   "header.menu.aria-label": "אפשרויות משתמש",
   "header.user.menu.studio": "הבית של סטודיו",
   "header.label.courseOutline": "חזרה למתווה הקורס בסטודיו",
-  "header.label.search.nav": "חיפוש תוכן"
+  "header.label.search.nav": "חיפוש תוכן",
+  "header.menu.soa.blog.label": "בלוג",
+  "header.menu.soa.whoWeAre.label": "מי אנחנו"
 }

@@ -32,5 +32,7 @@
   "header.menu.aria-label": "Lietotāja opcijas",
   "header.user.menu.studio": "Studio mājas lapa",
   "header.label.courseOutline": "Atgriezties uz kursa izklāstu programmā Studio",
-  "header.label.search.nav": "Meklēt saturu"
+  "header.label.search.nav": "Meklēt saturu",
+  "header.menu.soa.blog.label": "E-tinklaroštis",
+  "header.menu.soa.whoWeAre.label": "Kas mēs esam"
 }

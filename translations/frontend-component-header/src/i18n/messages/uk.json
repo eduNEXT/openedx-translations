@@ -32,5 +32,7 @@
   "header.menu.aria-label": "Варіанти користувача",
   "header.user.menu.studio": "Головна сторінка в Студії",
   "header.label.courseOutline": "Повернутися до структури курсу в Студії",
-  "header.label.search.nav": "Пошук контенту"
+  "header.label.search.nav": "Пошук контенту",
+  "header.menu.soa.blog.label": "Блог",
+  "header.menu.soa.whoWeAre.label": "Хто ми є"
 }

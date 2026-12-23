@@ -32,5 +32,7 @@
   "header.menu.aria-label": "उपयोगकर्ता विकल्प",
   "header.user.menu.studio": "स्टूडियो होम",
   "header.label.courseOutline": "स्टूडियो में पाठ्यक्रम की रूपरेखा पर वापस जाएँ",
-  "header.label.search.nav": "खोज सामग्री"
+  "header.label.search.nav": "खोज सामग्री",
+  "header.menu.soa.blog.label": "ब्लॉग",
+  "header.menu.soa.whoWeAre.label": "हम कौन हैं"
 }

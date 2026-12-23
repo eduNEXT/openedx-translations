@@ -32,5 +32,7 @@
   "header.menu.aria-label": "خِيارات المستخدم",
   "header.user.menu.studio": "صفحة الاستوديو الرئيسية",
   "header.label.courseOutline": "عُد إلى مخطط المساق في الاستوديو",
-  "header.label.search.nav": "ابحث في المحتوى"
+  "header.label.search.nav": "ابحث في المحتوى",
+  "header.menu.soa.blog.label": "مدونة",
+  "header.menu.soa.whoWeAre.label": "من نحن"
 }

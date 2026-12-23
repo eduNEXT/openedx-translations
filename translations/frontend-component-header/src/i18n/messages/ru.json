@@ -32,5 +32,7 @@
   "header.menu.aria-label": "Опции пользователя",
   "header.user.menu.studio": "Главная страница студии",
   "header.label.courseOutline": "Вернуться к структуре курса в Студии",
-  "header.label.search.nav": "Поиск контента"
+  "header.label.search.nav": "Поиск контента",
+  "header.menu.soa.blog.label": "Блог",
+  "header.menu.soa.whoWeAre.label": "Кто мы"
 }

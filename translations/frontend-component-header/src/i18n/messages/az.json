@@ -32,5 +32,7 @@
   "header.menu.aria-label": "İstifadəçi Seçimləri",
   "header.user.menu.studio": "Studio Ana Səhifəsi",
   "header.label.courseOutline": "Kursa qayıt Studio'da",
-  "header.label.search.nav": "Axtarış məzmunu"
+  "header.label.search.nav": "Axtarış məzmunu",
+  "header.menu.soa.blog.label": "Bloq",
+  "header.menu.soa.whoWeAre.label": "Biz kimik"
 }

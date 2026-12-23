@@ -32,5 +32,7 @@
   "header.menu.aria-label": "Gebruikersopsies",
   "header.user.menu.studio": "Ateljeehuis",
   "header.label.courseOutline": "Terug na kursusoorsig in Studio",
-  "header.label.search.nav": "Soek inhoud"
+  "header.label.search.nav": "Soek inhoud",
+  "header.menu.soa.blog.label": "Blog",
+  "header.menu.soa.whoWeAre.label": "Wie ons is"
 }

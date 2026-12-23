@@ -25,12 +25,14 @@
   "header.menu.dashboard.label": "Dashboard",
   "header.help.label": "Bantuan",
   "header.menu.profile.label": "Profil",
-  "header.menu.account.label": "Akun",
+  "header.menu.account.label": "My account",
   "header.menu.orderHistory.label": "Riwayat Pesanan",
   "header.navigation.skipNavLink": "Lewati ke konten utama.",
-  "header.menu.signOut.label": "Keluar",
+  "header.menu.signOut.label": "End Session",
   "header.menu.aria-label": "Opsi Pengguna",
   "header.user.menu.studio": "Studio Home",
   "header.label.courseOutline": "Back to course outline in Studio",
-  "header.label.search.nav": "Cari konten"
+  "header.label.search.nav": "Cari konten",
+  "header.menu.soa.blog.label": "Blog",
+  "header.menu.soa.whoWeAre.label": "Siapa kami"
 }
