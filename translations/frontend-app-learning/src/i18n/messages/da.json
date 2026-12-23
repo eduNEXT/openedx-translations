@@ -481,5 +481,8 @@
   "soa_footer_main.legalNotice": "Juridisk meddelelse",
   "soa_footer_main.privacy": "Privatliv",
   "soa_footer_main.support": "Support og Hjælp",
-  "header.menu.soa.myLearning.label": "My Learning"
+  "header.menu.soa.myLearning.label": "My Learning",
+  "soa.certificate.dni.error": "Der opstod en fejl under validering af DNI.",
+  "soa.certificate.dni.error.retry": "Prøv igen",
+  "soa.certificate.dni.loading": "Validerer DNI"
 }

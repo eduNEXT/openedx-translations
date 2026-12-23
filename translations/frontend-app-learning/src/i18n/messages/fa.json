@@ -481,5 +481,8 @@
   "soa_footer_main.legalNotice": "اطلاعیه قانونی",
   "soa_footer_main.privacy": "حریم خصوصی",
   "soa_footer_main.support": "پشتیبانی و کمک",
-  "header.menu.soa.myLearning.label": "My Learning"
+  "header.menu.soa.myLearning.label": "My Learning",
+  "soa.certificate.dni.error": "خطایی در اعتبارسنجی DNI رخ داد.",
+  "soa.certificate.dni.error.retry": "تلاش مجدد",
+  "soa.certificate.dni.loading": "در حال اعتبارسنجی DNI"
 }

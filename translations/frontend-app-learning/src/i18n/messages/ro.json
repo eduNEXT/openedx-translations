@@ -481,5 +481,8 @@
   "soa_footer_main.legalNotice": "Notă juridică",
   "soa_footer_main.privacy": "Confidențialitate",
   "soa_footer_main.support": "Suport și Ajutor",
-  "header.menu.soa.myLearning.label": "My Learning"
+  "header.menu.soa.myLearning.label": "My Learning",
+  "soa.certificate.dni.error": "A apărut o eroare la validarea DNI.",
+  "soa.certificate.dni.error.retry": "Reîncearcă",
+  "soa.certificate.dni.loading": "Se validează DNI"
 }

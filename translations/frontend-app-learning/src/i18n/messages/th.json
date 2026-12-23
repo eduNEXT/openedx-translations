@@ -481,5 +481,8 @@
   "soa_footer_main.legalNotice": "ประกาศทางกฎหมาย",
   "soa_footer_main.privacy": "ความเป็นส่วนตัว",
   "soa_footer_main.support": "การสนับสนุนและความช่วยเหลือ",
-  "header.menu.soa.myLearning.label": "My Learning"
+  "header.menu.soa.myLearning.label": "My Learning",
+  "soa.certificate.dni.error": "เกิดข้อผิดพลาดในการตรวจสอบ DNI",
+  "soa.certificate.dni.error.retry": "ลองอีกครั้ง",
+  "soa.certificate.dni.loading": "กำลังตรวจสอบ DNI"
 }

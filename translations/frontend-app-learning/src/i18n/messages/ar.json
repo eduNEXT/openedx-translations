@@ -481,5 +481,8 @@
   "soa_footer_main.legalNotice": "إشعار قانوني",
   "soa_footer_main.privacy": "الخصوصية",
   "soa_footer_main.support": "الدعم والمساعدة",
-  "header.menu.soa.myLearning.label": "My Learning"
+  "header.menu.soa.myLearning.label": "My Learning",
+  "soa.certificate.dni.error": "حدث خطأ أثناء التحقق من رقم الهوية.",
+  "soa.certificate.dni.error.retry": "إعادة المحاولة",
+  "soa.certificate.dni.loading": "جارٍ التحقق من رقم الهوية"
 }

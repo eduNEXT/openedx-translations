@@ -481,5 +481,8 @@
   "soa_footer_main.legalNotice": "Юридичне повідомлення",
   "soa_footer_main.privacy": "Конфіденційність",
   "soa_footer_main.support": "Підтримка та Допомога",
-  "header.menu.soa.myLearning.label": "My Learning"
+  "header.menu.soa.myLearning.label": "My Learning",
+  "soa.certificate.dni.error": "Під час перевірки DNI сталася помилка.",
+  "soa.certificate.dni.error.retry": "Спробувати знову",
+  "soa.certificate.dni.loading": "Перевірка DNI"
 }

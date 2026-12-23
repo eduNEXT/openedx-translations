@@ -481,5 +481,8 @@
   "soa_footer_main.legalNotice": "הודעה משפטית",
   "soa_footer_main.privacy": "פרטיות",
   "soa_footer_main.support": "תמיכה ועזרה",
-  "header.menu.soa.myLearning.label": "My Learning"
+  "header.menu.soa.myLearning.label": "My Learning",
+  "soa.certificate.dni.error": "אירעה שגיאה באימות ה-DNI.",
+  "soa.certificate.dni.error.retry": "נסה שוב",
+  "soa.certificate.dni.loading": "מאמת DNI"
 }

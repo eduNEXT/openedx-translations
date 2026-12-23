@@ -481,5 +481,8 @@
   "soa_footer_main.legalNotice": "Yuridik bildirishnoma",
   "soa_footer_main.privacy": "Maxfiylik",
   "soa_footer_main.support": "Qo'llab-quvvatlash va Yordam",
-  "header.menu.soa.myLearning.label": "My Learning"
+  "header.menu.soa.myLearning.label": "My Learning",
+  "soa.certificate.dni.error": "DNI tekshirishda xatolik yuz berdi.",
+  "soa.certificate.dni.error.retry": "Qayta urinish",
+  "soa.certificate.dni.loading": "DNI tekshirilmoqda"
 }

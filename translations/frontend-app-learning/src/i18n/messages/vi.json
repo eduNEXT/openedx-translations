@@ -481,5 +481,8 @@
   "soa_footer_main.legalNotice": "Thông báo pháp lý",
   "soa_footer_main.privacy": "Quyền riêng tư",
   "soa_footer_main.support": "Hỗ trợ và Trợ giúp",
-  "header.menu.soa.myLearning.label": "My Learning"
+  "header.menu.soa.myLearning.label": "My Learning",
+  "soa.certificate.dni.error": "Đã xảy ra lỗi khi xác thực DNI.",
+  "soa.certificate.dni.error.retry": "Thử lại",
+  "soa.certificate.dni.loading": "Đang xác thực DNI"
 }

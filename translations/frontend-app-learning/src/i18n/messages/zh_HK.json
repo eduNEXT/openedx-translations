@@ -481,5 +481,8 @@
   "soa_footer_main.legalNotice": "法律声明",
   "soa_footer_main.privacy": "私隱",
   "soa_footer_main.support": "支援與幫助",
-  "header.menu.soa.myLearning.label": "My Learning"
+  "header.menu.soa.myLearning.label": "My Learning",
+  "soa.certificate.dni.error": "驗證DNI時發生錯誤。",
+  "soa.certificate.dni.error.retry": "重試",
+  "soa.certificate.dni.loading": "正在驗證DNI"
 }

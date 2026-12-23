@@ -15127,3 +15127,39 @@ msgstr "Soporte y Ayuda"
 #: lms/templates/header/header.html:140
 msgid "My Learning"
 msgstr "Mi aprendizaje"
+
+#: lms/templates/certificates/valid.html
+msgid "Training certificate"
+msgstr "Certificado de formación"
+
+#: lms/templates/certificates/valid.html
+msgid "Santander Open Academy certifies that"
+msgstr "Santander Open Academy certifica que"
+
+#: lms/templates/certificates/valid.html
+msgid "Has successfully completed the course"
+msgstr "Ha completado con éxito el curso"
+
+#: lms/templates/certificates/valid.html
+msgid "Course Completed on"
+msgstr "Curso completado el"
+
+#: lms/templates/certificates/valid.html
+msgid "Hours"
+msgstr "Horas"
+
+#: lms/templates/certificates/valid.html
+msgid "Modules"
+msgstr "Módulos"
+
+#: lms/templates/certificates/valid.html
+msgid "Self-assessment"
+msgstr "Autoevaluación"
+
+#: lms/templates/certificates/valid.html
+msgid "Course content created by"
+msgstr "Contenido del curso creado por"
+
+#: lms/templates/certificates/valid.html
+msgid "Serial number"
+msgstr "Número de serie"

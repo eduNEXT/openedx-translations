@@ -481,5 +481,8 @@
   "soa_footer_main.legalNotice": "Juridiskt meddelande",
   "soa_footer_main.privacy": "Integritet",
   "soa_footer_main.support": "Support och Hjälp",
-  "header.menu.soa.myLearning.label": "My Learning"
+  "header.menu.soa.myLearning.label": "My Learning",
+  "soa.certificate.dni.error": "Ett fel uppstod vid validering av DNI.",
+  "soa.certificate.dni.error.retry": "Försök igen",
+  "soa.certificate.dni.loading": "Validerar DNI"
 }

@@ -481,5 +481,8 @@
   "soa_footer_main.legalNotice": "Avis juridique",
   "soa_footer_main.privacy": "Vie privée",
   "soa_footer_main.support": "Soutien et Aide",
-  "header.menu.soa.myLearning.label": "My Learning"
+  "header.menu.soa.myLearning.label": "My Learning",
+  "soa.certificate.dni.error": "Une erreur s'est produite lors de la validation du DNI.",
+  "soa.certificate.dni.error.retry": "Réessayer",
+  "soa.certificate.dni.loading": "Validation du DNI en cours"
 }

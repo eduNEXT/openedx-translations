@@ -481,5 +481,8 @@
   "soa_footer_main.legalNotice": "Notisi ya Kisheria",
   "soa_footer_main.privacy": "Faragha",
   "soa_footer_main.support": "Msaada na Usaidizi",
-  "header.menu.soa.myLearning.label": "My Learning"
+  "header.menu.soa.myLearning.label": "My Learning",
+  "soa.certificate.dni.error": "Hitilafu imetokea wakati wa kuthibitisha DNI.",
+  "soa.certificate.dni.error.retry": "Jaribu tena",
+  "soa.certificate.dni.loading": "Inathibitisha DNI"
 }

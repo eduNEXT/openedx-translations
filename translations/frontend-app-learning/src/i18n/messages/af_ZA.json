@@ -481,5 +481,8 @@
   "soa_footer_main.legalNotice": "Regskennis",
   "soa_footer_main.privacy": "Privaatheid",
   "soa_footer_main.support": "Ondersteuning en Hulp",
-  "header.menu.soa.myLearning.label": "My Learning"
+  "header.menu.soa.myLearning.label": "My Learning",
+  "soa.certificate.dni.error": "'n Fout het voorgekom tydens die validering van die DNI.",
+  "soa.certificate.dni.error.retry": "Probeer weer",
+  "soa.certificate.dni.loading": "Besig om DNI te valideer"
 }

@@ -481,5 +481,8 @@
   "soa_footer_main.legalNotice": "చట్టపరమైన నోటీసు",
   "soa_footer_main.privacy": "గోప్యత",
   "soa_footer_main.support": "మద్దతు మరియు సహాయం",
-  "header.menu.soa.myLearning.label": "My Learning"
+  "header.menu.soa.myLearning.label": "My Learning",
+  "soa.certificate.dni.error": "DNI ధృవీకరణలో లోపం సంభవించింది.",
+  "soa.certificate.dni.error.retry": "మళ్ళీ ప్రయత్నించండి",
+  "soa.certificate.dni.loading": "DNI ధృవీకరిస్తోంది"
 }

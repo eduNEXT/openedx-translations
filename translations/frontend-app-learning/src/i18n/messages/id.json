@@ -481,5 +481,8 @@
   "soa_footer_main.legalNotice": "Pemberitahuan Hukum",
   "soa_footer_main.privacy": "Privasi",
   "soa_footer_main.support": "Dukungan dan Bantuan",
-  "header.menu.soa.myLearning.label": "My Learning"
+  "header.menu.soa.myLearning.label": "My Learning",
+  "soa.certificate.dni.error": "Terjadi kesalahan saat memvalidasi DNI.",
+  "soa.certificate.dni.error.retry": "Coba lagi",
+  "soa.certificate.dni.loading": "Memvalidasi DNI"
 }

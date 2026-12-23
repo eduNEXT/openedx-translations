@@ -481,5 +481,8 @@
   "soa_footer_main.legalNotice": "Jogi nyilatkozat",
   "soa_footer_main.privacy": "Adatvédelem",
   "soa_footer_main.support": "Támogatás és Segítség",
-  "header.menu.soa.myLearning.label": "My Learning"
+  "header.menu.soa.myLearning.label": "My Learning",
+  "soa.certificate.dni.error": "Hiba történt a DNI érvényesítése során.",
+  "soa.certificate.dni.error.retry": "Újrapróbálás",
+  "soa.certificate.dni.loading": "DNI érvényesítése"
 }

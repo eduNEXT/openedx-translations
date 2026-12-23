@@ -481,5 +481,8 @@
   "soa_footer_main.legalNotice": "कानूनी नोटिस",
   "soa_footer_main.privacy": "गोपनीयता",
   "soa_footer_main.support": "सहायता और मदद",
-  "header.menu.soa.myLearning.label": "My Learning"
+  "header.menu.soa.myLearning.label": "My Learning",
+  "soa.certificate.dni.error": "DNI सत्यापन में त्रुटि हुई।",
+  "soa.certificate.dni.error.retry": "पुनः प्रयास करें",
+  "soa.certificate.dni.loading": "DNI सत्यापित हो रहा है"
 }

@@ -481,5 +481,8 @@
   "soa_footer_main.legalNotice": "Юридическое уведомление",
   "soa_footer_main.privacy": "Конфиденциальность",
   "soa_footer_main.support": "Поддержка и Помощь",
-  "header.menu.soa.myLearning.label": "My Learning"
+  "header.menu.soa.myLearning.label": "My Learning",
+  "soa.certificate.dni.error": "Произошла ошибка при проверке DNI.",
+  "soa.certificate.dni.error.retry": "Повторить попытку",
+  "soa.certificate.dni.loading": "Проверка DNI"
 }

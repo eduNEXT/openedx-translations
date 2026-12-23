@@ -481,5 +481,8 @@
   "soa_footer_main.legalNotice": "法的通知",
   "soa_footer_main.privacy": "プライバシー",
   "soa_footer_main.support": "サポートとヘルプ",
-  "header.menu.soa.myLearning.label": "My Learning"
+  "header.menu.soa.myLearning.label": "My Learning",
+  "soa.certificate.dni.error": "DNIの検証中にエラーが発生しました。",
+  "soa.certificate.dni.error.retry": "再試行",
+  "soa.certificate.dni.loading": "DNIを検証中"
 }
