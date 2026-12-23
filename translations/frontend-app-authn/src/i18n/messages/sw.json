@@ -180,5 +180,13 @@
   "register.page.terms.of.service.and.honor.code": "Kwa kuunda akaunti, unakubali {tosAndHonorCode} na unakubali kwamba {platformName} na kila Mwanachama huchakata data yako ya kibinafsi kwa mujibu wa {privacyPolicy}.",
   "register.page.honor.code": "Nakubaliana na {platformName}&nbsp;{tosAndHonorCode}",
   "register.page.terms.of.service": "Nakubaliana na {platformName}&nbsp;{termsOfService}",
-  "error.notfound.page.title": "Ukurasa Haujapata | {siteName}"
+  "error.notfound.page.title": "Ukurasa Haujapata | {siteName}",
+  "soa_footer_main.accessibility": "Upatikanaji",
+  "soa_footer_main.allRightReserved": "",
+  "soa_footer_main.cookies": "Vidakuzi",
+  "soa_footer_main.generalConditions": "Masharti ya Jumla",
+  "soa_footer_main.legalNotice": "Notisi ya Kisheria",
+  "soa_footer_main.privacy": "Faragha",
+  "soa_footer_main.support": "Msaada na Usaidizi",
+  "header.menu.soa.myLearning.label": "My Learning"
 }

@@ -2917,5 +2917,13 @@
   "course-authoring.pages-resources.app-settings-modal.reset-all-units": "सभी इकाइयों को रीसेट करें",
   "course-authoring.pages-resources.app-settings-modal.reset-all-units-tooltip.checked": "किसी भी इकाई-स्तरीय परिवर्तन को तुरंत रीसेट करें और सभी इकाइयों पर \"सारांश सक्षम करें\" को चेक करें।",
   "course-authoring.pages-resources.app-settings-modal.reset-all-units-tooltip.unchecked": "किसी भी इकाई-स्तरीय परिवर्तन को तुरंत रीसेट करें और सभी इकाइयों पर \"सारांश सक्षम न करें\" को अनचेक करें।",
-  "course-authoring.pages-resources.app-settings-modal.reset": "रीसेट करें"
+  "course-authoring.pages-resources.app-settings-modal.reset": "रीसेट करें",
+  "soa_footer_main.accessibility": "अभिगम्यता",
+  "soa_footer_main.allRightReserved": "सभी अधिकार सुरक्षित",
+  "soa_footer_main.cookies": "कुकीज़",
+  "soa_footer_main.generalConditions": "सामान्य शर्तें",
+  "soa_footer_main.legalNotice": "कानूनी नोटिस",
+  "soa_footer_main.privacy": "गोपनीयता",
+  "soa_footer_main.support": "सहायता और मदद",
+  "header.menu.soa.myLearning.label": "My Learning"
 }

@@ -220,7 +220,7 @@
   "learning.streakCelebration.streakDiscountMessage": "ამ კურსის განახლებისას თქვენ მიიღეთ {percent}% -იანი ფასდაკლება მხოლოდ შეზღუდული დროით.",
   "discussions.sidebar.title": "დისკუსიები",
   "discussions.sidebar.open.button": "დისკუსიის ჩვენების უჯრა",
-  "progress.certificateStatus.unverifiedBody": "სერტიფიკატის გენერირებისთვის, თქვენ უნდა დაასრულოთ პირადობის დადასტურება. {idVerificationSupportLink}.",
+  "progress.certificateStatus.unverifiedBody": "სერტიფიკატის გენერირებისთვის, თქვენ უნდა დაასრულოთ პირადობის დადასტურება.",
   "progress.certificateStatus.downloadableBody": "წარმოადგინეთ თქვენი მიღწევა LinkedIn -ზე ან თქვენს რეზიუმეში. შეგიძლიათ ჩამოტვირთოთ თქვენი სერტიფიკატი ახლავე და ნებისმიერ დროს მიიღოთ წვდომა მასზე თქვენი მოსწავლის დაფიდან და პროფილიდან.",
   "progress.certificateStatus.notAvailable.endDate": "ეს კურსი სრულდება {endDate}. საბოლოო შეფასებები და მიღებული ნებისმიერი სერტიფიკატი ხელმისაწვდომი იქნება {certAvailabilityDate}. შემდეგ",
   "progress.certificateStatus.notPassingHeader": "სერტიფიკატის სტატუსი",

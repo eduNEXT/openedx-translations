@@ -144,5 +144,13 @@
   "learner-dash.courseCard.banners.credit.requestCredit": "Kreditə müraciət edin",
   "learner-dash.courseCard.banners.credit.viewCredit": "Kreditə baxın",
   "learner-dash.courseCard.banners.credit.viewDetails": "Ətraflı məlumata baxın",
-  "learner-dash.page.title": "Tələbə Ana Səhifəsi | {siteName}"
+  "learner-dash.page.title": "Tələbə Ana Səhifəsi | {siteName}",
+  "soa_footer_main.accessibility": "Əlçatanlıq",
+  "soa_footer_main.allRightReserved": "Bütün hüquqlar qorunur",
+  "soa_footer_main.cookies": "Kukilər",
+  "soa_footer_main.generalConditions": "Ümumi şərtlər",
+  "soa_footer_main.legalNotice": "Hüquqi bildiriş",
+  "soa_footer_main.privacy": "Məxfilik",
+  "soa_footer_main.support": "Dəstək və Yardım",
+  "header.menu.soa.myLearning.label": "My Learning"
 }

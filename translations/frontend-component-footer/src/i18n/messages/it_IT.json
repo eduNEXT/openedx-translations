@@ -37,5 +37,12 @@
   "authoring.footer.termsOfService.link.label": "Termini di Servizio",
   "authoring.footer.privacyPolicy.link.label": "Informativa sulla privacy",
   "authoring.footer.accessibilityRequest.link.label": "Richiesta di Sistemazione Accessibilità",
-  "authoring.footer.trademark.message": "edX e Open edX e i loghi edX e Open edX sono marchi registrati di"
+  "authoring.footer.trademark.message": "edX e Open edX e i loghi edX e Open edX sono marchi registrati di",
+  "soa_footer_main.accessibility": "Accessibilità",
+  "soa_footer_main.allRightReserved": "Tutti i diritti riservati",
+  "soa_footer_main.cookies": "Cookie",
+  "soa_footer_main.generalConditions": "Condizioni Generali",
+  "soa_footer_main.legalNotice": "Avviso Legale",
+  "soa_footer_main.privacy": "Privacy",
+  "soa_footer_main.support": "Supporto e Aiuto"
 }

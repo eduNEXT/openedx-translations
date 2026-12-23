@@ -220,8 +220,8 @@
   "learning.streakCelebration.streakDiscountMessage": "Bạn đã mở khóa mức giảm giá {percent}% khi nâng cấp khóa học này chỉ trong thời gian có hạn.",
   "discussions.sidebar.title": "Thảo luận",
   "discussions.sidebar.open.button": "Hiển thị khay thảo luận",
-  "progress.certificateStatus.unverifiedBody": "Để tạo chứng chỉ, bạn phải hoàn tất xác minh ID. {idVerificationSupportLink} .",
-  "progress.certificateStatus.downloadableBody": "Hãy giới thiệu thành tích của bạn trên LinkedIn hoặc sơ yếu lý lịch của bạn ngay hôm nay. Bạn có thể tải xuống chứng chỉ của mình ngay bây giờ và truy cập chứng chỉ đó bất kỳ lúc nào từ {dashboardLink} và {profileLink} của bạn.",
+  "progress.certificateStatus.unverifiedBody": "Để tạo chứng chỉ, bạn phải hoàn tất xác minh ID.",
+  "progress.certificateStatus.downloadableBody": "Hãy giới thiệu thành tích của bạn trên LinkedIn hoặc sơ yếu lý lịch của bạn ngay hôm nay. Bạn có thể tải xuống chứng chỉ của mình ngay bây giờ và truy cập chứng chỉ đó bất kỳ lúc nào.",
   "progress.certificateStatus.notAvailable.endDate": "Khóa học này kết thúc vào {endDate} . Điểm cuối cùng và mọi chứng chỉ đạt được dự kiến sẽ có sau {certAvailabilityDate} .",
   "progress.certificateStatus.notPassingHeader": "",
   "progress.certificateStatus.notPassingBody": "Để đủ điều kiện nhận chứng chỉ, bạn phải có điểm đậu.",
@@ -473,5 +473,16 @@
   "courseOutline.toggle.button": "Chuyển đổi khay phác thảo khóa học",
   "courseOutline.tray.title": "Đại cương khóa học",
   "courseOutline.completedUnit": "bài học đã hoàn thành",
-  "courseOutline.incompleteUnit": "bài học chưa hoàn thành"
+  "courseOutline.incompleteUnit": "bài học chưa hoàn thành",
+  "soa_footer_main.accessibility": "Khả năng tiếp cận",
+  "soa_footer_main.allRightReserved": "Đã đăng ký Bản quyền",
+  "soa_footer_main.cookies": "Cookie",
+  "soa_footer_main.generalConditions": "Điều kiện chung",
+  "soa_footer_main.legalNotice": "Thông báo pháp lý",
+  "soa_footer_main.privacy": "Quyền riêng tư",
+  "soa_footer_main.support": "Hỗ trợ và Trợ giúp",
+  "header.menu.soa.myLearning.label": "My Learning",
+  "soa.certificate.dni.error": "Đã xảy ra lỗi khi xác thực DNI.",
+  "soa.certificate.dni.error.retry": "Thử lại",
+  "soa.certificate.dni.loading": "Đang xác thực DNI"
 }

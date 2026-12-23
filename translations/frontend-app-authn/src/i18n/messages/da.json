@@ -180,5 +180,13 @@
   "register.page.terms.of.service.and.honor.code": "Ved at oprette en konto accepterer du {tosAndHonorCode} , og du anerkender, at {platformName} og hvert medlem behandler dine personlige data i overensstemmelse med {privacyPolicy} .",
   "register.page.honor.code": "Jeg accepterer {platformName} {tosAndHonorCode}",
   "register.page.terms.of.service": "Jeg accepterer {platformName} {termsOfService}",
-  "error.notfound.page.title": "Side ikke fundet | {siteName}"
+  "error.notfound.page.title": "Side ikke fundet | {siteName}",
+  "soa_footer_main.accessibility": "Tilgængelighed",
+  "soa_footer_main.allRightReserved": "Eftertryk forbudt",
+  "soa_footer_main.cookies": "Cookies",
+  "soa_footer_main.generalConditions": "Generelle betingelser",
+  "soa_footer_main.legalNotice": "Juridisk meddelelse",
+  "soa_footer_main.privacy": "Privatliv",
+  "soa_footer_main.support": "Support og Hjælp",
+  "header.menu.soa.myLearning.label": "My Learning"
 }

@@ -87,5 +87,13 @@
   "bulk.email.scheduled.emails.table.sendTo": "Kirim ke",
   "bulk.email.scheduled.emails.table.subject": "Subjek",
   "bulk.email.scheduled.emails.table.Author": "Penulis",
-  "bulk.email.scheduled.emails.table.confirm.delete": "Anda akan menghapus email yang dijadwalkan untuk dikirim pada {date}. Email tersebut tidak akan dikirim dan penjadwalan dibatalkan. Apakah Anda yakin?"
+  "bulk.email.scheduled.emails.table.confirm.delete": "Anda akan menghapus email yang dijadwalkan untuk dikirim pada {date}. Email tersebut tidak akan dikirim dan penjadwalan dibatalkan. Apakah Anda yakin?",
+  "soa_footer_main.accessibility": "Aksesibilitas",
+  "soa_footer_main.allRightReserved": "Seluruh hak cipta",
+  "soa_footer_main.cookies": "Cookies",
+  "soa_footer_main.generalConditions": "Syarat Umum",
+  "soa_footer_main.legalNotice": "Pemberitahuan Hukum",
+  "soa_footer_main.privacy": "Privasi",
+  "soa_footer_main.support": "Dukungan dan Bantuan",
+  "header.menu.soa.myLearning.label": "My Learning"
 }

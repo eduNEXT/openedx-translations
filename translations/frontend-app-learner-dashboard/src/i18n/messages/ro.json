@@ -144,5 +144,13 @@
   "learner-dash.courseCard.banners.credit.requestCredit": "Solicitați credit",
   "learner-dash.courseCard.banners.credit.viewCredit": "Vedeți credit",
   "learner-dash.courseCard.banners.credit.viewDetails": "Vezi detalii",
-  "learner-dash.page.title": "Pagina principală a cursantului | {siteName}"
+  "learner-dash.page.title": "Pagina principală a cursantului | {siteName}",
+  "soa_footer_main.accessibility": "Accesibilitate",
+  "soa_footer_main.allRightReserved": "",
+  "soa_footer_main.cookies": "Cookie-uri",
+  "soa_footer_main.generalConditions": "Condiții generale",
+  "soa_footer_main.legalNotice": "Notă juridică",
+  "soa_footer_main.privacy": "Confidențialitate",
+  "soa_footer_main.support": "Suport și Ajutor",
+  "header.menu.soa.myLearning.label": "My Learning"
 }

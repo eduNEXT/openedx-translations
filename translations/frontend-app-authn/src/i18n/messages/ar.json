@@ -180,5 +180,13 @@
   "register.page.terms.of.service.and.honor.code": "بإنشائك حساباً، فإنّك توافق على {tosAndHonorCode} وتُقِرّ بأنّ {platformName} وكل عضو يعالج بياناتك الشخصية وفقاً لـ {privacyPolicy}.",
   "register.page.honor.code": "أوافق على {tosAndHonorCode} لـ {platformName}",
   "register.page.terms.of.service": "أُوافق {termsOfService} لـ {platformName}",
-  "error.notfound.page.title": "الصفحة غير موجودة | {siteName}"
+  "error.notfound.page.title": "الصفحة غير موجودة | {siteName}",
+  "soa_footer_main.accessibility": "إمكانية الوصول",
+  "soa_footer_main.allRightReserved": "جميع الحقوق محفوظة",
+  "soa_footer_main.cookies": "ملفات تعريف الارتباط",
+  "soa_footer_main.generalConditions": "الشروط العامة",
+  "soa_footer_main.legalNotice": "إشعار قانوني",
+  "soa_footer_main.privacy": "الخصوصية",
+  "soa_footer_main.support": "الدعم والمساعدة",
+  "header.menu.soa.myLearning.label": "My Learning"
 }

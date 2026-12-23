@@ -2917,5 +2917,7 @@
   "course-authoring.pages-resources.app-settings-modal.reset-all-units": "Rivendos të gjitha njësitë",
   "course-authoring.pages-resources.app-settings-modal.reset-all-units-tooltip.checked": "Rivendosni menjëherë çdo ndryshim të nivelit të njësisë dhe zgjidhni \"Aktivizo përmbledhjet\" në të gjitha njësitë.",
   "course-authoring.pages-resources.app-settings-modal.reset-all-units-tooltip.unchecked": "Rivendosni menjëherë çdo ndryshim të nivelit të njësisë dhe zgjidhni \"Aktivizo përmbledhjet\" në të gjitha njësitë.",
-  "course-authoring.pages-resources.app-settings-modal.reset": "Rivendos"
+  "course-authoring.pages-resources.app-settings-modal.reset": "Rivendos",
+  "soa_footer_main.allRightReserved": "",
+  "header.menu.soa.myLearning.label": "My Learning"
 }

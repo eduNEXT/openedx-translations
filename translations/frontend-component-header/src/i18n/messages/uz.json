@@ -25,12 +25,16 @@
   "header.menu.dashboard.label": "Boshqaruv paneli",
   "header.help.label": "Yordam",
   "header.menu.profile.label": "Profil",
-  "header.menu.account.label": "Account",
+  "header.menu.account.label": "My account",
   "header.menu.orderHistory.label": "Buyurtma tarixi",
   "header.navigation.skipNavLink": "Asosiy tarkibga o'tish.",
   "header.menu.signOut.label": "Tizimdan chiqish",
   "header.menu.aria-label": "Foydalanuvchi opsiyalari",
   "header.user.menu.studio": "Studio uyi",
   "header.label.courseOutline": "Studiyadagi kurs rejasiga qaytish",
-  "header.label.search.nav": "Kontentni qidirish"
+  "header.label.search.nav": "Kontentni qidirish",
+  "header.menu.soa.blog.label": "Blog",
+  "header.menu.soa.whoWeAre.label": "Biz kimmiz",
+  "header.menu.soa.search.label": "Qidirish",
+  "header.menu.soa.myLearning.label": "Mening o'rganishim"
 }

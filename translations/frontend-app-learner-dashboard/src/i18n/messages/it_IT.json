@@ -144,5 +144,13 @@
   "learner-dash.courseCard.banners.credit.requestCredit": "Richiedi credito",
   "learner-dash.courseCard.banners.credit.viewCredit": "Visualizza credito",
   "learner-dash.courseCard.banners.credit.viewDetails": "Visualizza dettagli",
-  "learner-dash.page.title": "Home studenti | {siteName}"
+  "learner-dash.page.title": "Home studenti | {siteName}",
+  "soa_footer_main.accessibility": "Accessibilità",
+  "soa_footer_main.allRightReserved": "Tutti i diritti riservati",
+  "soa_footer_main.cookies": "Cookie",
+  "soa_footer_main.generalConditions": "Condizioni Generali",
+  "soa_footer_main.legalNotice": "Avviso Legale",
+  "soa_footer_main.privacy": "Privacy",
+  "soa_footer_main.support": "Supporto e Aiuto",
+  "header.menu.soa.myLearning.label": "My Learning"
 }

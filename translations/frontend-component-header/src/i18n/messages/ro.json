@@ -32,5 +32,9 @@
   "header.menu.aria-label": "Opțiuni utilizator",
   "header.user.menu.studio": "",
   "header.label.courseOutline": "Înapoi la schița cursului în Studio",
-  "header.label.search.nav": "Căutați conținut"
+  "header.label.search.nav": "Căutați conținut",
+  "header.menu.soa.blog.label": "Blog",
+  "header.menu.soa.whoWeAre.label": "Cine suntem",
+  "header.menu.soa.search.label": "Căutare",
+  "header.menu.soa.myLearning.label": "Învățarea mea"
 }

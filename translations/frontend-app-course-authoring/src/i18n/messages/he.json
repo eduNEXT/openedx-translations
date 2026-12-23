@@ -2917,5 +2917,13 @@
   "course-authoring.pages-resources.app-settings-modal.reset-all-units": "אפס את כל היחידות",
   "course-authoring.pages-resources.app-settings-modal.reset-all-units-tooltip.checked": "אפס מיד את כל השינויים ברמת היחידה ובדוק את \"אפשר סיכומים\" בכל היחידות.",
   "course-authoring.pages-resources.app-settings-modal.reset-all-units-tooltip.unchecked": "מייד אפס את כל השינויים ברמת היחידה ובטל את הסימון \"אפשר summaries\" בכל היחידות.",
-  "course-authoring.pages-resources.app-settings-modal.reset": "אתחל"
+  "course-authoring.pages-resources.app-settings-modal.reset": "אתחל",
+  "soa_footer_main.accessibility": "נגישות",
+  "soa_footer_main.allRightReserved": "כל הזכויות שמורות",
+  "soa_footer_main.cookies": "עוגיות",
+  "soa_footer_main.generalConditions": "תנאים כלליים",
+  "soa_footer_main.legalNotice": "הודעה משפטית",
+  "soa_footer_main.privacy": "פרטיות",
+  "soa_footer_main.support": "תמיכה ועזרה",
+  "header.menu.soa.myLearning.label": "My Learning"
 }

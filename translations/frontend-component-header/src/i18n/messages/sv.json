@@ -32,5 +32,9 @@
   "header.menu.aria-label": "Användaralternativ",
   "header.user.menu.studio": "Studiohem",
   "header.label.courseOutline": "Tillbaka till kursöversikten i Studio",
-  "header.label.search.nav": "Sök innehåll"
+  "header.label.search.nav": "Sök innehåll",
+  "header.menu.soa.blog.label": "Blogg",
+  "header.menu.soa.whoWeAre.label": "Vilka vi är",
+  "header.menu.soa.search.label": "Sök",
+  "header.menu.soa.myLearning.label": "Mitt lärande"
 }

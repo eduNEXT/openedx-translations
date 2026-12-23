@@ -37,5 +37,12 @@
   "authoring.footer.termsOfService.link.label": "ཞབས་ཞུའི་སྒྲིག་གཞི་ཁག",
   "authoring.footer.privacyPolicy.link.label": "གསང་རྒྱའི་སྲིད་བྱུས།",
   "authoring.footer.accessibilityRequest.link.label": "འབྱོར་ཆོག་པའི་སྡོད་ཁང་རེ་ཞུ།",
-  "authoring.footer.trademark.message": "edX དང་ Open edX དེ་བཞིན་ edX དང་ Open edX རྟགས་མཚན་ནི་ 2019 ལོའི་ཐོ་འགོད་ཚོང་རྟགས་ཡིན།"
+  "authoring.footer.trademark.message": "edX དང་ Open edX དེ་བཞིན་ edX དང་ Open edX རྟགས་མཚན་ནི་ 2019 ལོའི་ཐོ་འགོད་ཚོང་རྟགས་ཡིན།",
+  "soa_footer_main.accessibility": "ལག་ལེན་འཐབ་ཐུབ་པ།",
+  "soa_footer_main.allRightReserved": "",
+  "soa_footer_main.cookies": "Cookies",
+  "soa_footer_main.generalConditions": "སྤྱིར་བཏང་གི་ཆ་རྐྱེན།",
+  "soa_footer_main.legalNotice": "ཁྲིམས་ལུགས་ཀྱི་བརྡ་ལན།",
+  "soa_footer_main.privacy": "གསང་བ།",
+  "soa_footer_main.support": "རོགས་རམ་དང་གདུང་སེམས།"
 }

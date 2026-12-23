@@ -4658,7 +4658,7 @@ msgstr "Para ver el contenido del curso, {sign_in_link} o {register_link}."
 #: lms/djangoapps/courseware/views/views.py:579
 #: xmodule/discussion_block.py:188
 msgid "sign in"
-msgstr "Iniciar sesión"
+msgstr "acceso"
 
 #: lms/djangoapps/courseware/views/views.py:583
 #: lms/djangoapps/courseware/views/views.py:598
@@ -4674,7 +4674,7 @@ msgstr "{sign_in_link} o {register_link}."
 #: lms/djangoapps/courseware/views/views.py:594
 #: openedx/core/djangoapps/user_authn/templates/user_authn/edx_ace/passwordresetsuccess/email/body.html:25
 msgid "Sign in"
-msgstr "Iniciar sesión"
+msgstr "Acceso"
 
 #: lms/djangoapps/courseware/views/views.py:608
 #, python-brace-format
@@ -11419,7 +11419,7 @@ msgstr "Ha utilizado {attempts} de intentos ilimitados para este problema."
 
 #: themes/red-theme/lms/templates/ace_common/edx_ace/common/base_body.html:70
 msgid "Sign In"
-msgstr "Iniciar sesión"
+msgstr "Acceso"
 
 #: themes/red-theme/lms/templates/ace_common/edx_ace/common/base_body.html:176
 msgid "Our mailing address is"
@@ -15092,3 +15092,86 @@ msgid ""
 msgstr ""
 "{display_name} solo es accesible para los estudiantes inscritos. Inicie "
 "sesión o regístrese e inscríbase en este curso para verlo."
+
+#: cms/templates/widgets/header.html:357 cms/templates/widgets/header.html:372
+#: lms/templates/header/user_dropdown.html:48
+#: lms/templates/user_dropdown.html:31 lms/templates/user_dropdown.html:39
+msgid "Account"
+msgstr "Mi cuenta"
+
+#: lms/templates/header/header.html:74
+#: lms/templates/header/header-mobile.html:L96
+msgid "Who we are"
+msgstr "Quiénes somos"
+
+#: lms/templates/footer.html:220
+msgid "General Conditions"
+msgstr "Condiciones Generales"
+
+#: lms/templates/footer.html:221
+msgid "Legal Notice"
+msgstr "Aviso Legal"
+
+#: lms/templates/footer.html:223
+msgid "Cookies"
+msgstr "Cookies"
+
+#: lms/templates/footer.html:224
+msgid "Accessibility"
+msgstr "Accesibilidad"
+
+#: lms/templates/footer.html:225
+msgid "Support and Help"
+msgstr "Soporte y Ayuda"
+
+#: lms/templates/header/header.html:140
+msgid "My Learning"
+msgstr "Mi aprendizaje"
+
+#: lms/templates/certificates/valid.html
+msgid "Training certificate"
+msgstr "Certificado de formación"
+
+#: lms/templates/certificates/valid.html
+msgid "Santander Open Academy certifies that"
+msgstr "Santander Open Academy certifica que"
+
+#: lms/templates/certificates/valid.html
+msgid "Has successfully completed the course"
+msgstr "Ha completado con éxito el curso"
+
+#: lms/templates/certificates/valid.html
+msgid "Course Completed on"
+msgstr "Curso completado el"
+
+#: lms/templates/certificates/valid.html
+msgid "Hours"
+msgstr "Horas"
+
+#: lms/templates/certificates/valid.html
+msgid "Modules"
+msgstr "Módulos"
+
+#: lms/templates/certificates/valid.html
+msgid "Self-assessment"
+msgstr "Autoevaluación"
+
+#: lms/templates/certificates/valid.html
+msgid "Course content created by"
+msgstr "Contenido del curso creado por"
+
+#: lms/templates/certificates/valid.html
+msgid "Serial number"
+msgstr "Número de serie"
+
+#: lms/templates/certificates/valid.html
+msgid "Back to your course"
+msgstr "Volver a tu curso"
+
+#: lms/templates/certificates/valid.html
+msgid "Hide certificate options"
+msgstr "Ocultar opciones del certificado"
+
+#: lms/templates/certificates/valid.html
+msgid "Show certificate options"
+msgstr "Mostrar opciones del certificado"

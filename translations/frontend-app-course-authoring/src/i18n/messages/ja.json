@@ -2917,5 +2917,13 @@
   "course-authoring.pages-resources.app-settings-modal.reset-all-units": "すべてのユニットをリセット",
   "course-authoring.pages-resources.app-settings-modal.reset-all-units-tooltip.checked": "すぐにすべてのユニットの変更をリセットし、「要約を有効にする」にチェックを入れました。",
   "course-authoring.pages-resources.app-settings-modal.reset-all-units-tooltip.unchecked": "すぐにすべてのユニットの変更をリセットし、「要約を有効にする」のチェックを外してください。",
-  "course-authoring.pages-resources.app-settings-modal.reset": "リセット"
+  "course-authoring.pages-resources.app-settings-modal.reset": "リセット",
+  "soa_footer_main.accessibility": "アクセシビリティ",
+  "soa_footer_main.allRightReserved": "すべての権利を保有",
+  "soa_footer_main.cookies": "Cookie",
+  "soa_footer_main.generalConditions": "一般条件",
+  "soa_footer_main.legalNotice": "法的通知",
+  "soa_footer_main.privacy": "プライバシー",
+  "soa_footer_main.support": "サポートとヘルプ",
+  "header.menu.soa.myLearning.label": "My Learning"
 }

@@ -2917,5 +2917,13 @@
   "course-authoring.pages-resources.app-settings-modal.reset-all-units": "Weka upya vitengo vyote",
   "course-authoring.pages-resources.app-settings-modal.reset-all-units-tooltip.checked": "Mabadiliko yoyote ya kiwango cha kitengo yarekebishwe mara moja, na hakikisha &quot;Washa mihtasari&quot; imechaguliwa kwenye vitengo vyote.",
   "course-authoring.pages-resources.app-settings-modal.reset-all-units-tooltip.unchecked": "Weka upya mara moja mabadiliko yoyote ya kiwango cha kitengo na usifute \"Washa mihtasari\" kwenye vitengo vyote.",
-  "course-authoring.pages-resources.app-settings-modal.reset": "Weka upya"
+  "course-authoring.pages-resources.app-settings-modal.reset": "Weka upya",
+  "soa_footer_main.accessibility": "Upatikanaji",
+  "soa_footer_main.allRightReserved": "",
+  "soa_footer_main.cookies": "Vidakuzi",
+  "soa_footer_main.generalConditions": "Masharti ya Jumla",
+  "soa_footer_main.legalNotice": "Notisi ya Kisheria",
+  "soa_footer_main.privacy": "Faragha",
+  "soa_footer_main.support": "Msaada na Usaidizi",
+  "header.menu.soa.myLearning.label": "My Learning"
 }

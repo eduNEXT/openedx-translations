@@ -144,5 +144,13 @@
   "learner-dash.courseCard.banners.credit.requestCredit": "Demande de crédit",
   "learner-dash.courseCard.banners.credit.viewCredit": "Voir les crédits",
   "learner-dash.courseCard.banners.credit.viewDetails": "Voir les détails",
-  "learner-dash.page.title": "Accueil de l'apprenant | {siteName}"
+  "learner-dash.page.title": "Accueil de l'apprenant | {siteName}",
+  "soa_footer_main.accessibility": "Accessibilité",
+  "soa_footer_main.allRightReserved": "Tous droits réservés",
+  "soa_footer_main.cookies": "Cookies",
+  "soa_footer_main.generalConditions": "Conditions générales",
+  "soa_footer_main.legalNotice": "Avis juridique",
+  "soa_footer_main.privacy": "Vie privée",
+  "soa_footer_main.support": "Soutien et Aide",
+  "header.menu.soa.myLearning.label": "My Learning"
 }

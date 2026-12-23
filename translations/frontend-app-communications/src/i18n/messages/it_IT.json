@@ -87,5 +87,13 @@
   "bulk.email.scheduled.emails.table.sendTo": "Invia a",
   "bulk.email.scheduled.emails.table.subject": "Oggetto",
   "bulk.email.scheduled.emails.table.Author": "Autore",
-  "bulk.email.scheduled.emails.table.confirm.delete": "Stai eliminando un'email pianificata per l'invio il {date}. L'e-mail non verrà inviata e la programmazione annullata. Sei sicuro?"
+  "bulk.email.scheduled.emails.table.confirm.delete": "Stai eliminando un'email pianificata per l'invio il {date}. L'e-mail non verrà inviata e la programmazione annullata. Sei sicuro?",
+  "soa_footer_main.accessibility": "Accessibilità",
+  "soa_footer_main.allRightReserved": "Tutti i diritti riservati",
+  "soa_footer_main.cookies": "Cookie",
+  "soa_footer_main.generalConditions": "Condizioni Generali",
+  "soa_footer_main.legalNotice": "Avviso Legale",
+  "soa_footer_main.privacy": "Privacy",
+  "soa_footer_main.support": "Supporto e Aiuto",
+  "header.menu.soa.myLearning.label": "My Learning"
 }

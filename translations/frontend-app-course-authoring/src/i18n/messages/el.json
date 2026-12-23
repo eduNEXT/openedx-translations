@@ -2917,5 +2917,13 @@
   "course-authoring.pages-resources.app-settings-modal.reset-all-units": "Επαναφορά όλων των μονάδων",
   "course-authoring.pages-resources.app-settings-modal.reset-all-units-tooltip.checked": "Επαναφέρετε αμέσως τυχόν αλλαγές σε επίπεδο μονάδας και επιλέξτε &quot;Ενεργοποίηση περιλήψεων&quot; σε όλες τις μονάδες.",
   "course-authoring.pages-resources.app-settings-modal.reset-all-units-tooltip.unchecked": "Επαναφέρετε αμέσως τυχόν αλλαγές σε επίπεδο μονάδας και καταργήστε την επιλογή \"Ενεργοποίηση περιλήψεων\" σε όλες τις μονάδες.",
-  "course-authoring.pages-resources.app-settings-modal.reset": "Επαναφορά"
+  "course-authoring.pages-resources.app-settings-modal.reset": "Επαναφορά",
+  "soa_footer_main.accessibility": "Προσβασιμότητα",
+  "soa_footer_main.allRightReserved": "",
+  "soa_footer_main.cookies": "Cookies",
+  "soa_footer_main.generalConditions": "Γενικοί Όροι",
+  "soa_footer_main.legalNotice": "Νομική Ειδοποίηση",
+  "soa_footer_main.privacy": "Απόρρητο",
+  "soa_footer_main.support": "Υποστήριξη και Βοήθεια",
+  "header.menu.soa.myLearning.label": "My Learning"
 }

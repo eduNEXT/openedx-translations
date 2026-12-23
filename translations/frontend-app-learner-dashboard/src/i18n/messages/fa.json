@@ -144,5 +144,13 @@
   "learner-dash.courseCard.banners.credit.requestCredit": "درخواست اعتبار",
   "learner-dash.courseCard.banners.credit.viewCredit": "مشاهده اعتبار",
   "learner-dash.courseCard.banners.credit.viewDetails": "مشاهده جزئیات",
-  "learner-dash.page.title": "صفحه اصلی فراگیر | {siteName}"
+  "learner-dash.page.title": "صفحه اصلی فراگیر | {siteName}",
+  "soa_footer_main.accessibility": "دسترس‌پذیری",
+  "soa_footer_main.allRightReserved": "تمامی حقوق محفوظ است",
+  "soa_footer_main.cookies": "کوکی‌ها",
+  "soa_footer_main.generalConditions": "شرایط عمومی",
+  "soa_footer_main.legalNotice": "اطلاعیه قانونی",
+  "soa_footer_main.privacy": "حریم خصوصی",
+  "soa_footer_main.support": "پشتیبانی و کمک",
+  "header.menu.soa.myLearning.label": "My Learning"
 }

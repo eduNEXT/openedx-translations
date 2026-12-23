@@ -233,5 +233,13 @@
   "discussions.posts.sort.lastActivity": "",
   "discussions.posts.sort.commentCount": "",
   "discussions.posts.sort.voteCount": "",
-  "discussions.posts.sort-filter.sortFilterStatus": ""
+  "discussions.posts.sort-filter.sortFilterStatus": "",
+  "soa_footer_main.accessibility": "अभिगम्यता",
+  "soa_footer_main.allRightReserved": "सभी अधिकार सुरक्षित",
+  "soa_footer_main.cookies": "कुकीज़",
+  "soa_footer_main.generalConditions": "सामान्य शर्तें",
+  "soa_footer_main.legalNotice": "कानूनी नोटिस",
+  "soa_footer_main.privacy": "गोपनीयता",
+  "soa_footer_main.support": "सहायता और मदद",
+  "header.menu.soa.myLearning.label": "My Learning"
 }

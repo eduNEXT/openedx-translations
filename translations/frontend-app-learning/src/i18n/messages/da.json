@@ -220,8 +220,8 @@
   "learning.streakCelebration.streakDiscountMessage": "Du har låst op for en {percent}% rabat, når du opgraderer dette kursus i en begrænset periode.",
   "discussions.sidebar.title": "Diskussioner",
   "discussions.sidebar.open.button": "Vis diskussionstray",
-  "progress.certificateStatus.unverifiedBody": "For at generere et certifikat skal du fuldføre ID-bekræftelse. {idVerificationSupportLink}.",
-  "progress.certificateStatus.downloadableBody": "Vis din præstation på LinkedIn eller dit CV i dag. Du kan downloade dit certifikat nu og få adgang til det når som helst fra dine {dashboardLink} og {profileLink}.",
+  "progress.certificateStatus.unverifiedBody": "For at generere et certifikat skal du fuldføre ID-bekræftelse.",
+  "progress.certificateStatus.downloadableBody": "Vis din præstation på LinkedIn eller dit CV i dag. Du kan downloade dit certifikat nu og få adgang til det når som helst.",
   "progress.certificateStatus.notAvailable.endDate": "Dette kursus slutter den {endDate}. De endelige karakterer og eventuelle optjente certifikater er planlagt til at være tilgængelige efter {certAvailabilityDate}.",
   "progress.certificateStatus.notPassingHeader": "Certifikatstatus",
   "progress.certificateStatus.notPassingBody": "For at kvalificere dig til et certifikat, skal du have en bestået karakter.",
@@ -473,5 +473,16 @@
   "courseOutline.toggle.button": "Skift til kursusoversigtsbakke",
   "courseOutline.tray.title": "Kursusoversigt",
   "courseOutline.completedUnit": "Færdiggjort enhed",
-  "courseOutline.incompleteUnit": "Ufuldstændig enhed"
+  "courseOutline.incompleteUnit": "Ufuldstændig enhed",
+  "soa_footer_main.accessibility": "Tilgængelighed",
+  "soa_footer_main.allRightReserved": "Eftertryk forbudt",
+  "soa_footer_main.cookies": "Cookies",
+  "soa_footer_main.generalConditions": "Generelle betingelser",
+  "soa_footer_main.legalNotice": "Juridisk meddelelse",
+  "soa_footer_main.privacy": "Privatliv",
+  "soa_footer_main.support": "Support og Hjælp",
+  "header.menu.soa.myLearning.label": "My Learning",
+  "soa.certificate.dni.error": "Der opstod en fejl under validering af DNI.",
+  "soa.certificate.dni.error.retry": "Prøv igen",
+  "soa.certificate.dni.loading": "Validerer DNI"
 }

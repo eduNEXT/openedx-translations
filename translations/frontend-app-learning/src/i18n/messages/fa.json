@@ -220,8 +220,8 @@
   "learning.streakCelebration.streakDiscountMessage": "زمانی که این دوره را فقط برای مدت محدودی ارتقا دهید، از ٪{percent} تخفیف برخوردار شده‌اید.",
   "discussions.sidebar.title": "گفت‌وگوها",
   "discussions.sidebar.open.button": "نمایش سینی بحث",
-  "progress.certificateStatus.unverifiedBody": "برای ایجاد گواهی، باید تأیید هویت را تکمیل کنید. {idVerificationSupportLink} .",
-  "progress.certificateStatus.downloadableBody": "امروز موفقیت خود را در لینکدین یا رزومه خود به نمایش بگذارید. اکنون می‌توانید گواهینامه خود را دانلود کنید و در هر زمان از {dashboardLink} و {profileLink} به آن دسترسی داشته باشید.",
+  "progress.certificateStatus.unverifiedBody": "برای ایجاد گواهی، باید تأیید هویت را تکمیل کنید.",
+  "progress.certificateStatus.downloadableBody": "امروز موفقیت خود را در لینکدین یا رزومه خود به نمایش بگذارید. اکنون می‌توانید گواهینامه خود را دانلود کنید و در هر زمان به آن دسترسی داشته باشید.",
   "progress.certificateStatus.notAvailable.endDate": "این دوره در {endDate} به پایان می رسد. نمرات نهایی و گواهینامه‌ای که کسب کرده‌اید برنامه‌ریزی شده است که بعد از {certAvailabilityDate} در دسترس باشد.",
   "progress.certificateStatus.notPassingHeader": "وضعیت گواهی",
   "progress.certificateStatus.notPassingBody": "برای واجد شرایط بودن گواهینامه، باید نمره قبولی داشته باشید.",
@@ -473,5 +473,16 @@
   "courseOutline.toggle.button": "",
   "courseOutline.tray.title": "طرح کلی دوره",
   "courseOutline.completedUnit": "واحد تکمیل شده",
-  "courseOutline.incompleteUnit": "واحد ناقص"
+  "courseOutline.incompleteUnit": "واحد ناقص",
+  "soa_footer_main.accessibility": "دسترس‌پذیری",
+  "soa_footer_main.allRightReserved": "تمامی حقوق محفوظ است",
+  "soa_footer_main.cookies": "کوکی‌ها",
+  "soa_footer_main.generalConditions": "شرایط عمومی",
+  "soa_footer_main.legalNotice": "اطلاعیه قانونی",
+  "soa_footer_main.privacy": "حریم خصوصی",
+  "soa_footer_main.support": "پشتیبانی و کمک",
+  "header.menu.soa.myLearning.label": "My Learning",
+  "soa.certificate.dni.error": "خطایی در اعتبارسنجی DNI رخ داد.",
+  "soa.certificate.dni.error.retry": "تلاش مجدد",
+  "soa.certificate.dni.loading": "در حال اعتبارسنجی DNI"
 }

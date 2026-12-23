@@ -180,5 +180,13 @@
   "register.page.terms.of.service.and.honor.code": "Оформлюючи обліковий запис, ви погоджуєтесь з {tosAndHonorCode} та підтверджуєте, що {platformName} і кожен Учасник обробляють ваші персональні дані відповідно до {privacyPolicy}.",
   "register.page.honor.code": "Я погоджуюсь з {platformName}&nbsp;{tosAndHonorCode}",
   "register.page.terms.of.service": "Я погоджуюсь з {platformName}&nbsp;{termsOfService}",
-  "error.notfound.page.title": "Сторінку не знайдено | {siteName}"
+  "error.notfound.page.title": "Сторінку не знайдено | {siteName}",
+  "soa_footer_main.accessibility": "Доступність",
+  "soa_footer_main.allRightReserved": "Всі права захищено",
+  "soa_footer_main.cookies": "Файли cookie",
+  "soa_footer_main.generalConditions": "Загальні умови",
+  "soa_footer_main.legalNotice": "Юридичне повідомлення",
+  "soa_footer_main.privacy": "Конфіденційність",
+  "soa_footer_main.support": "Підтримка та Допомога",
+  "header.menu.soa.myLearning.label": "My Learning"
 }

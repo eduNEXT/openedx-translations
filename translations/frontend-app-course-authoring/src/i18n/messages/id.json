@@ -2917,5 +2917,13 @@
   "course-authoring.pages-resources.app-settings-modal.reset-all-units": "Setel ulang semua unit",
   "course-authoring.pages-resources.app-settings-modal.reset-all-units-tooltip.checked": "Segera atur ulang setiap perubahan tingkat unit dan centang \"Aktifkan ringkasan\" pada semua unit.",
   "course-authoring.pages-resources.app-settings-modal.reset-all-units-tooltip.unchecked": "Segera atur ulang semua perubahan di tingkat unit dan hapus centang &quot;Aktifkan ringkasan&quot; di semua unit.",
-  "course-authoring.pages-resources.app-settings-modal.reset": "Reset"
+  "course-authoring.pages-resources.app-settings-modal.reset": "Reset",
+  "soa_footer_main.accessibility": "Aksesibilitas",
+  "soa_footer_main.allRightReserved": "Seluruh hak cipta",
+  "soa_footer_main.cookies": "Cookies",
+  "soa_footer_main.generalConditions": "Syarat Umum",
+  "soa_footer_main.legalNotice": "Pemberitahuan Hukum",
+  "soa_footer_main.privacy": "Privasi",
+  "soa_footer_main.support": "Dukungan dan Bantuan",
+  "header.menu.soa.myLearning.label": "My Learning"
 }

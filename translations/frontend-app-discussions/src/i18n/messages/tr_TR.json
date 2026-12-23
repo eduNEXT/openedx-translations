@@ -233,5 +233,13 @@
   "discussions.posts.sort.lastActivity": "",
   "discussions.posts.sort.commentCount": "",
   "discussions.posts.sort.voteCount": "",
-  "discussions.posts.sort-filter.sortFilterStatus": ""
+  "discussions.posts.sort-filter.sortFilterStatus": "",
+  "soa_footer_main.accessibility": "Erişilebilirlik",
+  "soa_footer_main.allRightReserved": "Tüm hakları saklıdır",
+  "soa_footer_main.cookies": "Çerezler",
+  "soa_footer_main.generalConditions": "Genel Koşullar",
+  "soa_footer_main.legalNotice": "Yasal Bildirim",
+  "soa_footer_main.privacy": "Gizlilik",
+  "soa_footer_main.support": "Destek ve Yardım",
+  "header.menu.soa.myLearning.label": "My Learning"
 }

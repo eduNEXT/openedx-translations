@@ -144,5 +144,13 @@
   "learner-dash.courseCard.banners.credit.requestCredit": "Begär kredit",
   "learner-dash.courseCard.banners.credit.viewCredit": "Visa kredit",
   "learner-dash.courseCard.banners.credit.viewDetails": "Visa detaljer",
-  "learner-dash.page.title": "Startsida för deltagare | {siteName}"
+  "learner-dash.page.title": "Startsida för deltagare | {siteName}",
+  "soa_footer_main.accessibility": "Tillgänglighet",
+  "soa_footer_main.allRightReserved": "Alla rättigheter förbehållna",
+  "soa_footer_main.cookies": "Cookies",
+  "soa_footer_main.generalConditions": "Allmänna villkor",
+  "soa_footer_main.legalNotice": "Juridiskt meddelande",
+  "soa_footer_main.privacy": "Integritet",
+  "soa_footer_main.support": "Support och Hjälp",
+  "header.menu.soa.myLearning.label": "My Learning"
 }

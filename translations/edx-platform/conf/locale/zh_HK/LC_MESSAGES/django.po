@@ -13410,3 +13410,23 @@ msgid ""
 "{display_name} is only accessible to enrolled learners. Sign in or register,"
 " and enroll in this course to view it."
 msgstr "{display_name} 僅供註冊的學員使用。 登入或註冊，並註冊此課程以查看它。"
+
+#: lms/templates/footer.html:220
+msgid "General Conditions"
+msgstr "一般条款"
+
+#: lms/templates/footer.html:221
+msgid "Legal Notice"
+msgstr "法律声明"
+
+#: lms/templates/footer.html:223
+msgid "Cookies"
+msgstr "Cookie"
+
+#: lms/templates/footer.html:224
+msgid "Accessibility"
+msgstr "無障礙"
+
+#: lms/templates/footer.html:225
+msgid "Support and Help"
+msgstr "支援與幫助"

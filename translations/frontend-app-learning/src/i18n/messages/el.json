@@ -220,8 +220,8 @@
   "learning.streakCelebration.streakDiscountMessage": "Έχετε ξεκλειδώσει μια έκπτωση {percent}% όταν αναβαθμίζετε αυτό το μάθημα για περιορισμένο χρονικό διάστημα μόνο.",
   "discussions.sidebar.title": "Συζητήσεις",
   "discussions.sidebar.open.button": "Εμφάνιση δίσκου συζητήσεων",
-  "progress.certificateStatus.unverifiedBody": "Για να δημιουργήσετε ένα πιστοποιητικό, πρέπει να ολοκληρώσετε την επαλήθευση ταυτότητας. {idVerificationSupportLink}.",
-  "progress.certificateStatus.downloadableBody": "Παρουσιάστε τα επιτεύγματά σας στο LinkedIn ή το βιογραφικό σας σήμερα. Μπορείτε να κάνετε λήψη του πιστοποιητικού σας τώρα και να αποκτήσετε πρόσβαση σε αυτό ανά πάσα στιγμή από τα {dashboardLink} και {profileLink}.",
+  "progress.certificateStatus.unverifiedBody": "Για να δημιουργήσετε ένα πιστοποιητικό, πρέπει να συμπληρώσετε το αναγνωριστικό επαλήθευση.",
+  "progress.certificateStatus.downloadableBody": "Μπορείτε να εκτυπώσετε τη βεβαίωσή σας και να έχετε πρόσβαση σε αυτή ανά πάσα στιγμή.",
   "progress.certificateStatus.notAvailable.endDate": "Αυτό το μάθημα τελειώνει στις {endDate}. Οι τελικοί βαθμοί και τυχόν κερδισμένα πιστοποιητικά έχουν προγραμματιστεί να είναι διαθέσιμα μετά {certAvailabilityDate}.",
   "progress.certificateStatus.notPassingHeader": "Κατάσταση πιστοποιητικού",
   "progress.certificateStatus.notPassingBody": "Προκειμένου να αποκτήσετε πιστοποιητικό, πρέπει να έχετε επιτυχή βαθμό.",
@@ -473,5 +473,16 @@
   "courseOutline.toggle.button": "Εναλλαγή δίσκου περιγράμματος μαθήματος",
   "courseOutline.tray.title": "Περίγραμμα μαθήματος",
   "courseOutline.completedUnit": "Ολοκληρωμένη μονάδα",
-  "courseOutline.incompleteUnit": "Ατελής μονάδα"
+  "courseOutline.incompleteUnit": "Ατελής μονάδα",
+  "soa_footer_main.accessibility": "Προσβασιμότητα",
+  "soa_footer_main.allRightReserved": "",
+  "soa_footer_main.cookies": "Cookies",
+  "soa_footer_main.generalConditions": "Γενικοί Όροι",
+  "soa_footer_main.legalNotice": "Νομική Ειδοποίηση",
+  "soa_footer_main.privacy": "Απόρρητο",
+  "soa_footer_main.support": "Υποστήριξη και Βοήθεια",
+  "header.menu.soa.myLearning.label": "My Learning",
+  "soa.certificate.dni.error": "Παρουσιάστηκε σφάλμα κατά την επαλήθευση του DNI.",
+  "soa.certificate.dni.error.retry": "Επανάληψη",
+  "soa.certificate.dni.loading": "Επαλήθευση DNI"
 }

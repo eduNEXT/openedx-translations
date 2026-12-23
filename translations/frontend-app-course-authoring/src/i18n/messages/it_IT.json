@@ -2917,5 +2917,13 @@
   "course-authoring.pages-resources.app-settings-modal.reset-all-units": "Reimposta tutte le unità",
   "course-authoring.pages-resources.app-settings-modal.reset-all-units-tooltip.checked": "Reimpostare immediatamente tutte le modifiche a livello di unità e selezionare &quot;Abilita riepiloghi&quot; su tutte le unità.",
   "course-authoring.pages-resources.app-settings-modal.reset-all-units-tooltip.unchecked": "Reimpostare immediatamente tutte le modifiche a livello di unità e deselezionare &quot;Abilita riepiloghi&quot; su tutte le unità.",
-  "course-authoring.pages-resources.app-settings-modal.reset": "Azzera"
+  "course-authoring.pages-resources.app-settings-modal.reset": "Azzera",
+  "soa_footer_main.accessibility": "Accessibilità",
+  "soa_footer_main.allRightReserved": "Tutti i diritti riservati",
+  "soa_footer_main.cookies": "Cookie",
+  "soa_footer_main.generalConditions": "Condizioni Generali",
+  "soa_footer_main.legalNotice": "Avviso Legale",
+  "soa_footer_main.privacy": "Privacy",
+  "soa_footer_main.support": "Supporto e Aiuto",
+  "header.menu.soa.myLearning.label": "My Learning"
 }

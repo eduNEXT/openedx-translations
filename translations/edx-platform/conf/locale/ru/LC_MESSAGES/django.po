@@ -14773,3 +14773,23 @@ msgid ""
 msgstr ""
 "{display_name} доступен только для зарегистрированных учащихся. Войдите или "
 "зарегистрируйтесь и запишитесь на этот курс, чтобы просмотреть его."
+
+#: lms/templates/footer.html:220
+msgid "General Conditions"
+msgstr "Общие условия"
+
+#: lms/templates/footer.html:221
+msgid "Legal Notice"
+msgstr "Юридическое уведомление"
+
+#: lms/templates/footer.html:223
+msgid "Cookies"
+msgstr "Куки"
+
+#: lms/templates/footer.html:224
+msgid "Accessibility"
+msgstr "Доступность"
+
+#: lms/templates/footer.html:225
+msgid "Support and Help"
+msgstr "Поддержка и Помощь"

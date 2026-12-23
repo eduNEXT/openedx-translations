@@ -2917,5 +2917,13 @@
   "course-authoring.pages-resources.app-settings-modal.reset-all-units": "Barcha birliklarni qayta o'rnating",
   "course-authoring.pages-resources.app-settings-modal.reset-all-units-tooltip.checked": "Birlik darajasidagi har qanday o&#39;zgarishlarni darhol qayta o&#39;rnating va barcha birliklarda &quot;Xulosalarni yoqish&quot; belgisini qo&#39;ying.",
   "course-authoring.pages-resources.app-settings-modal.reset-all-units-tooltip.unchecked": "Birlik darajasidagi har qanday o'zgarishlarni darhol qayta o'rnating va barcha birliklarda \"Xulosalarni yoqish\" belgisini olib tashlang.",
-  "course-authoring.pages-resources.app-settings-modal.reset": "Qayta tiklash"
+  "course-authoring.pages-resources.app-settings-modal.reset": "Qayta tiklash",
+  "soa_footer_main.accessibility": "Imkoniyat",
+  "soa_footer_main.allRightReserved": "Barcha huquqlar himoyalangan",
+  "soa_footer_main.cookies": "Kukilar",
+  "soa_footer_main.generalConditions": "Umumiy shartlar",
+  "soa_footer_main.legalNotice": "Yuridik bildirishnoma",
+  "soa_footer_main.privacy": "Maxfiylik",
+  "soa_footer_main.support": "Qo'llab-quvvatlash va Yordam",
+  "header.menu.soa.myLearning.label": "My Learning"
 }

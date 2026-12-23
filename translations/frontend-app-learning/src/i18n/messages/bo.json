@@ -220,8 +220,8 @@
   "learning.streakCelebration.streakDiscountMessage": "ཁྱེད་ཀྱིས་སློབ་ཚན་འདི་རིམ་སྤར་བྱས་དུས་དུས་ཡུན་ངེས་ཅན་ཞིག་གི་རིང་ཁྱེད་ཀྱིས་སློབ་རིན་ཆག་ཡང་གི་བརྒྱ་ཆ་ {percent}% འདི་ཙམ་སྒོ་ཕྱེས་འདུག.",
   "discussions.sidebar.title": "བགྲོ་གླེང་།",
   "discussions.sidebar.open.button": "བགྲོ་གླེང་གི་སྡེ་ཚན་སྟོན།",
-  "progress.certificateStatus.unverifiedBody": "ལག་ཁྱེར་བཟོ་བ་ལ་ཁྱེད་ཀྱིས་ངེས་པར་དུ་ ID ཡི་ཁུངས་སྐྱེལ་གྱི་ལས་ཀ་ཚར་དགོས། {idVerificationSupportLink}.",
-  "progress.certificateStatus.downloadableBody": "ད་ལྟ་ཁྱེད་ཀྱི་གྲུབ་འབྲས་དེ་ LinkedIn ཡང་ན་ཁྱེད་ཀྱི་ལོ་རྒྱུས་སྟེང་དུ་གསལ་སྟོན་བྱ་རྒྱུ། ཁྱེད་ཀྱིས་ད་ལྟ་ལག་ཁྱེར་ཕབ་ལེན་བྱེད་ཆོག་ལ། དེ་ཁྱེད་ཀྱི་{dashboardLink}དང་{profileLink}བརྒྱུད་ནས་དུས་ནམ་ཡང་ལྟ་ཞིབ་བྱེད་ཆོག",
+  "progress.certificateStatus.unverifiedBody": "ལག་ཁྱེར་བཟོ་བ་ལ་ཁྱེད་ཀྱིས་ངེས་པར་དུ་ ID ཡི་ཁུངས་སྐྱེལ་གྱི་ལས་ཀ་ཚར་དགོས།",
+  "progress.certificateStatus.downloadableBody": "ད་ལྟ་ཁྱེད་ཀྱི་གྲུབ་འབྲས་དེ་ LinkedIn ཡང་ན་ཁྱེད་ཀྱི་ལོ་རྒྱུས་སྟེང་དུ་གསལ་སྟོན་བྱ་རྒྱུ། ཁྱེད་ཀྱིས་ད་ལྟ་ལག་ཁྱེར་ཕབ་ལེན་བྱེད་ཆོག་ལ། དུས་ནམ་ཡང་ལྟ་ཞིབ་བྱེད་ཆོག",
   "progress.certificateStatus.notAvailable.endDate": "སློབ་ཚན་འདིཟླ་ཚེས་ {endDate} འདིའི་ཉིན་མཇུག་བསྡུ་རྒྱུ་ཡིན། མཐའ་མའི་གནས་རིམ་དང་ཁྱེད་ཀྱིས་ལག་ཁྱེར་གང་ལོན་པ་རྣམས་ཟླ་ཚེས་ {certAvailableDate}. འདིའི་རྗེས་སུ་སླེབ་ཡོང་།",
   "progress.certificateStatus.notPassingHeader": "ལག་ཁྱེར་གྱི་གནས་བབས།",
   "progress.certificateStatus.notPassingBody": "ལག་ཁྱེར་ཞིག་ལོན་པའི་འོས་ཆོས་ཚང་བ་ལ་ཁྱེད་ཀྱིས་གནས་རིམ་ཞིག་ངེས་པར་དུ་ལོན་དགོས་པ་ཡིན།.",
@@ -473,5 +473,16 @@
   "courseOutline.toggle.button": "སློབ་ཚན་ས་བཅད་སྡེ་ཚན་གྱི་སྒོ་འབྱེད་ཆས།",
   "courseOutline.tray.title": "སློབ་ཚན་གྱི་ས་བཅད།",
   "courseOutline.completedUnit": "ཡང་གསེས་ཆ་ཚང་གྲུབ་ཟིན་པ།",
-  "courseOutline.incompleteUnit": "ཡང་གསེས་ཆ་ཚང་གྲུབ་མེད་པ།"
+  "courseOutline.incompleteUnit": "ཡང་གསེས་ཆ་ཚང་གྲུབ་མེད་པ།",
+  "soa_footer_main.accessibility": "ལག་ལེན་འཐབ་ཐུབ་པ།",
+  "soa_footer_main.allRightReserved": "",
+  "soa_footer_main.cookies": "Cookies",
+  "soa_footer_main.generalConditions": "སྤྱིར་བཏང་གི་ཆ་རྐྱེན།",
+  "soa_footer_main.legalNotice": "ཁྲིམས་ལུགས་ཀྱི་བརྡ་ལན།",
+  "soa_footer_main.privacy": "གསང་བ།",
+  "soa_footer_main.support": "རོགས་རམ་དང་གདུང་སེམས།",
+  "header.menu.soa.myLearning.label": "My Learning",
+  "soa.certificate.dni.error": "DNI བདེན་དཔང་བྱེད་སྐབས་ནོར་འཁྲུལ་བྱུང་།",
+  "soa.certificate.dni.error.retry": "བསྐྱར་དུ་ཚོད་ལྟ་བྱེད།",
+  "soa.certificate.dni.loading": "DNI བདེན་དཔང་བྱེད་བཞིན་པ།"
 }

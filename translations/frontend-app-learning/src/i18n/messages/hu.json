@@ -220,8 +220,8 @@
   "learning.streakCelebration.streakDiscountMessage": "Korlátozott ideig {percent}% kedvezményt kap, ha frissíti ezt a kurzust.",
   "discussions.sidebar.title": "Megbeszélések",
   "discussions.sidebar.open.button": "Mutasd a viták tálcáját",
-  "progress.certificateStatus.unverifiedBody": "A bizonyítvány létrehozásához el kell végeznie a személyazonosság-ellenőrzést. {idVerificationSupportLink}.",
-  "progress.certificateStatus.downloadableBody": "Mutassa be eredményét a LinkedIn-en vagy az önéletrajzában még ma. Most letöltheti a bizonyítványát, és bármikor hozzáférhet a {dashboardLink} és a {profileLink} felületeken.",
+  "progress.certificateStatus.unverifiedBody": "A bizonyítvány létrehozásához el kell végeznie a személyazonosság-ellenőrzést.",
+  "progress.certificateStatus.downloadableBody": "Mutassa be eredményét a LinkedIn-en vagy az önéletrajzában még ma. Most letöltheti a bizonyítványát, és bármikor hozzáférhet.",
   "progress.certificateStatus.notAvailable.endDate": "Ez a kurzus {endDate}-kor ér véget. A végső jegyek és a megszerzett bizonyítványok várhatóan {certAvailabilityDate} után lesznek elérhetők.",
   "progress.certificateStatus.notPassingHeader": "Bizonyítvány státusza",
   "progress.certificateStatus.notPassingBody": "Ahhoz, hogy megkapja a bizonyítványt, átmenő osztályzatot kell szereznie.",
@@ -473,5 +473,16 @@
   "courseOutline.toggle.button": "A kurzusvázlat tálca megjelenítése/elrejtése",
   "courseOutline.tray.title": "Kurzus vázlat",
   "courseOutline.completedUnit": "Befejezett egység",
-  "courseOutline.incompleteUnit": "Befejezetlen egység"
+  "courseOutline.incompleteUnit": "Befejezetlen egység",
+  "soa_footer_main.accessibility": "Akadálymentesség",
+  "soa_footer_main.allRightReserved": "Minden jog fenntartva",
+  "soa_footer_main.cookies": "Sütik",
+  "soa_footer_main.generalConditions": "Általános feltételek",
+  "soa_footer_main.legalNotice": "Jogi nyilatkozat",
+  "soa_footer_main.privacy": "Adatvédelem",
+  "soa_footer_main.support": "Támogatás és Segítség",
+  "header.menu.soa.myLearning.label": "My Learning",
+  "soa.certificate.dni.error": "Hiba történt a DNI érvényesítése során.",
+  "soa.certificate.dni.error.retry": "Újrapróbálás",
+  "soa.certificate.dni.loading": "DNI érvényesítése"
 }

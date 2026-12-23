@@ -220,8 +220,8 @@
   "learning.streakCelebration.streakDiscountMessage": "Jūs esat atbloķējis {percent}% atlaidi, jauninot šo kursu tikai uz ierobežotu laiku.",
   "discussions.sidebar.title": "Diskusija",
   "discussions.sidebar.open.button": "Rādīt diskusiju paneli",
-  "progress.certificateStatus.unverifiedBody": "Lai izveidotu sertifikātu, jums ir jāveic ID pārbaude. {idVerificationSupportLink} .",
-  "progress.certificateStatus.downloadableBody": "Parādiet savu sasniegumu LinkedIn vai savā CV jau šodien. Tagad varat lejupielādēt savu sertifikātu un piekļūt tam jebkurā laikā no {dashboardLink} un {profileLink}.",
+  "progress.certificateStatus.unverifiedBody": "Lai izveidotu sertifikātu, jums ir jāveic ID pārbaude.",
+  "progress.certificateStatus.downloadableBody": "Parādiet savu sasniegumu LinkedIn vai savā CV jau šodien. Tagad varat lejupielādēt savu sertifikātu un piekļūt tam jebkurā laikā.",
   "progress.certificateStatus.notAvailable.endDate": "Šis kurss beidzas vietnē {endDate} . Plānots, ka galīgās atzīmes un visi iegūtie sertifikāti būs pieejami pēc {certAvailabilityDate} .",
   "progress.certificateStatus.notPassingHeader": "Sertifikāta statuss",
   "progress.certificateStatus.notPassingBody": "Lai saņemtu sertifikātu, jums ir jābūt nokārtotam vērtējumam.",
@@ -473,5 +473,16 @@
   "courseOutline.toggle.button": "Pārslēgt kursa izklāsta paneli",
   "courseOutline.tray.title": "Kursa izklāsts",
   "courseOutline.completedUnit": "Pabeigta vienība",
-  "courseOutline.incompleteUnit": "Nepilnīga vienība"
+  "courseOutline.incompleteUnit": "Nepilnīga vienība",
+  "soa_footer_main.accessibility": "Pieejamība",
+  "soa_footer_main.allRightReserved": "Visas tiesības aizsargātas",
+  "soa_footer_main.cookies": "Sīkdatnes",
+  "soa_footer_main.generalConditions": "Vispārīgie noteikumi",
+  "soa_footer_main.legalNotice": "Juridisks paziņojums",
+  "soa_footer_main.privacy": "Privātums",
+  "soa_footer_main.support": "Atbalsts un Palīdzība",
+  "header.menu.soa.myLearning.label": "My Learning",
+  "soa.certificate.dni.error": "DNI validācijas laikā radās kļūda.",
+  "soa.certificate.dni.error.retry": "Mēģināt vēlreiz",
+  "soa.certificate.dni.loading": "DNI validācija"
 }

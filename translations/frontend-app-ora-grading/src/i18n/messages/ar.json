@@ -99,5 +99,13 @@
   "ora-grading.lms-api.gradingStatusDisplay.ungraded": "غير مقيّم",
   "ora-grading.lms-api.gradingStatusDisplay.locked": "شخص آخر يقوم بتقييم هذه الإجابة حاليا",
   "ora-grading.lms-api.gradingStatusDisplay.graded": "لقد اكتمل التقييم",
-  "ora-grading.lms-api.gradingStatusDisplay.inProgress": "أنت تُقيّم هذه الإجابة حالياً"
+  "ora-grading.lms-api.gradingStatusDisplay.inProgress": "أنت تُقيّم هذه الإجابة حالياً",
+  "soa_footer_main.accessibility": "إمكانية الوصول",
+  "soa_footer_main.allRightReserved": "جميع الحقوق محفوظة",
+  "soa_footer_main.cookies": "ملفات تعريف الارتباط",
+  "soa_footer_main.generalConditions": "الشروط العامة",
+  "soa_footer_main.legalNotice": "إشعار قانوني",
+  "soa_footer_main.privacy": "الخصوصية",
+  "soa_footer_main.support": "الدعم والمساعدة",
+  "header.menu.soa.myLearning.label": "My Learning"
 }

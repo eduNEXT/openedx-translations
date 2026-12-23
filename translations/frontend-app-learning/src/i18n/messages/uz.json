@@ -220,8 +220,8 @@
   "learning.streakCelebration.streakDiscountMessage": "Siz bu kursni faqat cheklangan vaqtga yangilaganingizda, {percent}% chegirmani ochasiz.",
   "discussions.sidebar.title": "Munozaralar",
   "discussions.sidebar.open.button": "Munozaralar tepsisini ko'rsatish",
-  "progress.certificateStatus.unverifiedBody": "Sertifikat yaratish uchun identifikatorni tasdiqlashni to'ldirishingiz kerak. {idVerificationSupportLink} .",
-  "progress.certificateStatus.downloadableBody": "Bugun LinkedIn-da muvaffaqiyatlaringizni yoki rezyumeingizni namoyish qiling. Siz sertifikatingizni hozir yuklab olishingiz va unga istalgan vaqtda {dashboardLink} va {profileLink} orqali kirishingiz mumkin.",
+  "progress.certificateStatus.unverifiedBody": "Sertifikat yaratish uchun identifikatorni tasdiqlashni to'ldirishingiz kerak.",
+  "progress.certificateStatus.downloadableBody": "Bugun LinkedIn-da muvaffaqiyatlaringizni yoki rezyumeingizni namoyish qiling. Siz sertifikatingizni hozir yuklab olishingiz va unga istalgan vaqtda kirishingiz mumkin.",
   "progress.certificateStatus.notAvailable.endDate": "Bu kurs {endDate} da tugaydi. Yakuniy baholar va olingan sertifikatlar {certAvailabilityDate} dan keyin taqdim etilishi rejalashtirilgan.",
   "progress.certificateStatus.notPassingHeader": "Sertifikat holati",
   "progress.certificateStatus.notPassingBody": "Sertifikatga ega bo'lish uchun siz o'tgan bahoga ega bo'lishingiz kerak.",
@@ -473,5 +473,16 @@
   "courseOutline.toggle.button": "Kurs kontur trayini almashtirish",
   "courseOutline.tray.title": "Kurs rejasi",
   "courseOutline.completedUnit": "Tugallangan birlik",
-  "courseOutline.incompleteUnit": "Tugallanmagan birlik"
+  "courseOutline.incompleteUnit": "Tugallanmagan birlik",
+  "soa_footer_main.accessibility": "Imkoniyat",
+  "soa_footer_main.allRightReserved": "Barcha huquqlar himoyalangan",
+  "soa_footer_main.cookies": "Kukilar",
+  "soa_footer_main.generalConditions": "Umumiy shartlar",
+  "soa_footer_main.legalNotice": "Yuridik bildirishnoma",
+  "soa_footer_main.privacy": "Maxfiylik",
+  "soa_footer_main.support": "Qo'llab-quvvatlash va Yordam",
+  "header.menu.soa.myLearning.label": "My Learning",
+  "soa.certificate.dni.error": "DNI tekshirishda xatolik yuz berdi.",
+  "soa.certificate.dni.error.retry": "Qayta urinish",
+  "soa.certificate.dni.loading": "DNI tekshirilmoqda"
 }

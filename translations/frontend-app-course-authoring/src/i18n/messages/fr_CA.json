@@ -2917,5 +2917,13 @@
   "course-authoring.pages-resources.app-settings-modal.reset-all-units": "Réinitialiser toutes les unités",
   "course-authoring.pages-resources.app-settings-modal.reset-all-units-tooltip.checked": "Réinitialisez immédiatement toutes les modifications au niveau de l'unité et cochez \"Activer les résumés\" sur toutes les unités.",
   "course-authoring.pages-resources.app-settings-modal.reset-all-units-tooltip.unchecked": "Réinitialisez immédiatement toutes les modifications au niveau de l'unité et décochez \"Activer les résumés\" sur toutes les unités.",
-  "course-authoring.pages-resources.app-settings-modal.reset": "Réinitialiser"
+  "course-authoring.pages-resources.app-settings-modal.reset": "Réinitialiser",
+  "soa_footer_main.accessibility": "Accessibilité",
+  "soa_footer_main.allRightReserved": "Tous droits réservés",
+  "soa_footer_main.cookies": "Cookies",
+  "soa_footer_main.generalConditions": "Conditions générales",
+  "soa_footer_main.legalNotice": "Avis juridique",
+  "soa_footer_main.privacy": "Vie privée",
+  "soa_footer_main.support": "Soutien et Aide",
+  "header.menu.soa.myLearning.label": "My Learning"
 }

@@ -99,5 +99,13 @@
   "ora-grading.lms-api.gradingStatusDisplay.ungraded": "རིམ་པ་མ་བཟོས་པ།",
   "ora-grading.lms-api.gradingStatusDisplay.locked": "མིག་སྔར་མི་གཞན་གྱིས་རིམ་པ་བགར་བཞིན་པ།",
   "ora-grading.lms-api.gradingStatusDisplay.graded": "རིམ་པ་བགར་བ་ལེགས་འགྲུབ་བྱུང་།",
-  "ora-grading.lms-api.gradingStatusDisplay.inProgress": "ཁྱོད་ཀྱིས་ད་ལྟ་ལན་འདེབས་འདི་ལ་རིམ་པ་བརྒྱབ་བཞིན་ཡོད།"
+  "ora-grading.lms-api.gradingStatusDisplay.inProgress": "ཁྱོད་ཀྱིས་ད་ལྟ་ལན་འདེབས་འདི་ལ་རིམ་པ་བརྒྱབ་བཞིན་ཡོད།",
+  "soa_footer_main.accessibility": "ལག་ལེན་འཐབ་ཐུབ་པ།",
+  "soa_footer_main.allRightReserved": "",
+  "soa_footer_main.cookies": "Cookies",
+  "soa_footer_main.generalConditions": "སྤྱིར་བཏང་གི་ཆ་རྐྱེན།",
+  "soa_footer_main.legalNotice": "ཁྲིམས་ལུགས་ཀྱི་བརྡ་ལན།",
+  "soa_footer_main.privacy": "གསང་བ།",
+  "soa_footer_main.support": "རོགས་རམ་དང་གདུང་སེམས།",
+  "header.menu.soa.myLearning.label": "My Learning"
 }

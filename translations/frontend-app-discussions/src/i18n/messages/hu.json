@@ -233,5 +233,13 @@
   "discussions.posts.sort.lastActivity": "",
   "discussions.posts.sort.commentCount": "",
   "discussions.posts.sort.voteCount": "",
-  "discussions.posts.sort-filter.sortFilterStatus": ""
+  "discussions.posts.sort-filter.sortFilterStatus": "",
+  "soa_footer_main.accessibility": "Akadálymentesség",
+  "soa_footer_main.allRightReserved": "Minden jog fenntartva",
+  "soa_footer_main.cookies": "Sütik",
+  "soa_footer_main.generalConditions": "Általános feltételek",
+  "soa_footer_main.legalNotice": "Jogi nyilatkozat",
+  "soa_footer_main.privacy": "Adatvédelem",
+  "soa_footer_main.support": "Támogatás és Segítség",
+  "header.menu.soa.myLearning.label": "My Learning"
 }

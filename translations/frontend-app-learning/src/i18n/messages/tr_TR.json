@@ -220,8 +220,8 @@
   "learning.streakCelebration.streakDiscountMessage": "Bu dersi yükselttiğinizde alacağınız, kısıtlı süreli %{percent} indirimden yararlanmaya hak kazandınız.",
   "discussions.sidebar.title": "Tartışmalar",
   "discussions.sidebar.open.button": "Tartışma tepsisini göster",
-  "progress.certificateStatus.unverifiedBody": "Bir sertifika oluşturmak için, kimlik doğrulamasını tamamlamanız gerekir. {idVerificationSupportLink}.",
-  "progress.certificateStatus.downloadableBody": "Başarınızı LinkedIn'de veya özgeçmişinizde bugün sergileyin. Sertifikanızı şimdi indirebilir, {dashboardLink} ve {profileLink} üzerinden istediğiniz zaman erişebilirsiniz.",
+  "progress.certificateStatus.unverifiedBody": "Bir sertifika oluşturmak için, kimlik doğrulamasını tamamlamanız gerekir.",
+  "progress.certificateStatus.downloadableBody": "Başarınızı LinkedIn'de veya özgeçmişinizde bugün sergileyin. Sertifikanızı şimdi indirebilir ve istediğiniz zaman erişebilirsiniz.",
   "progress.certificateStatus.notAvailable.endDate": "Bu ders {endDate} tarihinde sona eriyor. Final notları ve kazanılan sertifikaların {certAvailabilityDate} tarihinden sonra sunulması planlanıyor.",
   "progress.certificateStatus.notPassingHeader": "Sertifika durumu",
   "progress.certificateStatus.notPassingBody": "Bir sertifikaya hak kazanmak için, geçer not almanız gerekir.",
@@ -473,5 +473,16 @@
   "courseOutline.toggle.button": "",
   "courseOutline.tray.title": "",
   "courseOutline.completedUnit": "",
-  "courseOutline.incompleteUnit": ""
+  "courseOutline.incompleteUnit": "",
+  "soa_footer_main.accessibility": "Erişilebilirlik",
+  "soa_footer_main.allRightReserved": "Tüm hakları saklıdır",
+  "soa_footer_main.cookies": "Çerezler",
+  "soa_footer_main.generalConditions": "Genel Koşullar",
+  "soa_footer_main.legalNotice": "Yasal Bildirim",
+  "soa_footer_main.privacy": "Gizlilik",
+  "soa_footer_main.support": "Destek ve Yardım",
+  "header.menu.soa.myLearning.label": "My Learning",
+  "soa.certificate.dni.error": "DNI doğrulaması sırasında bir hata oluştu.",
+  "soa.certificate.dni.error.retry": "Tekrar dene",
+  "soa.certificate.dni.loading": "DNI doğrulanıyor"
 }

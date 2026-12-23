@@ -2917,5 +2917,13 @@
   "course-authoring.pages-resources.app-settings-modal.reset-all-units": "Tüm üniteleri sıfırla",
   "course-authoring.pages-resources.app-settings-modal.reset-all-units-tooltip.checked": "Ünite düzeyindeki tüm değişiklikleri derhal sıfırlayın ve tüm üğnitelerde \"Özetleri etkinleştir\" seçeneğini işaretleyin.",
   "course-authoring.pages-resources.app-settings-modal.reset-all-units-tooltip.unchecked": "Birim düzeyindeki tüm değişiklikleri derhal sıfırlayın ve tüm ünitelerdeki \"Özetleri etkinleştir\" seçeneğinin işaretini kaldırın.",
-  "course-authoring.pages-resources.app-settings-modal.reset": "Sıfırla"
+  "course-authoring.pages-resources.app-settings-modal.reset": "Sıfırla",
+  "soa_footer_main.accessibility": "Erişilebilirlik",
+  "soa_footer_main.allRightReserved": "Tüm hakları saklıdır",
+  "soa_footer_main.cookies": "Çerezler",
+  "soa_footer_main.generalConditions": "Genel Koşullar",
+  "soa_footer_main.legalNotice": "Yasal Bildirim",
+  "soa_footer_main.privacy": "Gizlilik",
+  "soa_footer_main.support": "Destek ve Yardım",
+  "header.menu.soa.myLearning.label": "My Learning"
 }

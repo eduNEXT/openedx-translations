@@ -8735,7 +8735,7 @@ msgstr ""
 
 #: cms/templates/js/transcript-organization-credentials.underscore:3
 msgid "Account"
-msgstr "Conta"
+msgstr "A minha conta"
 
 #: cms/templates/js/transcript-organization-credentials.underscore:5
 #, python-brace-format
@@ -10673,7 +10673,7 @@ msgstr "Criar uma conta"
 #: lms/templates/student_account/hinted_login.underscore:4
 #: lms/templates/student_account/login.underscore:56
 msgid "Sign in"
-msgstr "Iniciar sessão"
+msgstr "Acesso"
 
 #: lms/templates/student_account/hinted_login.underscore:8
 #, python-format
@@ -10759,7 +10759,7 @@ msgstr "Para continuar a aprender com esta conta, inicie sessão abaixo."
 
 #: lms/templates/student_account/login.underscore:27
 msgid "Sign In"
-msgstr "Iniciar Sessão"
+msgstr "Acesso"
 
 #: lms/templates/student_account/login.underscore:34
 msgid ""
@@ -11030,3 +11030,8 @@ msgid ""
 msgstr ""
 "E se eu tiver dificuldade em manter minha cabeça em posição em relação à "
 "câmara?"
+
+#: lms/templates/header/header.html:74
+#: lms/templates/header/header-mobile.html:L96
+msgid "Who we are"
+msgstr "Quem somos nós"

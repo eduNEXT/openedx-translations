@@ -220,8 +220,8 @@
   "learning.streakCelebration.streakDiscountMessage": "คุณได้ปลดล็อกส่วนลด {percent}% เมื่อคุณอัปเกรดรายวิชานี้ในระยะเวลาจำกัดเท่านั้น",
   "discussions.sidebar.title": "การอภิปราย",
   "discussions.sidebar.open.button": "แสดงถาดการสนทนา",
-  "progress.certificateStatus.unverifiedBody": "ในการสร้างใบรับรอง คุณต้องตรวจสอบ ID ให้เสร็จสิ้น {idVerificationSupportLink}",
-  "progress.certificateStatus.downloadableBody": "แสดงความสำเร็จของคุณบน LinkedIn หรือประวัติย่อของคุณวันนี้ คุณสามารถดาวน์โหลดใบรับรองของคุณตอนนี้และเข้าใช้ได้ทุกเมื่อจาก {dashboardLink} และ {profileLink} ของคุณ",
+  "progress.certificateStatus.unverifiedBody": "ในการสร้างใบรับรอง คุณต้องดำเนินการตรวจสอบ ID ให้เสร็จสิ้น",
+  "progress.certificateStatus.downloadableBody": "แสดงความสำเร็จของคุณบน LinkedIn หรือประวัติย่อของคุณวันนี้ คุณสามารถดาวน์โหลดใบรับรองของคุณตอนนี้และเข้าถึงได้ทุกเมื่อ",
   "progress.certificateStatus.notAvailable.endDate": "คอร์สนี้จบวันที่ {endDate}. คะแนนสุดท้ายและใบรับรองที่ได้รับจะมีกำหนดจะใช้งานได้หลังจาก {certAvailabilityDate}",
   "progress.certificateStatus.notPassingHeader": "สถานะใบรับรอง",
   "progress.certificateStatus.notPassingBody": "เพื่อให้มีคุณสมบัติสำหรับใบรับรอง คุณต้องมีผลการเรียนผ่านในรายวิชา",
@@ -473,5 +473,16 @@
   "courseOutline.toggle.button": "สลับ โครงร่าง ถาดนี้",
   "courseOutline.tray.title": "โครงร่างหลักสูตร",
   "courseOutline.completedUnit": "หน่วยที่เสร็จสมบูรณ์",
-  "courseOutline.incompleteUnit": "หน่วยที่ไม่สมบูรณ์"
+  "courseOutline.incompleteUnit": "หน่วยที่ไม่สมบูรณ์",
+  "soa_footer_main.accessibility": "การเข้าถึง",
+  "soa_footer_main.allRightReserved": "",
+  "soa_footer_main.cookies": "คุกกี้",
+  "soa_footer_main.generalConditions": "เงื่อนไขทั่วไป",
+  "soa_footer_main.legalNotice": "ประกาศทางกฎหมาย",
+  "soa_footer_main.privacy": "ความเป็นส่วนตัว",
+  "soa_footer_main.support": "การสนับสนุนและความช่วยเหลือ",
+  "header.menu.soa.myLearning.label": "My Learning",
+  "soa.certificate.dni.error": "เกิดข้อผิดพลาดในการตรวจสอบ DNI",
+  "soa.certificate.dni.error.retry": "ลองอีกครั้ง",
+  "soa.certificate.dni.loading": "กำลังตรวจสอบ DNI"
 }

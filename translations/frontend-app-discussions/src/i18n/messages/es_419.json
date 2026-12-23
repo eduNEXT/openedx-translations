@@ -233,5 +233,13 @@
   "discussions.posts.sort.lastActivity": "",
   "discussions.posts.sort.commentCount": "",
   "discussions.posts.sort.voteCount": "",
-  "discussions.posts.sort-filter.sortFilterStatus": ""
+  "discussions.posts.sort-filter.sortFilterStatus": "",
+  "soa_footer_main.accessibility": "Accesibilidad",
+  "soa_footer_main.allRightReserved": "Todos los derechos reservados.",
+  "soa_footer_main.cookies": "Cookies",
+  "soa_footer_main.generalConditions": "Condiciones Generales",
+  "soa_footer_main.legalNotice": "Aviso Legal",
+  "soa_footer_main.privacy": "Privacidad",
+  "soa_footer_main.support": "Soporte y Ayuda",
+  "header.menu.soa.myLearning.label": "Mi aprendizaje"
 }

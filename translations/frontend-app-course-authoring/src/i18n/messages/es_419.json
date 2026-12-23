@@ -2917,5 +2917,13 @@
   "course-authoring.pages-resources.app-settings-modal.reset-all-units": "Restablecer any las unidades",
   "course-authoring.pages-resources.app-settings-modal.reset-all-units-tooltip.checked": "Restablezca inmediatamente cualquier cambio a nivel de unidad y marque \"Habilitar resúmenes\" en todas las unidades.",
   "course-authoring.pages-resources.app-settings-modal.reset-all-units-tooltip.unchecked": "Restablezca inmediatamente cualquier cambio a nivel de unidad y desmarque \"Habilitar resúmenes\" en todas las unidades.",
-  "course-authoring.pages-resources.app-settings-modal.reset": "Reiniciar"
+  "course-authoring.pages-resources.app-settings-modal.reset": "Reiniciar",
+  "soa_footer_main.accessibility": "Accesibilidad",
+  "soa_footer_main.allRightReserved": "Todos los derechos reservados.",
+  "soa_footer_main.cookies": "Cookies",
+  "soa_footer_main.generalConditions": "Condiciones Generales",
+  "soa_footer_main.legalNotice": "Aviso Legal",
+  "soa_footer_main.privacy": "Privacidad",
+  "soa_footer_main.support": "Soporte y Ayuda",
+  "header.menu.soa.myLearning.label": "Mi aprendizaje"
 }

@@ -99,5 +99,13 @@
   "ora-grading.lms-api.gradingStatusDisplay.ungraded": "Не оценивается",
   "ora-grading.lms-api.gradingStatusDisplay.locked": "Кто-то другой оценивает в настоящее время.",
   "ora-grading.lms-api.gradingStatusDisplay.graded": "Оценка завершена",
-  "ora-grading.lms-api.gradingStatusDisplay.inProgress": "В настоящее время вы оцениваете данный ответ"
+  "ora-grading.lms-api.gradingStatusDisplay.inProgress": "В настоящее время вы оцениваете данный ответ",
+  "soa_footer_main.accessibility": "Доступность",
+  "soa_footer_main.allRightReserved": "Все права защищены",
+  "soa_footer_main.cookies": "Куки",
+  "soa_footer_main.generalConditions": "Общие условия",
+  "soa_footer_main.legalNotice": "Юридическое уведомление",
+  "soa_footer_main.privacy": "Конфиденциальность",
+  "soa_footer_main.support": "Поддержка и Помощь",
+  "header.menu.soa.myLearning.label": "My Learning"
 }

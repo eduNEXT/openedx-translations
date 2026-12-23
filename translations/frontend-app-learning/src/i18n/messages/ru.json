@@ -220,8 +220,8 @@
   "learning.streakCelebration.streakDiscountMessage": "Только в течение ограниченного времени вы можете получить скидку {percent}% при повышении подписки на данный курс.",
   "discussions.sidebar.title": "Обсуждение",
   "discussions.sidebar.open.button": "Показать панель обсуждений",
-  "progress.certificateStatus.unverifiedBody": "Чтобы сгенерировать сертификат, необходимо пройти проверку личности. {idVerificationSupportLink}.",
-  "progress.certificateStatus.downloadableBody": "Продемонстрируйте свое достижение на LinkedIn или в резюме уже сегодня. Вы можете загрузить свой сертификат сейчас и получить доступ к нему в любое время с ваших {dashboardLink} и {profileLink}.",
+  "progress.certificateStatus.unverifiedBody": "Чтобы сгенерировать сертификат, необходимо пройти проверку личности.",
+  "progress.certificateStatus.downloadableBody": "Продемонстрируйте свое достижение на LinkedIn или в резюме уже сегодня. Вы можете загрузить свой сертификат сейчас и получить доступ к нему в любое время.",
   "progress.certificateStatus.notAvailable.endDate": "Этот курс заканчивается {endDate}. Итоговые оценки и все полученные сертификаты будут доступны после {certAvailabilityDate} .",
   "progress.certificateStatus.notPassingHeader": "Статус сертификата",
   "progress.certificateStatus.notPassingBody": "Чтобы получить сертификат, вы должны набрать проходной балл.",
@@ -473,5 +473,16 @@
   "courseOutline.toggle.button": "Переключить лоток с планом курса",
   "courseOutline.tray.title": "План курса",
   "courseOutline.completedUnit": "Завершенный раздел",
-  "courseOutline.incompleteUnit": "Неполный блок"
+  "courseOutline.incompleteUnit": "Неполный блок",
+  "soa_footer_main.accessibility": "Доступность",
+  "soa_footer_main.allRightReserved": "Все права защищены",
+  "soa_footer_main.cookies": "Куки",
+  "soa_footer_main.generalConditions": "Общие условия",
+  "soa_footer_main.legalNotice": "Юридическое уведомление",
+  "soa_footer_main.privacy": "Конфиденциальность",
+  "soa_footer_main.support": "Поддержка и Помощь",
+  "header.menu.soa.myLearning.label": "My Learning",
+  "soa.certificate.dni.error": "Произошла ошибка при проверке DNI.",
+  "soa.certificate.dni.error.retry": "Повторить попытку",
+  "soa.certificate.dni.loading": "Проверка DNI"
 }

@@ -2917,5 +2917,13 @@
   "course-authoring.pages-resources.app-settings-modal.reset-all-units": "Minden egység visszaállítása",
   "course-authoring.pages-resources.app-settings-modal.reset-all-units-tooltip.checked": "Azonnal állítsa vissza az egységszintű változtatásokat, és jelölje be az „Összefoglalók engedélyezése” opciót az összes egységnél.",
   "course-authoring.pages-resources.app-settings-modal.reset-all-units-tooltip.unchecked": "Azonnal állítsa vissza az egységszintű módosításokat, és vegye ki a pipát az „Összefoglalók engedélyezése” jelölőnégyzetből az összes egységnél.",
-  "course-authoring.pages-resources.app-settings-modal.reset": "Alaphelyzetbe állítás"
+  "course-authoring.pages-resources.app-settings-modal.reset": "Alaphelyzetbe állítás",
+  "soa_footer_main.accessibility": "Akadálymentesség",
+  "soa_footer_main.allRightReserved": "Minden jog fenntartva",
+  "soa_footer_main.cookies": "Sütik",
+  "soa_footer_main.generalConditions": "Általános feltételek",
+  "soa_footer_main.legalNotice": "Jogi nyilatkozat",
+  "soa_footer_main.privacy": "Adatvédelem",
+  "soa_footer_main.support": "Támogatás és Segítség",
+  "header.menu.soa.myLearning.label": "My Learning"
 }

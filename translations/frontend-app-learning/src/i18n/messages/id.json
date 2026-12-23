@@ -220,8 +220,8 @@
   "learning.streakCelebration.streakDiscountMessage": "Anda telah mendapatkan diskon {percent} % jika Anda meningkatkan kursus ini untuk waktu terbatas saja.",
   "discussions.sidebar.title": "Diskusi",
   "discussions.sidebar.open.button": "Tampilkan baki diskusi",
-  "progress.certificateStatus.unverifiedBody": "Untuk menghasilkan sertifikat, Anda harus menyelesaikan verifikasi ID. {idVerificationSupportLink}.",
-  "progress.certificateStatus.downloadableBody": "Pamerkan pencapaian Anda di LinkedIn atau resume Anda hari ini. Anda dapat mengunduh sertifikat Anda sekarang dan mengaksesnya kapan saja dari {dashboardLink} dan {profileLink}.",
+  "progress.certificateStatus.unverifiedBody": "In order to generate a certificate, you must complete ID verification.",
+  "progress.certificateStatus.downloadableBody": "Showcase your accomplishment on LinkedIn or your resumé today. You can download your certificate now and access it any time.",
   "progress.certificateStatus.notAvailable.endDate": "Kursus ini berakhir pada {endDate}. Nilai akhir dan semua sertifikat yang diperoleh dijadwalkan akan tersedia setelah {certAvailabilityDate}.",
   "progress.certificateStatus.notPassingHeader": "Status Certificate",
   "progress.certificateStatus.notPassingBody": "Anda harus memenuhi syarat untuk mendapatkan sertifikat dengan memperoleh nilai kelulusan.",
@@ -473,5 +473,16 @@
   "courseOutline.toggle.button": "Alihkan baki garis besar kursus",
   "courseOutline.tray.title": "Garis besar kursus",
   "courseOutline.completedUnit": "Unit yang sudah selesai",
-  "courseOutline.incompleteUnit": "Unit tidak lengkap"
+  "courseOutline.incompleteUnit": "Unit tidak lengkap",
+  "soa_footer_main.accessibility": "Aksesibilitas",
+  "soa_footer_main.allRightReserved": "Seluruh hak cipta",
+  "soa_footer_main.cookies": "Cookies",
+  "soa_footer_main.generalConditions": "Syarat Umum",
+  "soa_footer_main.legalNotice": "Pemberitahuan Hukum",
+  "soa_footer_main.privacy": "Privasi",
+  "soa_footer_main.support": "Dukungan dan Bantuan",
+  "header.menu.soa.myLearning.label": "My Learning",
+  "soa.certificate.dni.error": "Terjadi kesalahan saat memvalidasi DNI.",
+  "soa.certificate.dni.error.retry": "Coba lagi",
+  "soa.certificate.dni.loading": "Memvalidasi DNI"
 }

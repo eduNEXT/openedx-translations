@@ -220,8 +220,8 @@
   "learning.streakCelebration.streakDiscountMessage": "僅在有限時間內升級此課程，您即可獲得{percent}%的折扣。",
   "discussions.sidebar.title": "討論",
   "discussions.sidebar.open.button": "顯示討論托盤",
-  "progress.certificateStatus.unverifiedBody": "為了生成證書，您必須完成身份驗證。 {idVerificationSupportLink} 。",
-  "progress.certificateStatus.downloadableBody": "立即在 LinkedIn 或履歷上展示您的成就。現在您可以下載證書並隨時從{dashboardLink}和{profileLink}存取它。",
+  "progress.certificateStatus.unverifiedBody": "為了生成證書，您必須完成身份驗證。",
+  "progress.certificateStatus.downloadableBody": "立即在 LinkedIn 或履歷上展示您的成就。現在您可以下載證書並隨時存取它。",
   "progress.certificateStatus.notAvailable.endDate": "本課程於{endDate}結束。最終成績和任何獲得的證書計劃在{certAvailabilityDate}之後提供。",
   "progress.certificateStatus.notPassingHeader": "證書狀態",
   "progress.certificateStatus.notPassingBody": "為了獲得證書資格，您必須取得及格成績。",
@@ -473,5 +473,16 @@
   "courseOutline.toggle.button": "切換課程大綱托盤",
   "courseOutline.tray.title": "課程大綱",
   "courseOutline.completedUnit": "已完成單元",
-  "courseOutline.incompleteUnit": "不完整單元"
+  "courseOutline.incompleteUnit": "不完整單元",
+  "soa_footer_main.accessibility": "無障礙",
+  "soa_footer_main.allRightReserved": "版權所有",
+  "soa_footer_main.cookies": "Cookie",
+  "soa_footer_main.generalConditions": "一般条款",
+  "soa_footer_main.legalNotice": "法律声明",
+  "soa_footer_main.privacy": "私隱",
+  "soa_footer_main.support": "支援與幫助",
+  "header.menu.soa.myLearning.label": "My Learning",
+  "soa.certificate.dni.error": "驗證DNI時發生錯誤。",
+  "soa.certificate.dni.error.retry": "重試",
+  "soa.certificate.dni.loading": "正在驗證DNI"
 }

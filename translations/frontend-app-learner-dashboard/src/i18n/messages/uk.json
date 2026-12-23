@@ -144,5 +144,13 @@
   "learner-dash.courseCard.banners.credit.requestCredit": "Запросити залікові одиниці",
   "learner-dash.courseCard.banners.credit.viewCredit": "Подивитися бали",
   "learner-dash.courseCard.banners.credit.viewDetails": "Детальніше",
-  "learner-dash.page.title": "Головна сторінка Студента | {siteName}"
+  "learner-dash.page.title": "Головна сторінка Студента | {siteName}",
+  "soa_footer_main.accessibility": "Доступність",
+  "soa_footer_main.allRightReserved": "Всі права захищено",
+  "soa_footer_main.cookies": "Файли cookie",
+  "soa_footer_main.generalConditions": "Загальні умови",
+  "soa_footer_main.legalNotice": "Юридичне повідомлення",
+  "soa_footer_main.privacy": "Конфіденційність",
+  "soa_footer_main.support": "Підтримка та Допомога",
+  "header.menu.soa.myLearning.label": "My Learning"
 }

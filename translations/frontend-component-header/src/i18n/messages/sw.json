@@ -32,5 +32,9 @@
   "header.menu.aria-label": "Chaguzi za Mtumiaji",
   "header.user.menu.studio": "Nyumbani kwa Studio",
   "header.label.courseOutline": "Rudi kwenye muhtasari wa kozi katika Studio",
-  "header.label.search.nav": "Tafuta yaliyomo"
+  "header.label.search.nav": "Tafuta yaliyomo",
+  "header.menu.soa.blog.label": "Blogu",
+  "header.menu.soa.whoWeAre.label": "Sisi ni nani",
+  "header.menu.soa.search.label": "Tafuta",
+  "header.menu.soa.myLearning.label": "Mafunzo yangu"
 }

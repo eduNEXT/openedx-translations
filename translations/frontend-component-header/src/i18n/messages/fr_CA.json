@@ -32,5 +32,9 @@
   "header.menu.aria-label": "Options de l'utilisateur",
   "header.user.menu.studio": "Accueil Studio",
   "header.label.courseOutline": "Retour au plan de cours dans Studio",
-  "header.label.search.nav": "Rechercher du contenu"
+  "header.label.search.nav": "Rechercher du contenu",
+  "header.menu.soa.blog.label": "Blogue",
+  "header.menu.soa.whoWeAre.label": "Qui nous sommes",
+  "header.menu.soa.search.label": "Rechercher",
+  "header.menu.soa.myLearning.label": "Mon apprentissage"
 }

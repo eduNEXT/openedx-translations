@@ -28,9 +28,13 @@
   "header.menu.account.label": "บัญชีผู้ใช้",
   "header.menu.orderHistory.label": "ประวัติที่ผ่านมา",
   "header.navigation.skipNavLink": "ข้ามไปที่เนื้อหาหลัก",
-  "header.menu.signOut.label": "ออกจากระบบ",
+  "header.menu.signOut.label": "End Session",
   "header.menu.aria-label": "ตัวเลือกของผู้ใช้",
   "header.user.menu.studio": "สตูดิโอโฮม",
   "header.label.courseOutline": "กลับไปที่โครงร่างหลักสูตรใน Studio",
-  "header.label.search.nav": "ค้นหาเนื้อหา"
+  "header.label.search.nav": "ค้นหาเนื้อหา",
+  "header.menu.soa.blog.label": "บล็อก",
+  "header.menu.soa.whoWeAre.label": "เราเป็นใคร",
+  "header.menu.soa.search.label": "ค้นหา",
+  "header.menu.soa.myLearning.label": "การเรียนรู้ของฉัน"
 }

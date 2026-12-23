@@ -220,8 +220,8 @@
   "learning.streakCelebration.streakDiscountMessage": "このコースをアップグレードすると、期間限定で{percent}%の割引が適用されます。",
   "discussions.sidebar.title": "ディスカッションズ",
   "discussions.sidebar.open.button": "ディスカッショントレイを表示",
-  "progress.certificateStatus.unverifiedBody": "証明書を発行するには、ID確認を完了する必要があります。{idVerificationSupportLink}。",
-  "progress.certificateStatus.downloadableBody": "あなたの成果をLinkedInや履歴書で今日中にアピールしましょう。今すぐ証明書をダウンロードし、{dashboardLink}や{profileLink}からいつでもアクセスできます。",
+  "progress.certificateStatus.unverifiedBody": "証明書を発行するには、ID確認を完了する必要があります。",
+  "progress.certificateStatus.downloadableBody": "LinkedInや履歴書で今日あなたの成果を披露しましょう。今すぐ証明書をダウンロードして、いつでもアクセスできます。",
   "progress.certificateStatus.notAvailable.endDate": "このコースは{endDate}に終了します。最終成績と取得した証明書は{certAvailabilityDate}以降に利用可能になる予定です。",
   "progress.certificateStatus.notPassingHeader": "証明書のステータス",
   "progress.certificateStatus.notPassingBody": "証明書を取得するには、合格点を取る必要があります。",
@@ -473,5 +473,16 @@
   "courseOutline.toggle.button": "コース概要トレイを切り替える",
   "courseOutline.tray.title": "コース概要",
   "courseOutline.completedUnit": "完了したユニット",
-  "courseOutline.incompleteUnit": "未完了のユニット"
+  "courseOutline.incompleteUnit": "未完了のユニット",
+  "soa_footer_main.accessibility": "アクセシビリティ",
+  "soa_footer_main.allRightReserved": "すべての権利を保有",
+  "soa_footer_main.cookies": "Cookie",
+  "soa_footer_main.generalConditions": "一般条件",
+  "soa_footer_main.legalNotice": "法的通知",
+  "soa_footer_main.privacy": "プライバシー",
+  "soa_footer_main.support": "サポートとヘルプ",
+  "header.menu.soa.myLearning.label": "My Learning",
+  "soa.certificate.dni.error": "DNIの検証中にエラーが発生しました。",
+  "soa.certificate.dni.error.retry": "再試行",
+  "soa.certificate.dni.loading": "DNIを検証中"
 }

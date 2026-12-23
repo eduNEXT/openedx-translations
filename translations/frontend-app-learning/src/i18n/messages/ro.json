@@ -220,8 +220,8 @@
   "learning.streakCelebration.streakDiscountMessage": "Ai deblocat o reducere de {percent}% atunci când faci upgrade la acest curs doar pentru o perioadă limitată.",
   "discussions.sidebar.title": "Discuții",
   "discussions.sidebar.open.button": "Afișați tava de discuții",
-  "progress.certificateStatus.unverifiedBody": "Pentru a genera un certificat, trebuie să finalizați verificarea ID. {idVerificationSupportLink} .",
-  "progress.certificateStatus.downloadableBody": "Prezentați-vă realizările pe LinkedIn sau CV-ul dvs. astăzi. Vă puteți descărca certificatul acum și îl puteți accesa oricând de pe {dashboardLink} și {profileLink} .",
+  "progress.certificateStatus.unverifiedBody": "Pentru a genera un certificat, trebuie să finalizați verificarea ID.",
+  "progress.certificateStatus.downloadableBody": "Prezentați-vă realizările pe LinkedIn sau CV-ul dvs. astăzi. Vă puteți descărca certificatul acum și îl puteți accesa oricând.",
   "progress.certificateStatus.notAvailable.endDate": "Acest curs se încheie pe {endDate} . Notele finale și orice certificate obținute sunt programate să fie disponibile după {certAvailabilityDate} .",
   "progress.certificateStatus.notPassingHeader": "Despre Certificatul de absolvire",
   "progress.certificateStatus.notPassingBody": "Ca să obții certificatul, trebuie să obții punctajul minim de absolvire.",
@@ -473,5 +473,16 @@
   "courseOutline.toggle.button": "Comutați tava de contur al cursului",
   "courseOutline.tray.title": "Schema cursului",
   "courseOutline.completedUnit": "unitate absolvit",
-  "courseOutline.incompleteUnit": "Unitate incompletă"
+  "courseOutline.incompleteUnit": "Unitate incompletă",
+  "soa_footer_main.accessibility": "Accesibilitate",
+  "soa_footer_main.allRightReserved": "",
+  "soa_footer_main.cookies": "Cookie-uri",
+  "soa_footer_main.generalConditions": "Condiții generale",
+  "soa_footer_main.legalNotice": "Notă juridică",
+  "soa_footer_main.privacy": "Confidențialitate",
+  "soa_footer_main.support": "Suport și Ajutor",
+  "header.menu.soa.myLearning.label": "My Learning",
+  "soa.certificate.dni.error": "A apărut o eroare la validarea DNI.",
+  "soa.certificate.dni.error.retry": "Reîncearcă",
+  "soa.certificate.dni.loading": "Se validează DNI"
 }

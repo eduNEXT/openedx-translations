@@ -180,5 +180,13 @@
   "register.page.terms.of.service.and.honor.code": "Bir hesap oluşturarak {tosAndHonorCode} metnini kabul etmiş olursunuz ve {platformName} ile her Üyenin kişisel verilerinizi {privacyPolicy} uyarınca işlediğini kabul edersiniz.",
   "register.page.honor.code": "{platformName} {tosAndHonorCode} metnini kabul ediyorum",
   "register.page.terms.of.service": "{platformName} {termsOfService} metnini kabul ediyorum",
-  "error.notfound.page.title": "Sayfa Bulunamadı | {siteName}"
+  "error.notfound.page.title": "Sayfa Bulunamadı | {siteName}",
+  "soa_footer_main.accessibility": "Erişilebilirlik",
+  "soa_footer_main.allRightReserved": "Tüm hakları saklıdır",
+  "soa_footer_main.cookies": "Çerezler",
+  "soa_footer_main.generalConditions": "Genel Koşullar",
+  "soa_footer_main.legalNotice": "Yasal Bildirim",
+  "soa_footer_main.privacy": "Gizlilik",
+  "soa_footer_main.support": "Destek ve Yardım",
+  "header.menu.soa.myLearning.label": "My Learning"
 }

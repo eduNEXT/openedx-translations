@@ -220,8 +220,8 @@
   "learning.streakCelebration.streakDiscountMessage": "जब आप इस कोर्स को सीमित समय के लिए अपग्रेड करते हैं तो आपको {percent} % छूट मिलती है।",
   "discussions.sidebar.title": "चर्चाएँ",
   "discussions.sidebar.open.button": "चर्चा ट्रे दिखाएं",
-  "progress.certificateStatus.unverifiedBody": "प्रमाणपत्र बनाने के लिए, आपको आईडी सत्यापन पूरा करना होगा। {idVerificationSupportLink} .",
-  "progress.certificateStatus.downloadableBody": "आज ही लिंक्डइन या अपने बायोडाटा पर अपनी उपलब्धि प्रदर्शित करें। आप अब अपना प्रमाणपत्र डाउनलोड कर सकते हैं और इसे अपने {dashboardLink} और {profileLink} से किसी भी समय एक्सेस कर सकते हैं।",
+  "progress.certificateStatus.unverifiedBody": "प्रमाणपत्र बनाने के लिए, आपको आईडी सत्यापन पूरा करना होगा।",
+  "progress.certificateStatus.downloadableBody": "आज ही लिंक्डइन या अपने बायोडाटा पर अपनी उपलब्धि प्रदर्शित करें। आप अब अपना प्रमाणपत्र डाउनलोड कर सकते हैं और इसे किसी भी समय एक्सेस कर सकते हैं।",
   "progress.certificateStatus.notAvailable.endDate": "यह कोर्स {endDate} पर समाप्त होता है। अंतिम ग्रेड और कोई भी अर्जित प्रमाणपत्र {certAvailabilityDate} के बाद उपलब्ध होने वाले हैं।",
   "progress.certificateStatus.notPassingHeader": "प्रमाणपत्र स्थिति",
   "progress.certificateStatus.notPassingBody": "प्रमाण पत्र प्राप्त करने के लिए आपके पास उत्तीर्ण ग्रेड होना चाहिए।",
@@ -473,5 +473,16 @@
   "courseOutline.toggle.button": "कोर्स आउटलाइन ट्रे टॉगल करें",
   "courseOutline.tray.title": "पाठ्यक्रम की रूपरेखा",
   "courseOutline.completedUnit": "पूर्ण इकाई",
-  "courseOutline.incompleteUnit": "अपूर्ण इकाई"
+  "courseOutline.incompleteUnit": "अपूर्ण इकाई",
+  "soa_footer_main.accessibility": "अभिगम्यता",
+  "soa_footer_main.allRightReserved": "सभी अधिकार सुरक्षित",
+  "soa_footer_main.cookies": "कुकीज़",
+  "soa_footer_main.generalConditions": "सामान्य शर्तें",
+  "soa_footer_main.legalNotice": "कानूनी नोटिस",
+  "soa_footer_main.privacy": "गोपनीयता",
+  "soa_footer_main.support": "सहायता और मदद",
+  "header.menu.soa.myLearning.label": "My Learning",
+  "soa.certificate.dni.error": "DNI सत्यापन में त्रुटि हुई।",
+  "soa.certificate.dni.error.retry": "पुनः प्रयास करें",
+  "soa.certificate.dni.loading": "DNI सत्यापित हो रहा है"
 }
