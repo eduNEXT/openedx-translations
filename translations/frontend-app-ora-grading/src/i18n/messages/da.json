@@ -106,5 +106,6 @@
   "soa_footer_main.generalConditions": "Generelle betingelser",
   "soa_footer_main.legalNotice": "Juridisk meddelelse",
   "soa_footer_main.privacy": "Privatliv",
-  "soa_footer_main.support": "Support og Hjælp"
+  "soa_footer_main.support": "Support og Hjælp",
+  "header.menu.soa.myLearning.label": "My Learning"
 }

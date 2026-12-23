@@ -56,5 +56,6 @@
   "profile.formcontrols.button.saved": "Сақталды",
   "profile.visibility.who.just.me": "Мен ғана",
   "profile.visibility.who.everyone": "Барлығы {siteName}",
-  "soa_footer_main.allRightReserved": ""
+  "soa_footer_main.allRightReserved": "",
+  "header.menu.soa.myLearning.label": "My Learning"
 }

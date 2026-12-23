@@ -337,5 +337,6 @@
   "soa_footer_main.generalConditions": "Syarat Umum",
   "soa_footer_main.legalNotice": "Pemberitahuan Hukum",
   "soa_footer_main.privacy": "Privasi",
-  "soa_footer_main.support": "Dukungan dan Bantuan"
+  "soa_footer_main.support": "Dukungan dan Bantuan",
+  "header.menu.soa.myLearning.label": "My Learning"
 }

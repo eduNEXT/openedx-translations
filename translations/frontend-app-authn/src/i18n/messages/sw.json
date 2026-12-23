@@ -187,5 +187,6 @@
   "soa_footer_main.generalConditions": "Masharti ya Jumla",
   "soa_footer_main.legalNotice": "Notisi ya Kisheria",
   "soa_footer_main.privacy": "Faragha",
-  "soa_footer_main.support": "Msaada na Usaidizi"
+  "soa_footer_main.support": "Msaada na Usaidizi",
+  "header.menu.soa.myLearning.label": "My Learning"
 }

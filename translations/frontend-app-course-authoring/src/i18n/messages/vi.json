@@ -2924,5 +2924,6 @@
   "soa_footer_main.generalConditions": "Điều kiện chung",
   "soa_footer_main.legalNotice": "Thông báo pháp lý",
   "soa_footer_main.privacy": "Quyền riêng tư",
-  "soa_footer_main.support": "Hỗ trợ và Trợ giúp"
+  "soa_footer_main.support": "Hỗ trợ và Trợ giúp",
+  "header.menu.soa.myLearning.label": "My Learning"
 }

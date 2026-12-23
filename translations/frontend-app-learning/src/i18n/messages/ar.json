@@ -480,5 +480,6 @@
   "soa_footer_main.generalConditions": "الشروط العامة",
   "soa_footer_main.legalNotice": "إشعار قانوني",
   "soa_footer_main.privacy": "الخصوصية",
-  "soa_footer_main.support": "الدعم والمساعدة"
+  "soa_footer_main.support": "الدعم والمساعدة",
+  "header.menu.soa.myLearning.label": "My Learning"
 }

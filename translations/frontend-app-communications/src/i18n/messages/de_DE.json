@@ -94,5 +94,6 @@
   "soa_footer_main.generalConditions": "Allgemeine Bedingungen",
   "soa_footer_main.legalNotice": "Rechtlicher Hinweis",
   "soa_footer_main.privacy": "Datenschutz",
-  "soa_footer_main.support": "Support und Hilfe"
+  "soa_footer_main.support": "Support und Hilfe",
+  "header.menu.soa.myLearning.label": "My Learning"
 }

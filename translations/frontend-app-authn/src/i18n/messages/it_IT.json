@@ -187,5 +187,6 @@
   "soa_footer_main.generalConditions": "Condizioni Generali",
   "soa_footer_main.legalNotice": "Avviso Legale",
   "soa_footer_main.privacy": "Privacy",
-  "soa_footer_main.support": "Supporto e Aiuto"
+  "soa_footer_main.support": "Supporto e Aiuto",
+  "header.menu.soa.myLearning.label": "My Learning"
 }

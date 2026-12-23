@@ -151,5 +151,6 @@
   "soa_footer_main.generalConditions": "Genel Koşullar",
   "soa_footer_main.legalNotice": "Yasal Bildirim",
   "soa_footer_main.privacy": "Gizlilik",
-  "soa_footer_main.support": "Destek ve Yardım"
+  "soa_footer_main.support": "Destek ve Yardım",
+  "header.menu.soa.myLearning.label": "My Learning"
 }

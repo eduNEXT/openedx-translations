@@ -94,5 +94,6 @@
   "soa_footer_main.generalConditions": "Általános feltételek",
   "soa_footer_main.legalNotice": "Jogi nyilatkozat",
   "soa_footer_main.privacy": "Adatvédelem",
-  "soa_footer_main.support": "Támogatás és Segítség"
+  "soa_footer_main.support": "Támogatás és Segítség",
+  "header.menu.soa.myLearning.label": "My Learning"
 }

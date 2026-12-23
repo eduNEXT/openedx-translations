@@ -2917,5 +2917,6 @@
   "course-authoring.pages-resources.app-settings-modal.reset-all-units": "Bütün bölmələri sıfırla",
   "course-authoring.pages-resources.app-settings-modal.reset-all-units-tooltip.checked": "Dərhal hər hansı vahid səviyyəsində edilən dəyişiklikləri sıfırlayın və bütün vahidlərdə \"Xülasələri aktiv et\" seçimini işarələyin.",
   "course-authoring.pages-resources.app-settings-modal.reset-all-units-tooltip.unchecked": "Dərhal bütün bölmə səviyyəsindəki dəyişiklikləri sıfırlayın və bütün bölmələrdə \"Xülasələri aktiv et\" seçimini ləğv edin.",
-  "course-authoring.pages-resources.app-settings-modal.reset": "Sıfırlayın"
+  "course-authoring.pages-resources.app-settings-modal.reset": "Sıfırlayın",
+  "header.menu.soa.myLearning.label": "My Learning"
 }

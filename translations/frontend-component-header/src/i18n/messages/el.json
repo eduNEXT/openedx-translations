@@ -35,5 +35,6 @@
   "header.label.search.nav": "Αναζήτηση περιεχομένου",
   "header.menu.soa.blog.label": "Ιστολόγιο",
   "header.menu.soa.whoWeAre.label": "Ποιοι είμαστε",
-  "header.menu.soa.search.label": "Αναζήτηση"
+  "header.menu.soa.search.label": "Αναζήτηση",
+  "header.menu.soa.myLearning.label": "Η μάθησή μου"
 }

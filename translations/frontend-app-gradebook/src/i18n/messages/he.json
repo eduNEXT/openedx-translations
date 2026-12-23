@@ -80,5 +80,6 @@
   "soa_footer_main.generalConditions": "תנאים כלליים",
   "soa_footer_main.legalNotice": "הודעה משפטית",
   "soa_footer_main.privacy": "פרטיות",
-  "soa_footer_main.support": "תמיכה ועזרה"
+  "soa_footer_main.support": "תמיכה ועזרה",
+  "header.menu.soa.myLearning.label": "My Learning"
 }

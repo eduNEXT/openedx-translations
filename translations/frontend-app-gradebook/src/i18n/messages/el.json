@@ -80,5 +80,6 @@
   "soa_footer_main.generalConditions": "Γενικοί Όροι",
   "soa_footer_main.legalNotice": "Νομική Ειδοποίηση",
   "soa_footer_main.privacy": "Απόρρητο",
-  "soa_footer_main.support": "Υποστήριξη και Βοήθεια"
+  "soa_footer_main.support": "Υποστήριξη και Βοήθεια",
+  "header.menu.soa.myLearning.label": "My Learning"
 }

@@ -337,5 +337,6 @@
   "soa_footer_main.generalConditions": "Общие условия",
   "soa_footer_main.legalNotice": "Юридическое уведомление",
   "soa_footer_main.privacy": "Конфиденциальность",
-  "soa_footer_main.support": "Поддержка и Помощь"
+  "soa_footer_main.support": "Поддержка и Помощь",
+  "header.menu.soa.myLearning.label": "My Learning"
 }

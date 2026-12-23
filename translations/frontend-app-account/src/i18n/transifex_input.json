@@ -337,5 +337,6 @@
   "soa_footer_main.generalConditions": "General Conditions",
   "soa_footer_main.legalNotice": "Legal Notice",
   "soa_footer_main.privacy": "Privacy",
-  "soa_footer_main.support": "Support and Help"
+  "soa_footer_main.support": "Support and Help",
+  "header.menu.soa.myLearning.label": "My Learning"
 }

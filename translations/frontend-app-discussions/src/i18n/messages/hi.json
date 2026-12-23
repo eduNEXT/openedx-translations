@@ -240,5 +240,6 @@
   "soa_footer_main.generalConditions": "सामान्य शर्तें",
   "soa_footer_main.legalNotice": "कानूनी नोटिस",
   "soa_footer_main.privacy": "गोपनीयता",
-  "soa_footer_main.support": "सहायता और मदद"
+  "soa_footer_main.support": "सहायता और मदद",
+  "header.menu.soa.myLearning.label": "My Learning"
 }

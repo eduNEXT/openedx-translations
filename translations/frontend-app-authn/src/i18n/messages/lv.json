@@ -187,5 +187,6 @@
   "soa_footer_main.generalConditions": "Vispārīgie noteikumi",
   "soa_footer_main.legalNotice": "Juridisks paziņojums",
   "soa_footer_main.privacy": "Privātums",
-  "soa_footer_main.support": "Atbalsts un Palīdzība"
+  "soa_footer_main.support": "Atbalsts un Palīdzība",
+  "header.menu.soa.myLearning.label": "My Learning"
 }

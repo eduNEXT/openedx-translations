@@ -145,5 +145,6 @@
   "learner-dash.courseCard.banners.credit.viewCredit": "Voir le crédit",
   "learner-dash.courseCard.banners.credit.viewDetails": "Voir les détails",
   "learner-dash.page.title": "Accueil de l'apprenant | {siteName}",
-  "soa_footer_main.allRightReserved": ""
+  "soa_footer_main.allRightReserved": "",
+  "header.menu.soa.myLearning.label": "My Learning"
 }
