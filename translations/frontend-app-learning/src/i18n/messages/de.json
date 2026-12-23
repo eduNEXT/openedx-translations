@@ -460,5 +460,6 @@
   "header.menu.soa.myLearning.label": "My Learning",
   "soa.certificate.dni.error": "Bei der Validierung der DNI ist ein Fehler aufgetreten.",
   "soa.certificate.dni.error.retry": "Erneut versuchen",
-  "soa.certificate.dni.loading": "DNI wird validiert"
+  "soa.certificate.dni.loading": "DNI wird validiert",
+  "progress.weightedGradeSummaryTooltip": "Your current weighted grade summary"
 }
